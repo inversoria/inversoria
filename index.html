@@ -133,9 +133,8 @@ header.top { padding-block: 30px 18px; }
 .tape { margin-top: 12px; border-radius: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); overflow: hidden; }
 .tick { padding: 12px 16px; min-width: 0; border-right: 1px solid rgba(225,230,255,.08); }
 .tick b { display: block; font-size: .72rem; font-weight: 600; color: var(--on-glass); letter-spacing: .05em; }
-.tick .v { font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tick .c { white-space: nowrap; display: inline-block; }
-.tick .c { font-size: .8rem; font-weight: 600; margin-left: 6px; font-variant-numeric: tabular-nums; }
+.tick .v { display: block; font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tick .c { display: block; font-size: .8rem; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 main { padding-block: 26px 40px; display: grid; gap: 52px; }
 section > .head { margin-bottom: 18px; }
@@ -606,14 +605,35 @@ footer { padding-block: 10px 48px; }
   tickClocks(); setInterval(tickClocks, 15000);
 
   /* ---------- Render ---------- */
+  /* Cifras cortas en la cinta: el texto completo queda en el tooltip */
+  function shortValue(s) {
+    s = str(s).replace(/\s*\([^)]*\)/g, "").trim();
+    /* Un rango "≈ 3.720–3.740 $" se queda en "≈ 3.730 $" (punto medio) */
+    var m = s.match(/^(≈\s*)?([\d.]+(?:,\d+)?)\s*[\u2013\u2014-]\s*([\d.]+(?:,\d+)?)(.*)$/);
+    if (!m) return s;
+    var n = function (x) { return parseFloat(x.replace(/\./g, "").replace(",", ".")); };
+    var lo = n(m[2]), hi = n(m[3]), dec = (m[2].split(",")[1] || "").length;
+    if (!isFinite(lo) || !isFinite(hi)) return s;
+    var mid = ((lo + hi) / 2).toLocaleString("es-ES", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: "always" });
+    return "≈ " + mid + m[4];
+  }
+  function shortChange(s) {
+    s = str(s);
+    var m = s.match(/[+\u2212-]?\s?\d[\d.,]*\s?%/);
+    if (m) return m[0].replace(/^([+\u2212-])\s/, "$1");
+    var w = s.split(/[\s;,(]/)[0];
+    return w.length <= 12 ? w : "";
+  }
+
   function renderTape() {
     var t = document.getElementById("tape"); t.textContent = "";
     (state.quotes.items || []).forEach(function (q) {
       var d = el("div", "tick");
       d.append(el("b", null, str(q.name)));
       var dirc = q.dir === "up" ? "up" : q.dir === "down" ? "dn" : "fl";
-      if (q.value) { d.append(el("span", "v", str(q.value))); d.append(el("span", "c " + dirc, str(q.change))); }
-      else d.append(el("span", "v " + dirc, str(q.change)));
+      d.title = [str(q.name), str(q.value), str(q.change)].filter(Boolean).join(" · ");
+      if (q.value) { d.append(el("span", "v", shortValue(q.value))); d.append(el("span", "c " + dirc, shortChange(q.change))); }
+      else d.append(el("span", "v " + dirc, shortChange(q.change)));
       t.append(d);
     });
     var u = state.quotes.updatedAt;
