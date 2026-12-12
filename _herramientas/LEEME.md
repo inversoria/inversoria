@@ -9,4 +9,4 @@ Uso (desde la raíz del repositorio):
     cat _herramientas/parte1_viejos.py _herramientas/parte2_nuevos.py _herramientas/parte3_render.py > /tmp/gen.py
     python3 /tmp/gen.py "$PWD/analisis"
 
-Las carpetas que empiezan por `_` no se publican en GitHub Pages.
+Estos archivos son solo herramientas: no aparecen enlazados en la web.
