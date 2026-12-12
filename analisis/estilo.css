@@ -1,0 +1,40 @@
+/* Estilo SERENO de InversorIA para los artículos de análisis */
+:root { color-scheme: dark; --bg:#050608; --bg-top:#0B0E14; --ink:#EDEDE8; --muted:#969EAE; --on:#C3C9DD; --gold:#DAB96A; --gold-box:#695D41;
+  --blue:#78A7E2; --blue-num:#9CC0EE; --blue-box:#3B5578; --coral:#DD7F6D; --green:#53BE93; --edge:rgba(225,230,255,.18);
+  --serif: "Lora", Georgia, "Times New Roman", serif; --sans: "Inter", "Segoe UI", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; min-height: 100vh; color: var(--ink); font: 17px/1.7 var(--sans); -webkit-font-smoothing: antialiased;
+  background: radial-gradient(60% 40% at 12% 0%, rgba(62,40,118,.45), transparent 70%), radial-gradient(50% 36% at 90% 0%, rgba(30,54,120,.4), transparent 70%), linear-gradient(180deg, var(--bg-top), var(--bg) 40%); background-attachment: fixed; }
+a { color: var(--blue); text-underline-offset: 3px; }
+.wrap { max-width: 740px; margin: 0 auto; padding: 0 16px; }
+header.top { padding: 24px 0 8px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 1.15rem; }
+.brand i { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font: 600 .95rem var(--serif); font-style: normal;
+  background: radial-gradient(circle at 35% 30%, #2B3A55, #121826); box-shadow: 0 0 0 2px var(--blue), 0 0 0 5px rgba(120,167,226,.14); }
+.brand b { font-weight: 600; }
+.brand span { color: var(--blue); }
+.back { font-size: .9rem; font-weight: 600; text-decoration: none; }
+article { padding: 28px 0 24px; }
+.kicker { font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+h1 { font: 600 clamp(1.9rem, 5.4vw, 2.7rem)/1.14 var(--serif); margin: 10px 0 14px; text-wrap: balance; letter-spacing: -.005em; }
+.lede { font-size: 1.12rem; color: var(--on); margin: 0 0 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: .86rem; padding-bottom: 22px; border-bottom: 1px solid var(--edge); }
+h2 { font: 600 1.45rem/1.25 var(--serif); margin: 38px 0 10px; }
+h3 { font: 600 1.12rem/1.3 var(--serif); margin: 26px 0 6px; }
+p, li { color: var(--on); }
+strong { color: var(--ink); }
+ul, ol { padding-left: 1.2em; }
+li { margin: 6px 0; }
+.box { margin: 26px 0; padding: 18px 20px; border-radius: 18px; border: 1px solid var(--edge);
+  background: linear-gradient(140deg, rgba(255,255,255,.07), rgba(255,255,255,.03)); }
+.box .kicker { margin-bottom: 6px; }
+.box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: .95rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(225,230,255,.1); }
+th { color: var(--muted); font-weight: 600; font-size: .8rem; letter-spacing: .04em; }
+td.n, th.n { text-align: right; }
+.up { color: var(--coral); }
+.legal { margin: 34px 0 0; padding: 14px 18px; border-radius: 14px; border: 1px solid var(--edge); color: var(--muted); font-size: .86rem; }
+.more { margin: 34px 0 60px; }
+.more a { display: inline-flex; padding: 10px 18px; border-radius: 999px; background: var(--blue-box); color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9rem; border: 1px solid rgba(120,167,226,.5); }

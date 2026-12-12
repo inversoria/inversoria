@@ -1,0 +1,28 @@
+{
+ "articulos": [
+  {
+   "slug": "subida-de-tipos",
+   "cat": "Bancos centrales",
+   "title": "¿Qué pasa cuando un banco central sube los tipos de interés?",
+   "desc": "Hipotecas, ahorro, bolsa y divisas: así se nota en tu bolsillo y en los mercados una subida de tipos de la Fed o del BCE.",
+   "date": "2026-12-12",
+   "minutes": 6
+  },
+  {
+   "slug": "euribor-hipoteca",
+   "cat": "Hipotecas",
+   "title": "Euríbor: qué es y cuánto puede cambiar tu hipoteca",
+   "desc": "Qué es el Euríbor, por qué sube o baja y un ejemplo con números de cuánto cambia la cuota de una hipoteca variable.",
+   "date": "2026-12-12",
+   "minutes": 5
+  },
+  {
+   "slug": "calendario-economico",
+   "cat": "Cómo leer el mercado",
+   "title": "Calendario económico: los datos que mueven la bolsa y cómo leerlos",
+   "desc": "IPC, empleo, PIB, PMI y bancos centrales: qué mide cada dato, por qué importa y por qué lo que cuenta es la sorpresa frente a lo esperado.",
+   "date": "2026-12-12",
+   "minutes": 6
+  }
+ ]
+}

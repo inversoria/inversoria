@@ -289,6 +289,16 @@ section > .head { margin-bottom: 18px; }
 .ev .tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: end; }
 .sub-kicker { margin: 30px 0 14px; }
 
+/* Análisis */
+.articles { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.art { padding: 22px; display: grid; gap: 10px; align-content: start; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+.art:hover { border-color: rgba(120,167,226,.55); transform: translateY(-2px); }
+.art .cat { font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.art h3 { font-family: var(--f-serif); font-weight: 600; font-size: 1.2rem; line-height: 1.25; margin: 0; color: var(--ink); text-wrap: balance; }
+.art p { margin: 0; color: var(--on-glass); font-size: .92rem; }
+.art .foot { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: .8rem; margin-top: 4px; }
+.art .foot b { color: var(--blue-bar); font-weight: 600; }
+
 /* Mis redes */
 .socials { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
 .social { padding: 22px; display: grid; gap: 14px; align-content: start; }
@@ -374,7 +384,8 @@ footer { padding-block: 10px 48px; }
       <a href="#graficas" role="tab" data-v="graficas" aria-selected="false"><b>02</b>Gráficas</a>
       <a href="#semana" role="tab" data-v="semana" aria-selected="false"><b>03</b>Esta semana</a>
       <a href="#previsiones" role="tab" data-v="previsiones" aria-selected="false"><b>04</b>Previsiones</a>
-      <a href="#redes" role="tab" data-v="redes" aria-selected="false"><b>05</b>Mis redes</a>
+      <a href="#analisis" role="tab" data-v="analisis" aria-selected="false"><b>05</b>Análisis</a>
+      <a href="#redes" role="tab" data-v="redes" aria-selected="false"><b>06</b>Mis redes</a>
     </div>
   </div>
 </nav>
@@ -489,6 +500,17 @@ footer { padding-block: 10px 48px; }
         </div>
       </div>
     </div>
+  </section>
+</div>
+
+<div class="view" data-view="analisis" role="tabpanel" hidden>
+  <section aria-labelledby="an-title">
+    <div class="head">
+      <div class="kicker"><b>01</b><span>Para entenderlo</span></div>
+      <h2 class="title" id="an-title">Análisis y <span class="grad-gold">explicaciones</span></h2>
+      <p class="lede">Lo que hay detrás de las noticias, explicado sin tecnicismos por el equipo de InversorIA.</p>
+    </div>
+    <div class="articles" id="articles"><p class="lede">Cargando análisis…</p></div>
   </section>
 </div>
 
@@ -871,7 +893,26 @@ footer { padding-block: 10px 48px; }
   })();
 
   /* ---------- Pestañas ---------- */
-  var VIEWS = ["noticias", "graficas", "semana", "previsiones", "redes"];
+  /* ---------- Análisis (lista en analisis/articulos.json) ---------- */
+  (function loadArticles() {
+    var box = document.getElementById("articles");
+    fetch("analisis/articulos.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      var list = (j && Array.isArray(j.articulos) ? j.articulos : []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+      box.textContent = "";
+      if (!list.length) { box.append(el("p", "lede", "Muy pronto, nuestros primeros análisis.")); return; }
+      list.forEach(function (a) {
+        if (!/^[a-z0-9-]+$/.test(str(a.slug))) return;
+        var c = el("a", "art glass"); c.href = "analisis/" + a.slug + ".html";
+        var d = new Date(str(a.date) + "T12:00:00");
+        var foot = el("div", "foot");
+        foot.append(el("span", null, (isNaN(d) ? "" : d.toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" })) + (a.minutes ? " · " + a.minutes + " min" : "")), el("b", null, "Leer →"));
+        c.append(el("span", "cat", str(a.cat)), el("h3", null, str(a.title)), el("p", null, str(a.desc)), foot);
+        box.append(c);
+      });
+    }).catch(function () { box.textContent = ""; box.append(el("p", "lede", "No se han podido cargar los análisis.")); });
+  })();
+
+  var VIEWS = ["noticias", "graficas", "semana", "previsiones", "analisis", "redes"];
   function showView(name, scroll) {
     if (VIEWS.indexOf(name) < 0) name = "noticias";
     document.querySelectorAll(".view").forEach(function (v) { v.hidden = v.getAttribute("data-view") !== name; });
