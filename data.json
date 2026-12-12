@@ -2,84 +2,84 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,10 % a las 11:53 h de Nueva York; el índice de semiconductores sube un 3,5 % (jueves: −3,03 %)",
+    "change": "+1,09 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.591,79"
+    "value": "23.587,96"
    },
    {
-    "change": "+0,74 % a las 11:53 h de Nueva York; cierre del jueves: 7.046,57 (−2,91 %)",
+    "change": "+0,28 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.098,37"
+    "value": "7.066"
    },
    {
-    "change": "+237,82 (+0,48 %) a las 11:53 h de Nueva York; el jueves cayó 1.586,58 (−3,13 %)",
-    "dir": "up",
+    "change": "−0,31 %",
+    "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.386,41"
+    "value": "48.993,88"
    },
    {
-    "change": "−1,04 % al cierre (mínimo intradía 18.811); semana −2,18 % (Estrategias de Inversión)",
+    "change": "−1,04 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
     "value": "19.042,4"
    },
    {
-    "change": "−1,70 % a las 14:54 h (El Boletín); al cierre, el Stoxx 600 cede un 0,74 % y el DAX un 1,31 %",
+    "change": "−0,74 %",
     "dir": "down",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.120,96 (cierre del jueves)"
+    "value": "6.075,43"
    },
    {
-    "change": "+1,7 % (3.728,74 $ a las 12:00 h de Madrid, USA Today/Yahoo); rebota con el dólar más débil",
+    "change": "+1,7 %",
     "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.720–3.740 $"
+    "value": "3.731 $"
    },
    {
-    "change": "−5,6 % a −6 %; por debajo de 85 $ por primera vez en cuatro meses",
+    "change": "−6 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 84,6–85,2 $"
+    "value": "84,77 $"
    },
    {
-    "change": "−1,1 % en 24 h según CoinGlass (46.919 $ a las 16:55 h de Madrid); rango diario 45.621–47.730 $; miedo extremo",
-    "dir": "down",
+    "change": "+1,8 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 46.600–46.900 $"
+    "value": "≈ 47.600 $"
    },
    {
-    "change": "estable cerca de mínimos de un año (desde abril de 2025)",
+    "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0769–1,0788"
+    "value": "≈ 1,0779"
    },
    {
-    "change": "+0,78 % en la sesión según un panel de mercado; CoinDesk lo ve retroceder justo por encima de 105",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 105,1–105,5"
+    "value": "105,5"
    },
    {
-    "change": "baja hacia el 5,26 % (Trading Economics) por la búsqueda de refugio en la deuda",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "≈ 5,26 %"
+    "value": "5,27 %"
    }
   ],
-  "updatedAt": "2026-12-11T18:10:21Z"
+  "updatedAt": "2026-12-12T11:37:42Z"
  },
  "rates": {
   "items": [
@@ -464,6 +464,10 @@
      {
       "t": "2026-12-11T14:10:33Z",
       "v": 85.15
+     },
+     {
+      "t": "2026-12-11T19:30:00Z",
+      "v": 84.77
      }
     ],
     "unit": "$"
@@ -798,6 +802,10 @@
      {
       "t": "2026-12-11T15:55:00Z",
       "v": 46919
+     },
+     {
+      "t": "2026-12-12T11:37:42Z",
+      "v": 47600
      }
     ],
     "unit": "$"
@@ -1060,6 +1068,10 @@
      {
       "t": "2026-12-11T17:10:25Z",
       "v": 49300
+     },
+     {
+      "t": "2026-12-11T21:00:00Z",
+      "v": 48993.88
      }
     ],
     "unit": ""
@@ -1524,6 +1536,10 @@
      {
       "t": "2026-12-11T11:00:00Z",
       "v": 3728.74
+     },
+     {
+      "t": "2026-12-11T21:00:00Z",
+      "v": 3730.84
      }
     ],
     "unit": "$"
@@ -2108,6 +2124,10 @@
      {
       "t": "2026-12-11T17:10:25Z",
       "v": 23481
+     },
+     {
+      "t": "2026-12-11T21:00:00Z",
+      "v": 23587.96
      }
     ],
     "unit": ""
@@ -2358,6 +2378,14 @@
      {
       "t": "2026-12-11T17:10:25Z",
       "v": 7068
+     },
+     {
+      "t": "2026-12-11T19:17:00Z",
+      "v": 7093
+     },
+     {
+      "t": "2026-12-11T21:10:31Z",
+      "v": 7066.17
      }
     ],
     "unit": ""
@@ -2460,14 +2488,95 @@
      {
       "t": "2026-12-11T10:10:23Z",
       "v": 5.26
+     },
+     {
+      "t": "2026-12-11T21:00:00Z",
+      "v": 5.27
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-11T18:10:21Z"
+  "updatedAt": "2026-12-12T11:37:42Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-12T11:37:42Z",
+   "sentiment": "bajista",
+   "source": "crypto.news / CryptoTicker",
+   "summary": "La criptomoneda cotiza entre 47.400 y 47.700 $ tras perder cerca de un 7,5 % en siete días y caer brevemente por debajo de 46.000 $ el viernes; los analistas vigilan el soporte de 40.800 $.",
+   "title": "El bitcoin se estabiliza en torno a 47.500 $ el sábado, pero encadena nueve semanas de pérdidas",
+   "url": "https://crypto.news/bitcoin-price-weekly-analysis-37500-support",
+   "id": "n20261212-bitcoin-47600-nueve-semanas"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-12T11:37:42Z",
+   "sentiment": "mixto",
+   "source": "Stocktwits",
+   "summary": "La caída del petróleo y las dudas sobre la IA impulsan los bonos (−10 pb en el 10 y el 30 años, hasta el 4,90 % y el 5,27 %), mientras el índice dólar cierra la semana en 105,5 puntos.",
+   "title": "Balance semanal: el bono a 30 años de EE. UU. baja al 5,27 % y el dólar sube un 0,6 %",
+   "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2",
+   "id": "n20261212-bonos-dolar-balance-semanal"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-11T21:10:31Z",
+   "sentiment": "mixto",
+   "source": "JBizNews",
+   "summary": "El S&P 500 cierra en 7.066,17 puntos (+0,28 %) y el Nasdaq sube más de un 1 % con Broadcom ganando cerca de un 9 %, mientras el Dow cede ligeramente. En la semana, el Dow pierde un 3,48 %, el S&P 500 un 3,16 % y el Nasdaq un 2,48 %.",
+   "title": "Wall Street cierra con rebote del Nasdaq por los chips, pero los tres índices pierden más de un 2 % en la semana",
+   "url": "https://jbiznews.com/nasdaq-rebounds-as-chip-stocks-rally-but-dow-slips/",
+   "id": "n20261211-wall-street-cierre-semana-perdidas"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-11T21:00:00Z",
+   "sentiment": "mixto",
+   "source": "The Company Chronicle / Reuters",
+   "summary": "La caída del petróleo hunde a Exxon (−5,3 %) y Chevron (−5,5 %) y frena al Dow; el Nasdaq cierra en 23.587,96 puntos gracias a los chips, con Broadcom subiendo un 8,72 % hasta 350,80 $.",
+   "title": "El Dow cierra en 48.993,88 puntos (−0,31 %) lastrado por Exxon y Chevron, mientras el Nasdaq sube un 1,09 %",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+   "id": "n20261211-dow-cierre-48993-petroleras"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-11T19:30:00Z",
+   "sentiment": "bajista",
+   "source": "Nation Thailand / Reuters",
+   "summary": "El crudo liquida el viernes en su nivel más bajo desde agosto después de que la Cámara de Representantes votara (213-208) limitar la implicación militar de EE. UU. en la guerra con Irán y por el cambio de liderazgo en Israel, que reducen la prima de riesgo.",
+   "title": "El Brent cierra en 84,77 $ tras caer un 6 %, su cierre más bajo desde agosto",
+   "url": "https://www.nationthailand.com/news/world/40074539",
+   "id": "n20261211-brent-cierre-8477-minimo-agosto"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-11T19:17:00Z",
+   "sentiment": "mixto",
+   "source": "The Company Chronicle",
+   "summary": "A las 14:17 h de Nueva York el S&P 500 cotizaba en torno a 7.093 puntos (+0,65 %), lejos del +1,1 % de media mañana; Broadcom (+8,8 %, unos 351 $) es el principal apoyo y las aerolíneas se disparan con la caída del crudo.",
+   "title": "Wall Street modera el rebote por la tarde: el S&P 500 sube un 0,65 % y el Nasdaq un 1,2 %, con el Dow plano",
+   "url": "https://thecompanychronicle.com/story/chip-index-airlines-oil-afternoon-fade-december-11-2026",
+   "id": "n20261211-sp500-modera-rebote-1417"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-11T19:17:00Z",
+   "sentiment": "alcista",
+   "source": "The Company Chronicle",
+   "summary": "El rendimiento del Treasury a 10 años baja desde el 4,93 % con la caída del petróleo, un alivio para el coste de financiación tras el desplome bursátil del jueves.",
+   "title": "La rentabilidad del bono a 10 años de EE. UU. cede hasta el entorno del 4,90 %",
+   "url": "https://thecompanychronicle.com/story/chip-index-airlines-oil-afternoon-fade-december-11-2026",
+   "id": "n20261211-bono-10-anos-490"
+  },
   {
    "category": "empresas",
    "importance": "normal",
@@ -2489,6 +2598,17 @@
    "title": "El Senado de EE. UU. supera el voto de procedimiento (85-14) para evitar el cierre del Gobierno",
    "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
    "id": "n20261211-senado-supera-voto-85-14"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-11T17:33:00Z",
+   "sentiment": "bajista",
+   "source": "AD HOC NEWS",
+   "summary": "El índice de referencia de la eurozona pierde 45,53 puntos en la sesión del viernes tras haber llegado a caer cerca de un 1,5 % por la mañana.",
+   "title": "El Euro Stoxx 50 cierra en 6.075,43 puntos (−0,74 %) por los temores sobre la IA",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-0-74-prozent-lower-as-ai-fears-persist/70666389",
+   "id": "n20261211-eurostoxx50-cierre-6075"
   },
   {
    "category": "mercados",
@@ -4029,94 +4149,6 @@
    "title": "El bitcoin cae un 2 % en una hora, hasta 46.812 dólares",
    "url": "https://www.tokenpost.com/news/investing/71173",
    "id": "n20261208-bitcoin-cae-2-46812"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T14:30:00Z",
-   "sentiment": "alcista",
-   "source": "Reuters (vía Investing.com) / AP",
-   "summary": "En la apertura, el Nasdaq avanzaba un 0,31 % (23.899) y el Dow un 0,06 % (50.449), mientras Nvidia recuperaba un 0,5 % tras desplomarse un 5,7 % el lunes. El mercado espera una subida de 25 pb de la Fed el miércoles.",
-   "title": "Wall Street abre al alza y corta dos sesiones de caídas: el S&P 500 sube un 0,18 %, hasta 7.235 puntos",
-   "url": "https://investing.com/news/stock-market-news/wall-st-opens-higher-after-ailed-drop-5074043",
-   "id": "n20261208-wall-street-abre-alza-7235"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T14:07:25Z",
-   "sentiment": "neutral",
-   "source": "Economies.com / CNBC",
-   "summary": "El índice dólar gana un 0,16 % en la sesión europea, apoyado en los rendimientos del Tesoro; el 30 años cotiza en el 5,366 % y el 2 años cerca del 4,81 %. CME FedWatch mantiene un 95 % de probabilidad de una subida de 25 pb el miércoles.",
-   "title": "El dólar sube hasta 104,82 antes de la Fed y el bono a 10 años se mantiene en torno al 5,01 %",
-   "url": "https://www.economies.com/markets/europe-news/us-dollar-strengthens-ahead-of-federal-reserve-policy-decision-51038",
-   "id": "n20261208-dolar-10482-bono10-501"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T14:07:25Z",
-   "sentiment": "alcista",
-   "source": "Benzinga / Semafor",
-   "summary": "Según Semafor, el equipo financiero trabaja para entregar el informe trimestral el miércoles, último día de la prórroga, el mismo día de la decisión de la Fed. Otra información apunta a que algunos consejeros preferían retrasarlo para resolver las dudas sobre los controles internos.",
-   "title": "Nvidia prevé presentar su 10-Q el miércoles, dentro de la prórroga, y sube en torno a un 2 % antes de la apertura",
-   "url": "https://www.benzinga.com/markets/tech/26/12/63947350/nvidia-stock-is-gaining-tuesday-whats-going-on",
-   "id": "n20261208-nvidia-10q-miercoles"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T13:30:00Z",
-   "sentiment": "alcista",
-   "source": "Charles Schwab / IUX",
-   "summary": "La revisión eleva con fuerza el 3,6 % preliminar y hace bajar 1,9 pb el rendimiento del bono a 10 años, hasta el 4,985 %, en vísperas de la decisión de la Fed.",
-   "title": "La productividad de EE. UU. del 3T se revisa al alza, hasta el 4,9 %",
-   "url": "https://www.schwab.com/learn/story/stock-market-update-open",
-   "id": "n20261208-productividad-revisada-49"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T13:30:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters / Investing.com",
-   "summary": "Las importaciones suben un 5,8 %, hasta el récord de 451.600 millones, impulsadas por la demanda ligada a la IA; las exportaciones también marcan máximos (331.400 millones). El dato supera los 119.400 millones que esperaban los economistas consultados por Reuters.",
-   "title": "El déficit comercial de EE. UU. se amplía un 15 % en octubre, hasta 120.300 millones de dólares, con importaciones récord",
-   "url": "https://www.investing.com/news/economic-indicators/us-trade-deficit-widens-in-october-as-imports-surge-to-record-high-5073739",
-   "id": "n20261208-deficit-comercial-1203"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T12:07:52Z",
-   "sentiment": "alcista",
-   "source": "Reuters / PiQ Markets",
-   "summary": "Los futuros estadounidenses suben de forma moderada con la recuperación de los valores de IA, el día en que arranca la reunión de dos días de la Fed y tras el cierre del lunes en mínimos desde finales de noviembre.",
-   "title": "Nvidia sube un 1,4 % en la preapertura tras perder más de un 16 % en cuatro sesiones; los futuros de Wall Street avanzan",
-   "url": "https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting",
-   "id": "n20261208-nvidia-preapertura-rebote-14"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T12:05:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet",
-   "summary": "La recuperación de las exportaciones de Oriente Medio presiona al crudo por debajo de 90 $ el barril. Según FXStreet, el regreso del petróleo a la tendencia bajista hace dudar a los inversores de que la Fed siga subiendo tipos en 2027.",
-   "title": "El Brent vuelve a perder los 90 $ y su tendencia bajista siembra dudas sobre nuevas subidas de la Fed en 2027",
-   "url": "https://www.fxstreet.com/analysis/brent-falls-back-below-90-per-barrel-202612081205",
-   "id": "n20261208-brent-bajista-dudas-fed-2027"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T11:09:00Z",
-   "sentiment": "alcista",
-   "source": "Benzinga España",
-   "summary": "A las 12:09 el Ibex 35 ganaba un 0,48 %, con Sabadell (+1,73 %), BBVA (+1,51 %) y Repsol (+1,29 %) al frente, mientras el Euro Stoxx 50 moderaba su avance al 0,51 %, hasta 6.219,82 puntos.",
-   "title": "La banca lidera el Ibex en vísperas de la Fed: Sabadell sube un 1,73 % y el índice se sitúa en 19.591,7 puntos",
-   "url": "https://es.benzinga.com/news/spain/indices/banca-lidera-subidas-ibex-35-visperas-fed-081226",
-   "id": "n20261208-banca-lidera-ibex-sabadell"
   }
  ]
 }
