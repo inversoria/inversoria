@@ -1,6 +1,7 @@
 const { chromium } = require('playwright');
 const list = require('./og-list.json');
-const OUT = '/home/user/inversoria/og/';
+const path = require('path'); const fs = require('fs');
+const OUT = path.resolve(__dirname, '..', 'og') + '/';
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const base = (inner) => `<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Inter:wght@500;600&display=swap">
@@ -16,19 +17,12 @@ h1{font:600 62px/1.12 Lora,serif;margin:0;max-width:1000px}
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
-  const shot = async (html, file) => { await p.setContent(html, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: OUT + file }); };
+  const shot = async (html, file) => { await p.setContent(html, { waitUntil: 'networkidle' }); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: OUT + file, type: 'jpeg', quality: 86 }); };
   for (const a of list) {
+    if (fs.existsSync(OUT + a.slug + '.jpg')) continue;
     await shot(base(`<div class="brand"><div class="logo">IA</div><div>Inversor<span>IA</span></div></div>
       <div><div class="cat">Análisis · ${esc(a.cat)}</div><h1>${esc(a.title)}</h1><div class="line"></div></div>
-      <div class="foot"><span>www.inversoria.net</span><span>Explicado sin tecnicismos</span></div>`), a.slug + '.png');
+      <div class="foot"><span>www.inversoria.net</span><span>Explicado sin tecnicismos</span></div>`), a.slug + '.jpg');
   }
-  await shot(base(`<div class="brand"><div class="logo">IA</div><div>Inversor<span>IA</span></div></div>
-      <div><div class="cat">Pulso de mercados</div><h1>Noticias de inversión, economía y bolsa explicadas fácil</h1><div class="line"></div></div>
-      <div class="foot"><span>www.inversoria.net</span><span>Alertas · Gráficas · Calendario · Análisis</span></div>`), 'inversoria.png');
-  const l = await b.newPage({ viewport: { width: 512, height: 512 } });
-  await l.setContent(`<!doctype html><html><head><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap"></head>
-  <body style="margin:0;width:512px;height:512px;background:#050608;display:grid;place-items:center">
-  <div style="width:440px;height:440px;border-radius:50%;display:grid;place-items:center;font:600 190px Lora,serif;color:#EDEDE8;background:radial-gradient(circle at 35% 30%,#2B3A55,#121826);box-shadow:0 0 0 14px #78A7E2">IA</div></body></html>`, { waitUntil: 'networkidle' });
-  await l.evaluate(() => document.fonts.ready); await l.screenshot({ path: OUT + 'logo.png' });
   await b.close(); console.log('ok');
 })();

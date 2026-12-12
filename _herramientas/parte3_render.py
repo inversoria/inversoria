@@ -1,7 +1,8 @@
 
 # ---------- Renderizado con mejoras SEO ----------
 import re
-ROOT = os.path.dirname(OUT.rstrip("/"))
+OUT = os.path.abspath(OUT)
+ROOT = os.path.dirname(OUT)
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 def fecha_h(s):
     y, m, d = s.split("-"); return f"{int(d)} de {MESES[int(m)-1]} de {y}"
@@ -168,5 +169,5 @@ sm += "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
 
 # ---------- Lista para imágenes de redes ----------
-json.dump([{"slug": a["slug"], "cat": a["cat"], "title": a["title"]} for a in ARTS], open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "og-list.json"), "w", encoding="utf-8"), ensure_ascii=False)
+json.dump([{"slug": a["slug"], "cat": a["cat"], "title": a["title"]} for a in ARTS], open(os.path.join(ROOT, "_herramientas", "og-list.json"), "w", encoding="utf-8"), ensure_ascii=False)
 print("ok", len(idx), "artículos")
