@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://inversoria.github.io/inversoria/sitemap.xml
+Sitemap: https://www.inversoria.net/sitemap.xml
