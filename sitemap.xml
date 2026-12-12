@@ -20,4 +20,19 @@
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.inversoria.net/aviso-legal.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.inversoria.net/privacidad.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.inversoria.net/cookies.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
