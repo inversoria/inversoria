@@ -316,6 +316,17 @@ section > .head { margin-bottom: 18px; }
 footer { padding-block: 10px 48px; }
 .legal { padding: 16px 20px; border-radius: 18px; color: var(--muted); font-size: .84rem; display: grid; gap: 6px; }
 .legal strong { color: var(--on-glass); font-weight: 600; }
+.legal .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+.legal .links a { color: var(--on-glass); }
+
+/* Patrocinador */
+.sponsor { border-color: rgba(218,185,106,.35); }
+.sponsor .ad-tag { display: inline-block; font-size: .66rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--glass-edge); border-radius: 6px; padding: 1px 7px; margin-bottom: 10px; }
+.sponsor h3 { font-family: var(--f-serif); font-weight: 600; font-size: 1.2rem; line-height: 1.25; margin: 6px 0 6px; }
+.sponsor p { margin: 0 0 14px; color: var(--on-glass); font-size: .9rem; }
+.sponsor .cta { display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px; border-radius: 999px; font: 600 .86rem var(--f-sans); text-decoration: none;
+  background: var(--gold-box); color: #F6E7C2; border: 1px solid rgba(218,185,106,.55); }
+.sponsor .cta:hover { background: #7A6C4B; }
 
 @media (max-width: 880px) {
   .grid-main, .forecast { grid-template-columns: 1fr; }
@@ -413,6 +424,13 @@ footer { padding-block: 10px 48px; }
         <div id="agenda"></div>
         <a class="jump" href="#semana">Ver todo lo que sale esta semana →</a>
       </div>
+      <div class="panel glass sponsor" id="patrocinador">
+        <span class="ad-tag">Publicidad</span>
+        <div class="kicker"><span>Patrocinador de la semana</span></div>
+        <h3>Este espacio puede ser <span class="grad-gold">tuyo</span></h3>
+        <p>Llega a una audiencia interesada en economía e inversión: presencia en la web durante una semana y mención en nuestros vídeos de Instagram, TikTok y YouTube.</p>
+        <a class="cta" href="mailto:inversoria01@gmail.com?subject=Patrocinio%20en%20InversorIA">Anúnciate aquí →</a>
+      </div>
     </aside>
   </section>
 </div>
@@ -491,6 +509,7 @@ footer { padding-block: 10px 48px; }
     <div class="legal glass">
       <strong>Contenido educativo · No es una recomendación de inversión.</strong>
       <span>Las noticias y cotizaciones se recopilan automáticamente de medios financieros cuatro veces al día (9:00, 13:00, 18:00 y 22:00) en días laborables. No son datos en tiempo real de una bolsa: pueden llevar unas horas de retraso y algunas cifras varían entre fuentes. El horario de las bolsas no tiene en cuenta festivos.</span>
+      <div class="links"><span>Contacto y publicidad: <a href="mailto:inversoria01@gmail.com">inversoria01@gmail.com</a></span></div>
     </div>
   </div>
 </footer>
