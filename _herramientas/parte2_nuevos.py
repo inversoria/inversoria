@@ -1,0 +1,326 @@
+
+art("que-es-un-etf", "Primeros pasos",
+ "Qué es un ETF y cómo funciona: guía fácil para empezar",
+ "Qué es un ETF, cómo funciona, qué diferencia hay con un fondo indexado, cuánto cuesta y qué riesgos tiene. Explicado sin tecnicismos.",
+ "2026-12-12", 7, """
+<p>Si has empezado a informarte sobre inversión, seguro que te has encontrado con la palabra <strong>ETF</strong>. Es uno de los productos más populares del mundo para invertir a largo plazo, pero también uno de los que más dudas genera. En esta guía te explicamos qué es un ETF, cómo funciona por dentro y en qué se diferencia de un fondo indexado, sin tecnicismos.</p>
+
+<h2>Qué es un ETF</h2>
+<p>ETF son las siglas de <em>Exchange Traded Fund</em>, que en español se traduce como <strong>fondo cotizado</strong>. Es un fondo de inversión que <strong>se compra y se vende en bolsa</strong>, igual que una acción.</p>
+<p>La mayoría de los ETF intentan <strong>copiar un índice</strong>: por ejemplo, el <a href="que-es-el-ibex-35.html">Ibex 35</a>, el S&amp;P 500 de Estados Unidos o un índice mundial con miles de empresas. Si el índice sube un 1 %, el ETF sube aproximadamente un 1 % (menos sus pequeños costes).</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Con un ETF compras de una sola vez <strong>un trocito de muchas empresas</strong>. En lugar de elegir acciones una a una, te llevas «la cesta entera».</p>
+</div>
+
+<h2>Cómo funciona un ETF por dentro</h2>
+<p>Una gestora (la empresa que crea el ETF) reúne el dinero de miles de inversores y compra los valores del índice que quiere copiar. Después divide todo ese patrimonio en participaciones que cotizan en bolsa durante todo el día.</p>
+<ul>
+  <li><strong>Precio en tiempo real:</strong> como cotiza en bolsa, su precio cambia a lo largo de la sesión y puedes comprar o vender en cualquier momento del horario de mercado.</li>
+  <li><strong>Valor liquidativo:</strong> es lo que valen de verdad los activos que hay dentro. Gracias a unos intermediarios llamados <em>creadores de mercado</em>, el precio en bolsa se mantiene muy cerca de ese valor.</li>
+  <li><strong>Diversificación automática:</strong> un ETF sobre un índice mundial puede contener más de mil empresas de decenas de países.</li>
+</ul>
+
+<h2>Tipos de ETF más comunes</h2>
+<h3>Según lo que copian</h3>
+<ul>
+  <li><strong>De acciones (renta variable):</strong> copian índices bursátiles, de un país, de una región o del mundo entero.</li>
+  <li><strong>De bonos (renta fija):</strong> invierten en deuda de gobiernos o empresas. Suelen moverse menos que los de acciones.</li>
+  <li><strong>De materias primas:</strong> siguen el precio del oro, del petróleo y otras.</li>
+  <li><strong>Sectoriales o temáticos:</strong> solo tecnología, energía, salud… Son más concentrados y, por tanto, más arriesgados.</li>
+</ul>
+<h3>Según qué hacen con los dividendos</h3>
+<ul>
+  <li><strong>De acumulación:</strong> los dividendos que cobran las empresas se reinvierten dentro del ETF. Es la forma más sencilla de aprovechar el <a href="interes-compuesto.html">interés compuesto</a>.</li>
+  <li><strong>De distribución:</strong> te pagan los dividendos periódicamente en tu cuenta.</li>
+</ul>
+<h3>Según cómo copian el índice</h3>
+<ul>
+  <li><strong>Réplica física:</strong> compran realmente las acciones del índice (todas o una muestra representativa).</li>
+  <li><strong>Réplica sintética:</strong> usan contratos financieros (permutas o <em>swaps</em>) con un banco para obtener la rentabilidad del índice. Añaden un pequeño riesgo de contraparte, que la normativa europea limita.</li>
+</ul>
+
+<h2>Cuánto cuesta un ETF</h2>
+<p>El coste principal es la <strong>comisión anual de gestión</strong>, que suele aparecer como <strong>TER</strong> (<em>Total Expense Ratio</em>) o «gastos corrientes». En los ETF que copian grandes índices suele ser muy baja, a menudo por debajo del 0,30 % al año. No se paga aparte: se descuenta poco a poco del valor del ETF.</p>
+<p>Además, al comprar y vender pagarás las <strong>comisiones de tu intermediario</strong> y existe una pequeña diferencia entre el precio de compra y el de venta (la <em>horquilla</em>). Por eso conviene comparar los costes totales antes de elegir dónde invertir.</p>
+
+<h2>ETF o fondo indexado: diferencias</h2>
+<p>Un <strong>fondo indexado</strong> también copia un índice, pero no cotiza en bolsa: compras y vendes participaciones a través de la gestora, a un único precio al día. En España hay una diferencia importante para muchos ahorradores:</p>
+<table>
+  <thead><tr><th></th><th>ETF</th><th>Fondo indexado</th></tr></thead>
+  <tbody>
+    <tr><td>Dónde se compra</td><td>En bolsa, a través de un bróker</td><td>En la gestora, banco o comercializadora</td></tr>
+    <tr><td>Precio</td><td>Cambia durante el día</td><td>Uno al día (valor liquidativo)</td></tr>
+    <tr><td>Traspasos sin tributar</td><td>En general, no</td><td>Sí, entre fondos, para personas físicas residentes en España</td></tr>
+    <tr><td>Aportaciones pequeñas y periódicas</td><td>Depende del bróker</td><td>Muy cómodas</td></tr>
+  </tbody>
+</table>
+<p>El <strong>régimen de traspasos</strong> permite pasar el dinero de un fondo a otro sin pagar impuestos en ese momento: solo tributas cuando lo vendes de verdad. Con los ETF, en general, cada venta con ganancia tributa en tu declaración de la renta. Ninguna opción es mejor siempre: depende de tus planes, de cuánto inviertas y de cómo prefieras hacerlo.</p>
+
+<h2>Ventajas y riesgos</h2>
+<h3>Ventajas</h3>
+<ul>
+  <li><strong>Diversificación</strong> con una sola compra.</li>
+  <li><strong>Costes bajos</strong> en comparación con muchos fondos de gestión activa.</li>
+  <li><strong>Transparencia:</strong> sabes qué índice siguen y puedes consultar su composición.</li>
+  <li><strong>Liquidez:</strong> se pueden vender en cualquier momento de la sesión.</li>
+</ul>
+<h3>Riesgos</h3>
+<ul>
+  <li><strong>Riesgo de mercado:</strong> si el índice cae un 30 %, tu ETF caerá más o menos lo mismo. Diversificar reduce el riesgo de que una empresa concreta te hunda, pero no el de que caiga todo el mercado.</li>
+  <li><strong>Riesgo de divisa:</strong> si el ETF invierte en dólares y el dólar baja frente al euro, pierdes parte de la rentabilidad (salvo que esté «cubierto» frente a la divisa).</li>
+  <li><strong>ETF complejos:</strong> existen ETF apalancados o inversos pensados para operaciones de muy corto plazo. No son adecuados para la mayoría de ahorradores.</li>
+</ul>
+
+<h2>Qué mirar antes de elegir un ETF</h2>
+<ol>
+  <li><strong>Qué índice copia</strong> y si encaja con lo que quieres (mundo, Europa, EE. UU., bonos…).</li>
+  <li><strong>El TER</strong> o gastos corrientes.</li>
+  <li><strong>El tamaño del fondo</strong>: los muy pequeños tienen más riesgo de cerrarse.</li>
+  <li><strong>Acumulación o distribución.</strong></li>
+  <li><strong>Que sea UCITS</strong>, la normativa europea que da más protección al inversor minorista, y leer su <strong>documento de datos fundamentales (KID)</strong>.</li>
+</ol>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Se puede perder dinero con un ETF?</h3>
+<p>Sí. Un ETF vale lo que valen los activos que tiene dentro. Si el mercado cae, el ETF también. Por eso suelen usarse pensando en el largo plazo, con dinero que no vayas a necesitar pronto.</p>
+<h3>¿Cuánto dinero hace falta para comprar un ETF?</h3>
+<p>El precio de una participación de un ETF puede ir desde unos pocos euros hasta varios cientos. Además, algunos intermediarios permiten comprar fracciones o hacer aportaciones periódicas pequeñas.</p>
+<h3>¿Es lo mismo un ETF que una acción?</h3>
+<p>No. Se compran igual, en bolsa, pero una acción es un trozo de una sola empresa, mientras que un ETF es un fondo con muchas empresas o activos dentro.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Un ETF es un fondo que cotiza en bolsa y normalmente copia un índice.</li>
+  <li>Permite diversificar con una sola compra y suele tener costes bajos.</li>
+  <li>Su valor sube y baja con el mercado: no es un producto sin riesgo.</li>
+  <li>En España, los fondos indexados tienen la ventaja fiscal de los traspasos; los ETF, en general, no.</li>
+</ul>
+""")
+
+art("interes-compuesto", "Primeros pasos",
+ "Interés compuesto: qué es y cómo hace crecer tu dinero (con ejemplos)",
+ "Qué es el interés compuesto, en qué se diferencia del simple y cuánto puede crecer tu ahorro con el tiempo. Con ejemplos en euros y la regla del 72.",
+ "2026-12-12", 6, """
+<p>Se le atribuye a Albert Einstein la frase de que el interés compuesto es «la fuerza más poderosa del universo» (aunque probablemente nunca la dijo). Sea de quien sea, la idea es buena: el interés compuesto es el motivo por el que <strong>empezar a ahorrar e invertir pronto</strong> marca tanta diferencia. Te lo explicamos con números.</p>
+
+<h2>Qué es el interés compuesto</h2>
+<p>El interés compuesto consiste en que <strong>los intereses que ganas se suman a tu dinero y empiezan a generar intereses ellos también</strong>. Es una bola de nieve: cuanto más rueda, más grande se hace, y más rápido crece.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Con interés simple ganas siempre sobre lo que pusiste al principio. Con interés compuesto ganas sobre lo que pusiste <strong>y sobre todo lo que ya has ganado</strong>.</p>
+</div>
+
+<h2>Interés simple frente a compuesto: un ejemplo</h2>
+<p>Imagina que inviertes <strong>10.000 €</strong> con una rentabilidad del <strong>5 % al año</strong>.</p>
+<ul>
+  <li>Con <strong>interés simple</strong>, cobras cada año 500 € (el 5 % de 10.000), pero no los reinviertes.</li>
+  <li>Con <strong>interés compuesto</strong>, los 500 € del primer año se suman y el segundo año ganas el 5 % sobre 10.500 €, es decir, 525 €. Y así sucesivamente.</li>
+</ul>
+<table>
+  <thead><tr><th>Años</th><th>Interés simple</th><th>Interés compuesto</th></tr></thead>
+  <tbody>
+    <tr><td>10</td><td>15.000 €</td><td>16.289 €</td></tr>
+    <tr><td>20</td><td>20.000 €</td><td>26.533 €</td></tr>
+    <tr><td>30</td><td>25.000 €</td><td>43.219 €</td></tr>
+  </tbody>
+</table>
+<p>Al principio la diferencia es pequeña, pero con los años se dispara. A los 30 años, el interés compuesto casi duplica el resultado del simple. <strong>El tiempo es el ingrediente principal.</strong></p>
+
+<h2>Con aportaciones mensuales: el ejemplo más realista</h2>
+<p>La mayoría de la gente no invierte una gran cantidad de golpe, sino un poco cada mes. Supongamos que aportas <strong>100 € al mes</strong> con una rentabilidad media del <strong>5 % anual</strong>:</p>
+<table>
+  <thead><tr><th>Años</th><th>Has aportado</th><th>Tendrías</th><th>De los cuales, intereses</th></tr></thead>
+  <tbody>
+    <tr><td>10</td><td>12.000 €</td><td>15.528 €</td><td>3.528 €</td></tr>
+    <tr><td>20</td><td>24.000 €</td><td>41.103 €</td><td>17.103 €</td></tr>
+    <tr><td>30</td><td>36.000 €</td><td>83.226 €</td><td>47.226 €</td></tr>
+  </tbody>
+</table>
+<p>Fíjate en los 30 años: más de la mitad del dinero final <strong>no lo has puesto tú</strong>, lo han generado los propios intereses. Y entre el año 20 y el 30 el patrimonio se duplica, aunque solo aportas 12.000 € más.</p>
+<p class="meta">Cálculo con capitalización mensual y una rentabilidad constante del 5 % anual. Es un ejemplo ilustrativo: en la realidad las rentabilidades varían cada año, pueden ser negativas y no se descuentan impuestos ni comisiones.</p>
+
+<h2>La regla del 72</h2>
+<p>Un truco muy útil para calcular de cabeza: <strong>divide 72 entre la rentabilidad anual</strong> y obtendrás, aproximadamente, los años que tarda tu dinero en duplicarse.</p>
+<ul>
+  <li>Al 4 % anual: 72 ÷ 4 = <strong>18 años</strong>.</li>
+  <li>Al 6 % anual: 72 ÷ 6 = <strong>12 años</strong>.</li>
+  <li>Al 8 % anual: 72 ÷ 8 = <strong>9 años</strong>.</li>
+</ul>
+<p>La misma regla sirve para la <a href="que-es-la-inflacion.html">inflación</a>, pero al revés: con una inflación del 3 %, los precios se duplican en unos 24 años, es decir, tu dinero parado pierde la mitad de su poder de compra.</p>
+
+<h2>Los tres ingredientes del interés compuesto</h2>
+<ol>
+  <li><strong>Tiempo:</strong> es el factor más potente. Empezar diez años antes suele importar más que aportar un poco más cada mes.</li>
+  <li><strong>Rentabilidad:</strong> unas décimas más al año se notan mucho a largo plazo. Por eso los <strong>costes</strong> importan: una comisión del 1,5 % anual frente a una del 0,2 % puede comerse una parte enorme del resultado final.</li>
+  <li><strong>Constancia:</strong> aportar de forma periódica y <strong>reinvertir</strong> lo que ganas (por ejemplo, con productos de acumulación como algunos <a href="que-es-un-etf.html">ETF</a> o fondos indexados).</li>
+</ol>
+
+<h2>El lado oscuro: el interés compuesto también juega en contra</h2>
+<p>Funciona igual con las deudas. Las <strong>tarjetas revolving</strong> y algunos préstamos al consumo con intereses altos hacen que la deuda crezca sobre sí misma. Antes de invertir, suele ser prioritario <strong>eliminar deudas caras</strong> y tener un colchón para imprevistos.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Dónde se aplica el interés compuesto?</h3>
+<p>En cualquier producto en el que los rendimientos se reinvierten: depósitos que renuevas con los intereses, fondos y ETF de acumulación, o acciones cuyos dividendos vuelves a invertir.</p>
+<h3>¿Es seguro conseguir un 5 % al año?</h3>
+<p>No. El 5 % de los ejemplos es solo una cifra para ilustrar el cálculo. Los productos con más rentabilidad esperada, como la bolsa, también tienen más riesgo y años con pérdidas.</p>
+<h3>¿Cuánto tengo que invertir para empezar?</h3>
+<p>Muy poco. Lo importante del interés compuesto no es la cantidad inicial, sino el tiempo y la constancia.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>El interés compuesto hace que tus ganancias generen nuevas ganancias.</li>
+  <li>El tiempo es su gran aliado: empezar pronto marca la diferencia.</li>
+  <li>Los costes y la inflación le restan fuerza; las deudas caras lo vuelven en tu contra.</li>
+</ul>
+""")
+
+art("que-es-la-inflacion", "Ahorro",
+ "Qué es la inflación y cómo afecta a tu dinero",
+ "Qué es la inflación, cómo se mide con el IPC, por qué sube, qué es la inflación subyacente y cómo protege tu ahorro. Con ejemplos sencillos.",
+ "2026-12-12", 6, """
+<p>«Todo está más caro». Esa frase resume lo que es la inflación. Pero detrás hay mucho más: la inflación decide cuánto valen tus ahorros dentro de unos años, influye en tu hipoteca y es la principal preocupación de los bancos centrales. Te lo explicamos de forma sencilla.</p>
+
+<h2>Qué es la inflación</h2>
+<p>La inflación es la <strong>subida generalizada y sostenida de los precios</strong> de bienes y servicios. Si la inflación es del 3 %, de media, lo que hoy cuesta 100 € costará 103 € dentro de un año.</p>
+<p>Dicho de otra forma: con la inflación, <strong>tu dinero compra menos cosas</strong>. Tu billete de 50 € sigue siendo de 50 €, pero llena menos el carro de la compra.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>La inflación no te quita dinero de la cuenta, te quita <strong>poder de compra</strong>. Por eso el dinero parado pierde valor con el tiempo.</p>
+</div>
+
+<h2>Cómo se mide: el IPC</h2>
+<p>En España, la inflación se mide con el <strong>Índice de Precios de Consumo (IPC)</strong>, que publica el <strong>Instituto Nacional de Estadística (INE)</strong> cada mes. Se calcula siguiendo los precios de una «cesta» con cientos de productos y servicios que compran los hogares: alimentos, luz, transporte, alquiler, ropa, ocio…</p>
+<p>Para comparar entre países de la zona euro se usa el <strong>IPCA</strong> (índice armonizado), que es el que vigila el <strong>Banco Central Europeo</strong>.</p>
+
+<h3>Inflación general y subyacente</h3>
+<ul>
+  <li><strong>General:</strong> incluye todos los precios de la cesta.</li>
+  <li><strong>Subyacente:</strong> excluye los más volátiles, como la energía y los alimentos no elaborados. Sirve para ver la tendencia de fondo sin el «ruido» de, por ejemplo, una subida puntual del petróleo.</li>
+</ul>
+<p>Los mercados prestan mucha atención a ambas. Lo puedes seguir en el calendario de la pestaña <a href="../#semana">«Esta semana»</a> y aprender a leer estos datos en nuestro análisis sobre el <a href="calendario-economico.html">calendario económico</a>.</p>
+
+<h2>Por qué suben los precios</h2>
+<ol>
+  <li><strong>Más demanda que oferta:</strong> si la gente quiere comprar más de lo que las empresas pueden producir, los precios suben.</li>
+  <li><strong>Costes más altos:</strong> cuando se encarecen la energía, las materias primas o el transporte, las empresas trasladan parte de esa subida a los precios.</li>
+  <li><strong>Expectativas:</strong> si todos esperan que los precios suban, se piden subidas de sueldo y se suben precios «por si acaso», lo que alimenta más inflación.</li>
+</ol>
+
+<h2>Cuánto afecta a tus ahorros: un ejemplo</h2>
+<p>Imagina que guardas <strong>1.000 €</strong> en casa o en una cuenta que no paga nada durante 10 años:</p>
+<table>
+  <thead><tr><th>Inflación media anual</th><th>Lo que podrás comprar con esos 1.000 € dentro de 10 años (en euros de hoy)</th></tr></thead>
+  <tbody>
+    <tr><td>2 %</td><td>820 €</td></tr>
+    <tr><td>3 %</td><td>744 €</td></tr>
+  </tbody>
+</table>
+<p>Con una inflación del 3 %, en diez años habrías perdido una cuarta parte de tu poder de compra sin tocar un solo euro.</p>
+
+<h3>Rentabilidad nominal y rentabilidad real</h3>
+<p>Si un depósito te paga un 4 % y la inflación es del 3 %, tu <strong>rentabilidad real</strong> es de aproximadamente un 1 %. Esa es la que de verdad indica si te estás haciendo más rico o más pobre. Si un producto paga menos que la inflación, <strong>en términos reales estás perdiendo</strong>.</p>
+
+<h2>Qué hacen los bancos centrales</h2>
+<p>El BCE y la Reserva Federal tienen como objetivo una inflación cercana al <strong>2 %</strong> a medio plazo. Cuando la inflación se dispara, <strong>suben los tipos de interés</strong> para enfriar la economía; cuando está muy baja, los bajan. Lo explicamos con detalle en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>, y cómo eso llega a tu hipoteca en el artículo sobre el <a href="euribor-hipoteca.html">Euríbor</a>.</p>
+
+<h2>Cómo afecta a cada cosa</h2>
+<ul>
+  <li><strong>Ahorro en efectivo:</strong> pierde valor real.</li>
+  <li><strong>Sueldos:</strong> si suben menos que los precios, el poder adquisitivo baja.</li>
+  <li><strong>Deudas a tipo fijo:</strong> en términos reales «pesan» menos con el tiempo.</li>
+  <li><strong>Hipotecas variables:</strong> pueden encarecerse si el BCE sube tipos para frenar la inflación.</li>
+  <li><strong>Bolsa:</strong> a largo plazo, las empresas pueden subir sus precios y sus beneficios, aunque en periodos de inflación alta y tipos al alza la bolsa suele sufrir.</li>
+  <li><strong>Oro y materias primas:</strong> históricamente se han usado como refugio, aunque su comportamiento no siempre acompaña.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Es mala toda la inflación?</h3>
+<p>No. Una inflación baja y estable (alrededor del 2 %) se considera sana. El problema son la inflación alta o la deflación (caída generalizada de precios), que pueden frenar el consumo y la inversión.</p>
+<h3>¿Cuándo se publica el IPC en España?</h3>
+<p>El INE publica cada mes un dato adelantado a final de mes y el dato definitivo a mediados del mes siguiente.</p>
+<h3>¿Cómo puedo proteger mis ahorros de la inflación?</h3>
+<p>La idea general es que tu dinero obtenga una rentabilidad igual o superior a la inflación, siempre según tu plazo y el riesgo que puedas asumir. Entender el <a href="interes-compuesto.html">interés compuesto</a> es un buen punto de partida.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>La inflación es la subida generalizada de los precios y reduce tu poder de compra.</li>
+  <li>En España se mide con el IPC del INE; el BCE vigila el IPCA de la zona euro.</li>
+  <li>Lo que importa es la rentabilidad real: la que te queda después de descontar la inflación.</li>
+</ul>
+""")
+
+art("que-es-el-ibex-35", "Bolsa",
+ "Qué es el Ibex 35, cómo funciona y qué empresas lo forman",
+ "Qué es el Ibex 35, cómo se calcula, quién decide qué empresas entran y salen, en qué horario cotiza y cómo se puede invertir en él.",
+ "2026-12-12", 6, """
+<p>Cada día, en las noticias, escuchas frases como «el Ibex 35 sube un 1 %» o «el Ibex pierde los 11.000 puntos». Es el termómetro de la bolsa española. Te explicamos qué es, cómo se calcula y por qué importa.</p>
+
+<h2>Qué es el Ibex 35</h2>
+<p>El Ibex 35 es el <strong>principal índice de la Bolsa española</strong>. Agrupa a las <strong>35 empresas con más liquidez</strong> (las que más se negocian) que cotizan en el mercado continuo de las bolsas españolas. Lo elabora y publica <strong>BME</strong> (Bolsas y Mercados Españoles).</p>
+<p>Un índice es como una «media» de lo que hacen sus empresas. Cuando dicen que el Ibex sube, significa que, en conjunto y según su peso, las acciones que lo forman han subido.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>El Ibex 35 no es una empresa ni algo que se compre directamente: es un <strong>indicador</strong> que resume cómo van las grandes empresas cotizadas en España.</p>
+</div>
+
+<h2>Un poco de historia</h2>
+<p>El Ibex 35 comenzó a calcularse oficialmente en <strong>enero de 1992</strong>, con un valor base de <strong>3.000 puntos</strong> fijado a 29 de diciembre de 1989. Desde entonces ha vivido la burbuja tecnológica, la crisis financiera de 2008, la crisis de deuda europea, la pandemia y muchos otros ciclos.</p>
+
+<h2>Cómo se calcula</h2>
+<p>Es un índice <strong>ponderado por capitalización ajustada por <em>free float</em></strong>. Dicho fácil:</p>
+<ul>
+  <li><strong>Capitalización:</strong> lo que vale una empresa en bolsa (precio de la acción × número de acciones).</li>
+  <li><strong><em>Free float</em> o capital flotante:</strong> solo cuenta la parte de las acciones que se negocia libremente, sin las que están en manos de accionistas estables.</li>
+</ul>
+<p>Resultado: <strong>las empresas más grandes pesan más</strong>. Por eso un movimiento fuerte de los grandes bancos o de las grandes compañías energéticas y de distribución mueve mucho más el índice que el de una empresa pequeña.</p>
+
+<h2>Qué empresas forman el Ibex 35</h2>
+<p>La composición cambia con el tiempo, pero suele incluir a grandes compañías de sectores como:</p>
+<ul>
+  <li><strong>Banca:</strong> Santander, BBVA, CaixaBank, Sabadell, Bankinter…</li>
+  <li><strong>Energía y eléctricas:</strong> Iberdrola, Repsol, Endesa, Naturgy, Redeia…</li>
+  <li><strong>Consumo y distribución:</strong> Inditex.</li>
+  <li><strong>Telecomunicaciones:</strong> Telefónica.</li>
+  <li><strong>Infraestructuras y turismo:</strong> Aena, Ferrovial, ACS, Amadeus, IAG…</li>
+</ul>
+<p>Puedes consultar la lista actualizada en la web de BME. Ten en cuenta que el índice está muy concentrado en <strong>banca y energía</strong>, algo que lo diferencia de índices como el Nasdaq, dominado por la tecnología.</p>
+<p class="meta">Mencionamos estas empresas solo como ejemplo de la composición del índice. No es una recomendación de compra ni de venta.</p>
+
+<h2>Quién decide qué empresas entran y salen</h2>
+<p>Un <strong>Comité Asesor Técnico</strong> revisa la composición del índice en sus reuniones ordinarias de <strong>junio y diciembre</strong>, y puede convocar reuniones extraordinarias. Analiza sobre todo el volumen de negociación y la capitalización de cada empresa. Cuando una compañía entra o sale, los fondos que copian el índice tienen que comprar o vender sus acciones, lo que puede mover su cotización.</p>
+
+<h2>Horario de cotización</h2>
+<p>El Ibex 35 se calcula durante la sesión del mercado continuo, de <strong>9:00 a 17:30</strong> (hora peninsular española), con una subasta de cierre posterior. Puedes ver si la bolsa de Madrid está abierta en los relojes de mercado de la <a href="../">portada de InversorIA</a>.</p>
+
+<h2>Ibex 35 con dividendos</h2>
+<p>El Ibex 35 «normal» es un índice de precios: <strong>no incluye los dividendos</strong> que reparten las empresas. Como la bolsa española reparte bastantes dividendos, existe también el <strong>Ibex 35 con dividendos</strong>, que los suma. A largo plazo, la diferencia entre ambos es muy grande, otra muestra del poder del <a href="interes-compuesto.html">interés compuesto</a>.</p>
+
+<h2>Cómo se puede invertir en el Ibex 35</h2>
+<ul>
+  <li><strong>Fondos indexados y <a href="que-es-un-etf.html">ETF</a></strong> que replican el índice: te dan exposición a las 35 empresas a la vez.</li>
+  <li><strong>Acciones individuales</strong> de las empresas que lo forman.</li>
+  <li><strong>Productos derivados</strong> (futuros, opciones, CFD…): son complejos y de alto riesgo, y no son adecuados para la mayoría de inversores particulares.</li>
+</ul>
+<p>Invertir solo en un índice de un país supone poca diversificación geográfica. Por eso muchos inversores lo combinan con índices europeos o mundiales.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué significa que el Ibex «gana 100 puntos»?</h3>
+<p>Que el valor del índice ha subido 100 puntos. Para entender si es mucho o poco, es mejor mirar el porcentaje: 100 puntos sobre 10.000 es un 1 %.</p>
+<h3>¿Qué mueve al Ibex 35?</h3>
+<p>Los resultados de las empresas, los datos económicos, las decisiones del BCE sobre los tipos de interés (muy importantes por el peso de la banca), el precio de la energía y lo que hagan Wall Street y el resto de bolsas europeas.</p>
+<h3>¿Es lo mismo el Ibex 35 que la Bolsa de Madrid?</h3>
+<p>No exactamente. En la bolsa cotizan muchas más empresas; el Ibex 35 solo recoge las 35 más líquidas.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>El Ibex 35 es el índice de referencia de la bolsa española y agrupa a las 35 empresas más líquidas.</li>
+  <li>Las empresas más grandes pesan más; la banca y la energía tienen mucho peso.</li>
+  <li>Un comité revisa su composición en junio y diciembre.</li>
+  <li>Se puede invertir en él a través de fondos indexados y ETF, entre otras vías.</li>
+</ul>
+""")
