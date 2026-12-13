@@ -324,3 +324,210 @@ art("que-es-el-ibex-35", "Bolsa",
   <li>Se puede invertir en él a través de fondos indexados y ETF, entre otras vías.</li>
 </ul>
 """)
+
+art("letras-del-tesoro", "Ahorro",
+ "Letras del Tesoro: qué son, cuánto rentan y cómo comprarlas",
+ "Qué son las Letras del Tesoro, cómo se calcula su rentabilidad, cómo se compran en las subastas, cómo tributan y qué riesgos tienen. Con ejemplos.",
+ "2026-12-13", 7, """
+<p>Cuando los tipos de interés suben, las <strong>Letras del Tesoro</strong> vuelven a aparecer en todas las conversaciones sobre ahorro. Son uno de los productos más sencillos y conocidos para guardar dinero a corto plazo en España. Te lo explicamos paso a paso.</p>
+
+<h2>Qué son las Letras del Tesoro</h2>
+<p>Las Letras del Tesoro son <strong>deuda pública a corto plazo</strong> que emite el Estado español a través del Tesoro Público. Cuando compras una letra, le estás prestando dinero al Estado durante unos meses y, a cambio, al vencimiento te devuelve una cantidad algo mayor que la que pusiste.</p>
+<p>Sus características básicas son:</p>
+<ul>
+  <li><strong>Plazos:</strong> se emiten a 3, 6, 9 y 12 meses.</li>
+  <li><strong>Importe mínimo:</strong> 1.000 euros de valor nominal, y a partir de ahí en múltiplos de 1.000 euros.</li>
+  <li><strong>Emisor:</strong> el Reino de España, por lo que se consideran uno de los activos de menor riesgo para un ahorrador español.</li>
+  <li><strong>Forma de pago:</strong> no pagan intereses periódicos; la ganancia está en la diferencia entre lo que pagas y lo que cobras al final.</li>
+</ul>
+<p>Forman parte de la llamada <strong>renta fija</strong>, igual que los bonos y obligaciones del Estado, que son a plazos más largos.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Con una Letra del Tesoro <strong>pagas hoy menos de 1.000 euros</strong> y, al vencimiento, el Estado te devuelve <strong>1.000 euros exactos</strong>. La diferencia es tu rentabilidad.</p>
+</div>
+
+<h2>Cómo funcionan: se compran «al descuento»</h2>
+<p>Las letras se emiten <strong>al descuento</strong>. Eso significa que no te pagan un interés aparte: directamente las compras por debajo de su valor nominal. Si la letra vale 1.000 euros al vencimiento y tú pagaste 970, has ganado 30 euros.</p>
+<p>El tipo siempre se expresa en términos anuales, como en un depósito. El precio exacto se calcula a partir del tipo de interés que sale de la subasta y del número de días hasta el vencimiento. Para plazos de hasta un año, el Tesoro usa una base de 360 días. La fórmula simplificada es:</p>
+<p><strong>Precio = 1.000 / (1 + tipo × días / 360)</strong></p>
+
+<h3>Ejemplo numérico</h3>
+<p>Imagina una letra a 12 meses (364 días) con un tipo del 3 % y otra a 6 meses (182 días) con un tipo del 2,8 %. Son cifras <strong>puramente ilustrativas</strong>, no los tipos de una subasta concreta:</p>
+<table>
+  <thead><tr><th>Letra</th><th>Tipo (ejemplo)</th><th>Pagas hoy</th><th>Cobras al vencer</th><th>Ganancia bruta</th></tr></thead>
+  <tbody>
+    <tr><td>12 meses (364 días)</td><td>3,0 %</td><td>970,56 €</td><td>1.000 €</td><td>29,44 €</td></tr>
+    <tr><td>6 meses (182 días)</td><td>2,8 %</td><td>986,04 €</td><td>1.000 €</td><td>13,96 €</td></tr>
+  </tbody>
+</table>
+
+<h2>Cuánto rentan las Letras del Tesoro</h2>
+<p>La rentabilidad no es fija: <strong>la decide el mercado en cada subasta</strong>. Depende sobre todo de los tipos de interés del Banco Central Europeo. Cuando el BCE sube los tipos, las letras tienden a pagar más; cuando los baja, pagan menos. Lo explicamos en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos de interés</a>.</p>
+<p>Tras cada subasta, el Tesoro Público publica en su web oficial (tesoro.es) varios datos. Los que más verás en las noticias son:</p>
+<ul>
+  <li><strong>Tipo marginal:</strong> el tipo más bajo que el Tesoro ha aceptado en la subasta. Es el que se suele citar en los titulares.</li>
+  <li><strong>Tipo medio:</strong> la media ponderada de todas las peticiones aceptadas. Es el que obtiene quien hace una petición no competitiva (lo vemos más abajo).</li>
+  <li><strong>Precio medio:</strong> lo que se paga de media por cada 100 euros de valor nominal.</li>
+</ul>
+<p>Como los tipos cambian de una subasta a otra, aquí no damos una cifra «de hoy». Si quieres el dato actualizado, consulta los resultados de la última subasta en la web del Tesoro Público, y si te interesa saber cuándo hay subasta o cuándo se reúne el BCE, échale un vistazo a la sección <a href="../#semana">Esta semana</a> de la portada.</p>
+
+<h3>La rentabilidad que importa es la real</h3>
+<p>Ganar un 3 % parece bien, pero si la inflación está en el 2,5 %, tu ganancia real es de aproximadamente medio punto. Por eso conviene comparar siempre la rentabilidad de las letras con la inflación, como explicamos en <a href="que-es-la-inflacion.html">qué es la inflación y cómo afecta a tu dinero</a>.</p>
+
+<h2>Cómo se compran las Letras del Tesoro</h2>
+<p>Hay dos grandes caminos:</p>
+<h3>1. Directamente al Tesoro, en la subasta</h3>
+<p>Puedes abrir una <strong>Cuenta Directa</strong> en el Banco de España, que es quien gestiona las compras de particulares para el Tesoro. Se puede hacer por internet (con certificado digital, Cl@ve o DNI electrónico) o de forma presencial en las sucursales del Banco de España. Desde la cuenta pides las letras antes de la subasta y, si se adjudican, el dinero se carga en la cuenta bancaria que hayas indicado. Mantener la Cuenta Directa no tiene comisiones.</p>
+<p>Al hacer la petición puedes elegir entre dos tipos:</p>
+<ul>
+  <li><strong>No competitiva:</strong> no indicas precio. Aceptas el precio medio que salga de la subasta. Es la opción más habitual entre particulares porque es sencilla y siempre se adjudica.</li>
+  <li><strong>Competitiva:</strong> indicas el precio máximo que estás dispuesto a pagar. Si tu precio queda por debajo del que acepta el Tesoro, tu petición se queda fuera.</li>
+</ul>
+
+<h3>2. A través de un banco o intermediario</h3>
+<p>Muchas entidades financieras permiten comprar letras, tanto en la subasta como en el mercado secundario (letras ya emitidas que alguien vende). Es cómodo si ya trabajas con esa entidad, pero conviene revisar sus <strong>comisiones de compra, custodia y venta</strong>, porque con importes pequeños pueden comerse buena parte de la rentabilidad.</p>
+
+<h2>Cómo tributan</h2>
+<p>La ganancia de una letra es un <strong>rendimiento del capital mobiliario</strong> y se declara en la base del ahorro del IRPF, igual que los intereses de un depósito. Los tramos de la base del ahorro van del <strong>19 %</strong> (primeros 6.000 euros) en adelante, subiendo de forma progresiva para importes más altos.</p>
+<p>Una particularidad: las letras <strong>no tienen retención</strong> en el momento de cobrar. Es decir, recibes los 1.000 euros completos y la factura fiscal llega con la declaración de la renta del año en que vencen. En el ejemplo anterior, si la ganancia de 29,44 euros tributa al 19 %, pagarías unos 5,59 euros.</p>
+
+<h2>Ventajas e inconvenientes</h2>
+<h3>Ventajas</h3>
+<ul>
+  <li><strong>Riesgo muy bajo:</strong> el emisor es el Estado.</li>
+  <li><strong>Sencillez:</strong> sabes desde el principio cuánto vas a cobrar si las mantienes hasta el vencimiento.</li>
+  <li><strong>Plazos cortos:</strong> útiles para dinero que vas a necesitar en unos meses.</li>
+  <li><strong>Sin comisiones</strong> si las compras directamente en el Banco de España.</li>
+</ul>
+<h3>Inconvenientes</h3>
+<ul>
+  <li><strong>Liquidez limitada:</strong> si necesitas el dinero antes del vencimiento, tendrás que venderlas en el mercado y el precio dependerá de cómo estén los tipos en ese momento. Podrías recuperar algo menos de lo esperado.</li>
+  <li><strong>Rentabilidad modesta:</strong> sirven para conservar el ahorro, no para hacerlo crecer mucho a largo plazo.</li>
+  <li><strong>Riesgo de reinversión:</strong> si los tipos bajan, la siguiente letra que compres rentará menos.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Puedo perder dinero con una Letra del Tesoro?</h3>
+<p>Si la mantienes hasta el vencimiento, cobrarás los 1.000 euros por letra salvo un impago del Estado, algo muy improbable. Sí podrías obtener menos de lo previsto si la vendes antes de tiempo en un momento en que los tipos hayan subido.</p>
+<h3>¿Las Letras del Tesoro están cubiertas por el Fondo de Garantía de Depósitos?</h3>
+<p>No, porque no son depósitos bancarios: son deuda pública. Su respaldo es el propio Estado, no el Fondo de Garantía, que solo cubre los depósitos en entidades de crédito hasta 100.000 euros por titular y entidad.</p>
+<h3>¿Es mejor una letra a 3 meses o a 12 meses?</h3>
+<p>Depende de cuándo vayas a necesitar el dinero. Lo importante es que el plazo encaje con tus planes para no tener que vender antes. Si dudas, el <a href="interes-compuesto.html">interés compuesto</a> te ayuda a entender por qué el tiempo pesa tanto en cualquier ahorro.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Las Letras del Tesoro son deuda pública española a 3, 6, 9 y 12 meses, con un mínimo de 1.000 euros.</li>
+  <li>Se compran por menos de su valor nominal y al vencer cobras 1.000 euros por letra.</li>
+  <li>La rentabilidad la fija cada subasta y depende en gran medida de los tipos del BCE.</li>
+  <li>Se pueden comprar sin comisiones en la Cuenta Directa del Banco de España o a través de entidades financieras.</li>
+  <li>La ganancia tributa en la base del ahorro del IRPF y no tiene retención.</li>
+</ul>
+<p class="meta">Contenido informativo. Los ejemplos numéricos son ilustrativos y no reflejan los tipos de ninguna subasta concreta. No es una recomendación de inversión.</p>
+""")
+
+art("fondo-indexado-o-etf", "Primeros pasos",
+ "Fondo indexado o ETF: diferencias y cuál elegir según tu caso",
+ "Fondo indexado o ETF: en qué se parecen, en qué se diferencian (compra, comisiones, traspasos e impuestos) y cómo saber cuál encaja mejor contigo.",
+ "2026-12-13", 7, """
+<p>Has decidido invertir a largo plazo copiando un índice y te encuentras con la gran duda: <strong>¿fondo indexado o ETF?</strong> Los dos sirven para lo mismo, replicar un índice con costes bajos, pero en España hay diferencias prácticas importantes, sobre todo en impuestos. Te las explicamos sin tecnicismos para que puedas decidir qué encaja mejor contigo.</p>
+
+<h2>En qué se parecen</h2>
+<p>Un <strong>fondo indexado</strong> y un <strong>ETF</strong> (fondo cotizado) tienen el mismo objetivo: <strong>copiar el comportamiento de un índice</strong>, como el <a href="que-es-el-ibex-35.html">Ibex 35</a>, el S&amp;P 500 o un índice mundial. No intentan batir al mercado, sino seguirlo de la forma más fiel y barata posible.</p>
+<ul>
+  <li>Los dos te dan <strong>diversificación</strong>: con una sola compra tienes un trocito de decenas, cientos o miles de empresas.</li>
+  <li>Los dos tienen <strong>costes de gestión bajos</strong> comparados con los fondos de gestión activa.</li>
+  <li>Los dos pueden ser de <strong>acumulación</strong> (reinvierten los dividendos) o de <strong>distribución</strong> (te los pagan).</li>
+  <li>En los dos casos, tu dinero está separado del patrimonio de la gestora.</li>
+</ul>
+<p>Si quieres repasar cómo funciona un ETF por dentro, lo tienes en nuestra <a href="que-es-un-etf.html">guía sobre qué es un ETF</a>.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Fondo indexado y ETF pueden invertir <strong>en exactamente lo mismo</strong>. Lo que cambia es <strong>cómo se compran, cuánto cuestan en la práctica y cómo tributan</strong> cuando quieres mover el dinero.</p>
+</div>
+
+<h2>Las diferencias principales</h2>
+<table>
+  <thead><tr><th></th><th>Fondo indexado</th><th>ETF</th></tr></thead>
+  <tbody>
+    <tr><td>Dónde se compra</td><td>A la gestora o a un comercializador</td><td>En bolsa, a través de un intermediario</td></tr>
+    <tr><td>Precio</td><td>Un único valor liquidativo al día</td><td>Cotización continua durante la sesión</td></tr>
+    <tr><td>Traspasos sin pagar impuestos</td><td>Sí (personas físicas residentes en España)</td><td>No, en general</td></tr>
+    <tr><td>Aportaciones periódicas automáticas</td><td>Muy sencillas</td><td>Depende del intermediario</td></tr>
+    <tr><td>Comisiones de compraventa</td><td>Normalmente no</td><td>Sí, las del intermediario</td></tr>
+    <tr><td>Oferta disponible</td><td>Más limitada</td><td>Muy amplia</td></tr>
+  </tbody>
+</table>
+
+<h3>1. Cómo se compran y a qué precio</h3>
+<p>El ETF cotiza en bolsa, así que puedes comprarlo o venderlo en cualquier momento del horario de mercado y sabes el precio al instante. El fondo indexado, en cambio, tiene <strong>un solo precio al día</strong> (el valor liquidativo), que se calcula al cierre. Das la orden y no sabes el precio exacto hasta después.</p>
+<p>Para un inversor a largo plazo, esta diferencia importa poco: no se trata de acertar con el minuto de entrada, sino de mantener la inversión durante años.</p>
+
+<h3>2. Los traspasos: la gran diferencia en España</h3>
+<p>En España, las personas físicas residentes pueden pasar dinero de un fondo de inversión a otro <strong>sin pagar impuestos en ese momento</strong>. Es lo que se llama <strong>traspaso</strong>. La ganancia no desaparece: simplemente se aplaza hasta que vendas de verdad y saques el dinero.</p>
+<p>Con los ETF, en general, esto no es posible: si vendes uno para comprar otro, <strong>tributas por la ganancia en ese momento</strong>.</p>
+<p>Veamos un <strong>ejemplo ilustrativo</strong>. Inviertes 10.000 euros y, con los años, se convierten en 15.000. Decides cambiar de producto:</p>
+<ul>
+  <li><strong>Con un fondo indexado</strong> haces un traspaso: los 15.000 euros pasan íntegros al nuevo fondo.</li>
+  <li><strong>Con un ETF</strong> vendes: la ganancia de 5.000 euros tributa al 19 % (primer tramo de la base del ahorro), es decir, 950 euros. Te quedan 14.050 euros para reinvertir.</li>
+</ul>
+<p>Si después ese dinero crece un 5 % anual durante 10 años más, la diferencia se amplía:</p>
+<table>
+  <thead><tr><th>Caso</th><th>Capital reinvertido</th><th>Tras 10 años al 5 % anual</th></tr></thead>
+  <tbody>
+    <tr><td>Fondo indexado (traspaso)</td><td>15.000 €</td><td>24.433 €</td></tr>
+    <tr><td>ETF (venta y compra)</td><td>14.050 €</td><td>22.886 €</td></tr>
+  </tbody>
+</table>
+<p>Son unos <strong>1.547 euros de diferencia</strong> antes de impuestos finales, por el simple hecho de que los 950 euros siguieron trabajando dentro del fondo gracias al <a href="interes-compuesto.html">interés compuesto</a>. Ojo: con el fondo, esos impuestos se pagarán igualmente cuando se venda al final; la ventaja es haberlos aplazado.</p>
+<p>Si nunca piensas cambiar de producto, esta ventaja pierde peso. Pero muchas personas acaban ajustando su cartera con los años (por ejemplo, pasando parte a renta fija al acercarse la jubilación), y ahí el traspaso marca la diferencia.</p>
+
+<h3>3. Comisiones y costes</h3>
+<p>Los dos tienen un <strong>coste anual de gestión</strong> (a menudo llamado TER o gastos corrientes) que se descuenta automáticamente del valor del producto. En los productos indexados suele ser bajo, pero cada décima cuenta a largo plazo. Un ejemplo ilustrativo con 10.000 euros durante 20 años y una rentabilidad bruta del 6 % anual:</p>
+<table>
+  <thead><tr><th>Coste anual</th><th>Capital tras 20 años</th></tr></thead>
+  <tbody>
+    <tr><td>0,10 %</td><td>31.472 €</td></tr>
+    <tr><td>0,20 %</td><td>30.883 €</td></tr>
+    <tr><td>0,50 %</td><td>29.178 €</td></tr>
+  </tbody>
+</table>
+<p>Además del coste de gestión, en los ETF hay que sumar las <strong>comisiones de compraventa</strong> del intermediario y, a veces, de <strong>custodia</strong>. En los fondos indexados no suele haber comisión por comprar o vender, aunque conviene comprobarlo en el folleto. Si haces aportaciones pequeñas cada mes, las comisiones por operación de un ETF pueden pesar bastante.</p>
+
+<h3>4. Oferta y flexibilidad</h3>
+<p>El mundo de los ETF es enorme: hay ETF de casi cualquier índice, región, sector o tipo de bono. La oferta de fondos indexados disponibles para el inversor español es más reducida, aunque cubre los índices más habituales (mundo, Estados Unidos, Europa, emergentes, renta fija).</p>
+
+<h2>Cuál elegir según tu caso</h2>
+<h3>Puede encajarte mejor un fondo indexado si…</h3>
+<ul>
+  <li>Inviertes a largo plazo y quieres <strong>aportar una cantidad fija cada mes</strong> de forma automática.</li>
+  <li>Crees que en el futuro querrás <strong>cambiar o reequilibrar</strong> tu cartera sin pagar impuestos por el camino.</li>
+  <li>Prefieres <strong>no estar pendiente</strong> de cotizaciones ni de órdenes de bolsa.</li>
+</ul>
+<h3>Puede encajarte mejor un ETF si…</h3>
+<ul>
+  <li>Buscas un índice o un tipo de activo concreto que <strong>no existe como fondo indexado</strong>.</li>
+  <li>Haces <strong>pocas aportaciones y de importe alto</strong>, de modo que las comisiones por operación pesan poco.</li>
+  <li>Valoras poder comprar y vender <strong>en tiempo real</strong>.</li>
+</ul>
+<p>No hay una respuesta única. Antes de elegir, revisa siempre el <strong>documento de datos fundamentales</strong> del producto, compara costes totales (no solo el de gestión) y piensa en tu plazo. Y recuerda que ni uno ni otro garantizan rentabilidad: si el índice cae, tu inversión cae con él.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Un fondo indexado y un ETF del mismo índice rinden igual?</h3>
+<p>Muy parecido, pero no idéntico. Las pequeñas diferencias vienen de los costes, de cómo replican el índice y del momento en que se compra. A largo plazo, el coste total suele ser lo que más separa a uno de otro.</p>
+<h3>¿Puedo traspasar un ETF a un fondo indexado sin pagar impuestos?</h3>
+<p>En general no. Para la normativa española, los ETF cotizados no tienen el mismo régimen de traspasos que los fondos de inversión tradicionales, así que vender un ETF genera una ganancia o pérdida que tributa en ese ejercicio.</p>
+<h3>¿Qué pasa con los dividendos en cada caso?</h3>
+<p>Depende de la clase que elijas. En los de acumulación, los dividendos se reinvierten dentro del producto y no tributas hasta que vendes. En los de distribución, recibes los dividendos y tributan en la base del ahorro el año en que los cobras.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Fondos indexados y ETF persiguen lo mismo: copiar un índice con costes bajos.</li>
+  <li>El ETF cotiza en bolsa en tiempo real; el fondo indexado tiene un único precio diario.</li>
+  <li>En España, los fondos indexados permiten traspasos sin tributar; los ETF, en general, no.</li>
+  <li>Compara siempre el coste total: gestión, comisiones de compraventa y custodia.</li>
+  <li>La mejor opción depende de cómo vas a aportar, de tu plazo y de si piensas mover el dinero en el futuro.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no prometen ninguna rentabilidad. No es una recomendación de inversión.</p>
+""")

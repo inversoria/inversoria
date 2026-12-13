@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "fondo-indexado-o-etf",
+   "cat": "Primeros pasos",
+   "title": "Fondo indexado o ETF: diferencias y cuál elegir según tu caso",
+   "desc": "Fondo indexado o ETF: en qué se parecen, en qué se diferencian (compra, comisiones, traspasos e impuestos) y cómo saber cuál encaja mejor contigo.",
+   "date": "2026-12-13",
+   "minutes": 7
+  },
+  {
+   "slug": "letras-del-tesoro",
+   "cat": "Ahorro",
+   "title": "Letras del Tesoro: qué son, cuánto rentan y cómo comprarlas",
+   "desc": "Qué son las Letras del Tesoro, cómo se calcula su rentabilidad, cómo se compran en las subastas, cómo tributan y qué riesgos tienen. Con ejemplos.",
+   "date": "2026-12-13",
+   "minutes": 7
+  },
+  {
    "slug": "que-es-el-ibex-35",
    "cat": "Bolsa",
    "title": "Qué es el Ibex 35, cómo funciona y qué empresas lo forman",
