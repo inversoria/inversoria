@@ -1,5 +1,6 @@
 
 # ---------- Renderizado con mejoras SEO ----------
+CF_SNIP = '<!-- Cloudflare Web Analytics --><script type=\'module\' src=\'https://static.cloudflareinsights.com/beacon.min.js\' data-cf-beacon=\'{"token": "257c05335ed449fc885e3c52dd6922bf"}\'></script><!-- End Cloudflare Web Analytics -->'
 import re
 OUT = os.path.abspath(OUT)
 ROOT = os.path.dirname(OUT)
@@ -111,6 +112,7 @@ for a in ARTS:
 <div class="more"><a href="./">Ver todos los análisis →</a></div>
 {FOOT}
 </div>
+{CF_SNIP}
 </body>
 </html>
 """
@@ -143,6 +145,7 @@ out += f"""<nav class="crumbs" aria-label="Ruta"><a href="../">Inicio</a> › <s
 <div class="more"><a href="../">Ir a las noticias de hoy →</a></div>
 {FOOT}
 </div>
+{CF_SNIP}
 </body>
 </html>
 """
