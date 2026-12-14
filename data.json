@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,03 %",
-    "dir": "up",
+    "change": "−1,18 %",
+    "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.830,94"
+    "value": "23.308,75"
    },
    {
-    "change": "+0,63 %",
-    "dir": "up",
+    "change": "−1,15 %",
+    "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.110,70"
+    "value": "6.984,58"
    },
    {
-    "change": "+0,19 %",
-    "dir": "up",
+    "change": "−1,01 %",
+    "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.085,04"
+    "value": "48.499,55"
    },
    {
     "change": "−0,13 %",
@@ -37,11 +37,11 @@
     "value": "6.089,45"
    },
    {
-    "change": "−0,75 %",
+    "change": "−1,50 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.709,59 $"
+    "value": "3.673,65 $"
    },
    {
     "change": "+1,45 %",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,27 %"
+    "value": "≈ 5,23 %"
    }
   ],
-  "updatedAt": "2026-12-14T17:10:30Z"
+  "updatedAt": "2026-12-14T21:10:27Z"
  },
  "rates": {
   "items": [
@@ -120,21 +120,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-14",
-    "importance": "alta",
-    "note": "Tras el cierre (conferencia a las 16:00 ET). Consenso: BPA ajustado de 1,88 $ e ingresos de 21.310 M$ (+33 % interanual); las opciones descuentan un movimiento de ≈15 %. Foco en capex, flujo de caja y financiación de la IA; la acción cae un 42 % desde el último informe.",
-    "region": "EE. UU.",
-    "time": "22:00",
-    "title": "Resultados de Oracle (2T fiscal 2027)"
-   },
-   {
-    "date": "2026-12-14",
-    "importance": "normal",
-    "note": "Según la agenda de MarketScreener; primera cita de una semana con BCE, Banco de Inglaterra y Banco de Japón.",
-    "region": "Global",
-    "title": "Reunión del G20 en Miami y coloquio de Lagarde"
-   },
    {
     "date": "2026-12-15",
     "importance": "normal",
@@ -249,7 +234,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-14T17:10:30Z"
+  "updatedAt": "2026-12-14T21:10:27Z"
  },
  "history": {
   "series": {
@@ -1107,6 +1092,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 49085.04
+     },
+     {
+      "t": "2026-12-14T21:00:00Z",
+      "v": 48499.55
      }
     ],
     "unit": ""
@@ -1595,6 +1584,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 3709.59
+     },
+     {
+      "t": "2026-12-14T21:10:27Z",
+      "v": 3673.65
      }
     ],
     "unit": "$"
@@ -2195,6 +2188,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 23830.94
+     },
+     {
+      "t": "2026-12-14T21:00:00Z",
+      "v": 23308.75
      }
     ],
     "unit": ""
@@ -2457,6 +2454,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 7110.7
+     },
+     {
+      "t": "2026-12-14T21:00:00Z",
+      "v": 6984.58
      }
     ],
     "unit": ""
@@ -2563,6 +2564,10 @@
      {
       "t": "2026-12-11T21:00:00Z",
       "v": 5.27
+     },
+     {
+      "t": "2026-12-14T21:10:27Z",
+      "v": 5.23
      }
     ],
     "unit": "%"
@@ -2571,6 +2576,39 @@
   "updatedAt": "2026-12-14T17:10:30Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T21:10:27Z",
+   "sentiment": "bajista",
+   "source": "Eurasia Business News",
+   "summary": "La onza al contado cotiza en 3.673,65 $ al final de la sesión, cerca de mínimos del día, mientras el índice dólar sube en torno a un 0,5 % y el bono a 30 años de EE. UU. baja unos 5 pb, hasta ≈5,23 %.",
+   "title": "El oro cae un 1,5 %, hasta 3.673 $, con el dólar al alza",
+   "url": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
+   "id": "n20261214-oro-cae-15-3673-dolar"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-14T21:10:27Z",
+   "sentiment": "alcista",
+   "source": "PR Newswire (Oracle)",
+   "summary": "Oracle factura 22.100 M$ en su 2T fiscal 2027, casi 1.000 M$ por encima de su guía y del consenso (≈21.300 M$), con ingresos de nube de 14.300 M$; mantiene la previsión de más de 90.000 M$ en ingresos y un BPA ajustado superior a 8,10 $ para el año. Aún no hay datos fiables de la reacción de la acción fuera de hora.",
+   "title": "Oracle supera previsiones: ingresos de 22.100 M$ (+38 %) y la nube crece un 80 %",
+   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+   "id": "n20261214-oracle-resultados-2t-supera"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-14T21:00:00Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "El Dow Jones cede 494,33 puntos (−1,01 %) hasta 48.499,55, el S&P 500 cae un 1,15 % a 6.984,58 y el Nasdaq un 1,18 % a 23.308,75, lastrados por los chips y la banca tras un arranque alcista. Las dudas sobre la financiación de la IA pesaron antes de los resultados de Oracle.",
+   "title": "Wall Street da la vuelta y cierra con caídas superiores al 1 %: el S&P 500 pierde los 7.000 puntos",
+   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "id": "n20261214-wall-street-cierre-sp500-bajo-7000"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4187,39 +4225,6 @@
    "title": "El Ibex 35 abre con un alza del 0,34 % y se acerca a los 19.500 puntos a la espera de la Fed",
    "url": "https://www.infobae.com/espana/agencias/2026/12/09/la-bolsa-espanola-abre-con-leve-subida-del-034-en-espera-de-decision-tipos-de-la-fed/",
    "id": "n20261209-ibex-abre-034-19466"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T07:30:00Z",
-   "sentiment": "neutral",
-   "source": "Bolsamanía",
-   "summary": "Tras cerrar el martes con una caída del 0,51 %, en 19.399,8 puntos, el Ibex apunta a una apertura plana o con ligeras alzas; el IPC de EE. UU. del jueves puede alterar la reacción a la Fed.",
-   "title": "El Ibex y Europa anticipan un arranque cauto en el día de la Fed",
-   "url": "https://www.bolsamania.com/noticias/cronica-ibex/ibex-europa-cautos-fed--24416224.html",
-   "id": "n20261209-ibex-europa-arranque-cauto-fed"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T07:07:40Z",
-   "sentiment": "bajista",
-   "source": "crypto.news / CryptoTicker",
-   "summary": "Los inversores se cubren ante una subida de 25 pb ya descontada (≈ 95–97 % según la fuente) y el tono de Warsh; las cotizaciones citadas oscilan entre 46.000 y 47.100 $.",
-   "title": "El bitcoin retrocede hacia los 46.000 $ en el día de la Fed",
-   "url": "https://crypto.news/bitcoin-fed-rate-hike-preview",
-   "id": "n20261209-bitcoin-46000-fed"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T02:30:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters / FXStreet",
-   "summary": "El crudo avanza un 0,1 % (WTI ≈ 82,3 $) por interrupciones ligadas a la guerra con Irán; el dólar se cambia a 160,9 yenes y el índice dólar consolida por debajo de 105 antes de la Fed.",
-   "title": "El Brent sube a 90,8 $ por nuevos problemas de suministro y el dólar se mantiene cerca de máximos de 21 meses",
-   "url": "https://www.aol.com/articles/asian-shares-dip-tech-losses-022647000.html",
-   "id": "n20261209-brent-908-dolar-21-meses"
   }
  ]
 }
