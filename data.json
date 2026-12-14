@@ -2,32 +2,32 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,09 %",
+    "change": "+1,03 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.587,96"
+    "value": "23.830,94"
    },
    {
-    "change": "+0,28 %",
+    "change": "+0,63 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.066"
+    "value": "7.110,70"
    },
    {
-    "change": "−0,31 %",
-    "dir": "down",
+    "change": "+0,19 %",
+    "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "48.993,88"
+    "value": "49.085,04"
    },
    {
-    "change": "−0,02 %",
+    "change": "−0,13 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.039"
+    "value": "19.018,4"
    },
    {
     "change": "+0,23 %",
@@ -37,32 +37,32 @@
     "value": "6.089,45"
    },
    {
-    "change": "−1,53 %",
+    "change": "−0,75 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.680,69 $"
+    "value": "3.709,59 $"
    },
    {
-    "change": "+1,1 %",
+    "change": "+1,45 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 85,71 $"
+    "value": "86,00 $"
    },
    {
-    "change": "−1,83 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 47.530 $"
+    "value": "≈ 46.921 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0785"
+    "value": "≈ 1,0750"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,27 %"
    }
   ],
-  "updatedAt": "2026-12-14T12:10:27Z"
+  "updatedAt": "2026-12-14T17:10:30Z"
  },
  "rates": {
   "items": [
@@ -122,18 +122,18 @@
   "items": [
    {
     "date": "2026-12-14",
-    "importance": "normal",
-    "note": "Según la agenda de MarketScreener; primera cita de una semana con BCE, Banco de Inglaterra y Banco de Japón.",
-    "region": "Global",
-    "title": "Reunión del G20 en Miami y coloquio de Lagarde"
-   },
-   {
-    "date": "2026-12-14",
     "importance": "alta",
     "note": "Tras el cierre (conferencia a las 16:00 ET). Consenso: BPA ajustado de 1,88 $ e ingresos de 21.310 M$ (+33 % interanual); las opciones descuentan un movimiento de ≈15 %. Foco en capex, flujo de caja y financiación de la IA; la acción cae un 42 % desde el último informe.",
     "region": "EE. UU.",
     "time": "22:00",
     "title": "Resultados de Oracle (2T fiscal 2027)"
+   },
+   {
+    "date": "2026-12-14",
+    "importance": "normal",
+    "note": "Según la agenda de MarketScreener; primera cita de una semana con BCE, Banco de Inglaterra y Banco de Japón.",
+    "region": "Global",
+    "title": "Reunión del G20 en Miami y coloquio de Lagarde"
    },
    {
     "date": "2026-12-15",
@@ -150,6 +150,14 @@
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Índice de precios de producción (IPP) de noviembre"
+   },
+   {
+    "date": "2026-12-15",
+    "importance": "normal",
+    "note": "Consenso entre 6 y 10,7 según la fuente; dato anterior: 7,8.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Índice manufacturero Empire State (diciembre)"
    },
    {
     "date": "2026-12-15",
@@ -212,6 +220,13 @@
     "title": "Reunión del BCE"
    },
    {
+    "date": "2026-12-17",
+    "importance": "normal",
+    "note": "Tras el cierre; prueba clave para los fabricantes de chips y la demanda de memoria para IA.",
+    "region": "EE. UU.",
+    "title": "Resultados de Micron"
+   },
+   {
     "date": "2026-12-18",
     "importance": "alta",
     "note": "El mercado contempla una posible subida hasta el 1,5 % (investingLive); el yen ronda 160,9 por dólar.",
@@ -234,7 +249,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-14T08:10:23Z"
+  "updatedAt": "2026-12-14T17:10:30Z"
  },
  "history": {
   "series": {
@@ -472,6 +487,10 @@
      {
       "t": "2026-12-14T08:10:23Z",
       "v": 85.7
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 86
      }
     ],
     "unit": "$"
@@ -814,6 +833,10 @@
      {
       "t": "2026-12-14T12:10:27Z",
       "v": 47530
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 46921
      }
     ],
     "unit": "$"
@@ -1080,6 +1103,10 @@
      {
       "t": "2026-12-11T21:00:00Z",
       "v": 48993.88
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 49085.04
      }
     ],
     "unit": ""
@@ -1226,6 +1253,10 @@
      {
       "t": "2026-12-14T12:10:27Z",
       "v": 1.0785
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 1.075
      }
     ],
     "unit": ""
@@ -1560,6 +1591,10 @@
      {
       "t": "2026-12-14T11:00:00Z",
       "v": 3680.69
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 3709.59
      }
     ],
     "unit": "$"
@@ -1910,6 +1945,10 @@
      {
       "t": "2026-12-14T11:30:00Z",
       "v": 19039
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 19018.4
      }
     ],
     "unit": ""
@@ -2152,6 +2191,10 @@
      {
       "t": "2026-12-11T21:00:00Z",
       "v": 23587.96
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 23830.94
      }
     ],
     "unit": ""
@@ -2410,6 +2453,10 @@
      {
       "t": "2026-12-11T21:10:31Z",
       "v": 7066.17
+     },
+     {
+      "t": "2026-12-14T17:10:30Z",
+      "v": 7110.7
      }
     ],
     "unit": ""
@@ -2521,9 +2568,75 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-14T12:10:27Z"
+  "updatedAt": "2026-12-14T17:10:30Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T16:40:00Z",
+   "sentiment": "neutral",
+   "source": "Estrategias de Inversión",
+   "summary": "El selectivo español termina el lunes en terreno ligeramente negativo en una sesión marcada por la cautela ante las decisiones de los bancos centrales de esta semana y el vencimiento trimestral de derivados.",
+   "title": "El Ibex 35 cierra con una leve caída del 0,13 %, hasta 19.018,4 puntos, y defiende los 19.000 antes del BCE",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-consolida-los-19000-puntos-bajo-la-n-978539",
+   "id": "n20261214-ibex-cierre-19018-cautela"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-14T16:00:00Z",
+   "sentiment": "alcista",
+   "source": "Yahoo Finance",
+   "summary": "A media sesión el S&P 500 avanza un 0,63 % (7.110,70) y el Nasdaq un 1,03 % (23.830,94), mientras el Dow sube un 0,19 %; Micron gana un 5,2 % y Broadcom un 2,8 % tras la dura semana anterior.",
+   "title": "Wall Street rebota con la IA: el Nasdaq sube un 1 % y Oracle gana un 5,5 % antes de sus resultados",
+   "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-oracle-nvidia-lead-ai-trade-resurgence-210423219.html",
+   "id": "n20261214-wall-street-rebote-ia-oracle"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T15:10:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "El EUR/USD borra la subida de la sesión asiática y se sitúa cerca de mínimos de 20 meses; la subida del BCE del jueves ya está descontada y la probabilidad del 82,7 % de otra subida de la Fed en enero sostiene al dólar.",
+   "title": "El euro cae hacia 1,0750 dólares con el dólar en máximos de 21 meses antes de la reunión del BCE",
+   "url": "https://www.fxstreet.es/news/el-euro-comienza-la-semana-bajo-presion-mientras-se-avecina-la-reunion-del-bce-202612141510",
+   "id": "n20261214-euro-1075-dolar-maximos-21-meses"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T15:07:00Z",
+   "sentiment": "bajista",
+   "source": "The Company Chronicle",
+   "summary": "La criptomoneda cotiza en torno a 46.900 $ (≈ 46.921 $ a las 15:07 UTC), con una caída cercana al 2,3 % en 24 horas según Coinbase y el índice de miedo y codicia en 6, «miedo extremo».",
+   "title": "El bitcoin pierde los 47.000 $ y Strategy compra otros 500 bitcoins",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
+   "id": "n20261214-bitcoin-47000-strategy-500"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T14:00:00Z",
+   "sentiment": "mixto",
+   "source": "CNBC",
+   "summary": "Tras caer hasta 3.680 $ por la mañana, la onza cotiza en 3.709,59 $ a las 9:00 de Nueva York según CNBC, aún un 0,75 % por debajo del cierre previo; Reuters atribuye la presión a las expectativas de nuevas subidas de la Fed.",
+   "title": "El oro recorta pérdidas y vuelve a la zona de 3.700 $",
+   "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-14-2026/",
+   "id": "n20261214-oro-recupera-3709"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T13:00:00Z",
+   "sentiment": "alcista",
+   "source": "FinScans",
+   "summary": "El WTI avanza a 78,33 $; el CENTCOM niega que las rutas estén minadas y los temores de exceso de oferta en 2027 limitan el rebote tras la caída del 6 % del viernes.",
+   "title": "El Brent sube un 1,45 %, hasta 86 $, después de que Irán afirme que otros tres petroleros han chocado con minas en Ormuz",
+   "url": "https://finscans.com/news/2026/12/14/oil-prices-rally-as-iran-claims-three-more-tankers-hit",
+   "id": "n20261214-brent-86-minas-ormuz-centcom"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4098,17 +4211,6 @@
    "id": "n20261209-bitcoin-46000-fed"
   },
   {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T02:30:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía AOL / The Star)",
-   "summary": "Pesan la incertidumbre sobre Nvidia (10-Q y comparecencia de Huang el jueves) y una acusación del Departamento de Justicia por desvío de tecnología de IA a China; el MSCI Asia-Pacífico sin Japón cede entre un 0,7 % y un 0,9 %.",
-   "title": "Las bolsas asiáticas caen por la tecnología: el Nikkei y el Kospi pierden en torno a un 1 % y Tokyo Electron se hunde entre un 7 % y un 9 %",
-   "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
-   "id": "n20261209-asia-cae-tokyo-electron"
-  },
-  {
    "category": "activos",
    "importance": "normal",
    "publishedAt": "2026-12-09T02:30:00Z",
@@ -4118,61 +4220,6 @@
    "title": "El Brent sube a 90,8 $ por nuevos problemas de suministro y el dólar se mantiene cerca de máximos de 21 meses",
    "url": "https://www.aol.com/articles/asian-shares-dip-tech-losses-022647000.html",
    "id": "n20261209-brent-908-dolar-21-meses"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T01:30:00Z",
-   "sentiment": "neutral",
-   "source": "Xinhua / ActionForex",
-   "summary": "El IPC, en línea con lo previsto, baja desde el 0,7 % (−0,2 % mensual; subyacente estable en el 0,8 %); el IPP se frena desde el 5,7 %, algo por encima del 5,2 % esperado, al desinflarse el impulso de la energía.",
-   "title": "China: el IPC se modera al 0,6 % en noviembre y los precios industriales suben un 5,3 %",
-   "url": "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
-   "id": "n20261209-china-ipc-06-ipp-53"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T01:00:00Z",
-   "sentiment": "bajista",
-   "source": "RBNZ / interest.co.nz / EBC",
-   "summary": "Subida esperada por el mercado; el RBNZ avisa de que probablemente serán necesarias nuevas subidas y eleva su previsión de inflación para el 4T 2026 al 4,3 %, con un tipo medio del 3,42 % a finales de 2027.",
-   "title": "El Banco de la Reserva de Nueva Zelanda sube el tipo oficial 25 pb, hasta el 3 %, y anticipa más alzas",
-   "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
-   "id": "n20261209-rbnz-sube-3"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T21:00:00Z",
-   "sentiment": "alcista",
-   "source": "Xinhua / Seeking Alpha",
-   "summary": "El S&P 500 avanzó un 0,48 %, hasta 7.257,08, y el Nasdaq terminó en 24.026,11, con la tecnología (+1,39 %) y el software al frente; el Dow rompe una racha de tres sesiones a la baja.",
-   "title": "Wall Street cierra al alza antes de la Fed: el Dow sube un 0,63 %, hasta 50.738,8 puntos, y el Nasdaq un 0,84 %",
-   "url": "https://english.news.cn/20261209/644ae0dfbd1b4bfca9d64672ea42c93d/c.html",
-   "id": "n20261209-wall-street-cierre-alza-dow-063"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T21:00:00Z",
-   "sentiment": "mixto",
-   "source": "Xinhua / Yahoo Finance",
-   "summary": "Nvidia cedió un 0,77 % el martes, a la espera de presentar su 10-Q este miércoles, mientras el software y la ciberseguridad lideraban el rebote tecnológico.",
-   "title": "Microsoft se dispara un 3,99 % y lidera a los «Siete Magníficos»; Nvidia encadena cinco sesiones de caídas",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-   "id": "n20261209-microsoft-399-nvidia-quinta"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T20:07:23Z",
-   "sentiment": "neutral",
-   "source": "Crypto Briefing / TradingNews",
-   "summary": "Tras rebotar en torno a un 17 % desde el mínimo de 40.800 $ del sábado, el bitcoin no logra asentarse por encima de 48.000 $ (≈ 47.400–47.700 $). Los ETF al contado captan unos 214 M$ y los analistas sitúan la resistencia en ≈ 48.750 $ y el soporte en ≈ 45.300 $, a la espera de la Fed y del IPC del jueves.",
-   "title": "El bitcoin se consolida cerca de 47.000 $ antes de la Fed, con entradas de 214 millones en los ETF",
-   "url": "https://cryptobriefing.com/bitcoin-consolidates-47k-fed-decision",
-   "id": "n20261208-bitcoin-consolida-47000-etf-214"
   }
  ]
 }
