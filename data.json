@@ -37,18 +37,18 @@
     "value": "6.075,43"
    },
    {
-    "change": "+1,7 %",
-    "dir": "up",
+    "change": "−0,8 %",
+    "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.731 $"
+    "value": "≈ 3.700 $"
    },
    {
-    "change": "−6 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "brent",
     "name": "Brent",
-    "value": "84,77 $"
+    "value": "≈ 85,70 $"
    },
    {
     "change": "+1,8 %",
@@ -79,7 +79,7 @@
     "value": "5,27 %"
    }
   ],
-  "updatedAt": "2026-12-12T11:37:42Z"
+  "updatedAt": "2026-12-14T08:10:23Z"
  },
  "rates": {
   "items": [
@@ -121,16 +121,16 @@
  "agenda": {
   "items": [
    {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "importance": "normal",
-    "note": "Según LiteFinance; antesala del Banco de Japón del 18 de diciembre.",
-    "region": "Japón",
-    "title": "Encuesta Tankan del 4T"
+    "note": "Según la agenda de MarketScreener; primera cita de una semana con BCE, Banco de Inglaterra y Banco de Japón.",
+    "region": "Global",
+    "title": "Reunión del G20 en Miami y coloquio de Lagarde"
    },
    {
     "date": "2026-12-14",
     "importance": "alta",
-    "note": "Tras el cierre (conferencia a las 16:00 ET). Las opciones descuentan un movimiento de ≈15 %, el mayor desde 2011. Consenso de BPA dispar (1,56–1,93 $) e ingresos de 21.300–21.800 M$; foco en capex, flujo de caja y contratos de IA.",
+    "note": "Tras el cierre (conferencia a las 16:00 ET). Consenso: BPA ajustado de 1,88 $ e ingresos de 21.310 M$ (+33 % interanual); las opciones descuentan un movimiento de ≈15 %. Foco en capex, flujo de caja y financiación de la IA; la acción cae un 42 % desde el último informe.",
     "region": "EE. UU.",
     "time": "22:00",
     "title": "Resultados de Oracle (2T fiscal 2027)"
@@ -234,7 +234,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-11T17:10:25Z"
+  "updatedAt": "2026-12-14T08:10:23Z"
  },
  "history": {
   "series": {
@@ -468,6 +468,10 @@
      {
       "t": "2026-12-11T19:30:00Z",
       "v": 84.77
+     },
+     {
+      "t": "2026-12-14T08:10:23Z",
+      "v": 85.7
      }
     ],
     "unit": "$"
@@ -1540,6 +1544,10 @@
      {
       "t": "2026-12-11T21:00:00Z",
       "v": 3730.84
+     },
+     {
+      "t": "2026-12-14T08:10:23Z",
+      "v": 3700
      }
     ],
     "unit": "$"
@@ -2497,9 +2505,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-12T11:37:42Z"
+  "updatedAt": "2026-12-14T08:10:23Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-14T08:10:23Z",
+   "sentiment": "mixto",
+   "source": "Earnings Whispers / Morningstar",
+   "summary": "El consenso espera un BPA ajustado de 1,88 $ e ingresos de 21.310 M$ (+33 %); el mercado vigilará el capex, que el trimestre pasado superó al flujo de caja operativo, y la financiación de sus centros de datos de IA.",
+   "title": "Oracle presenta hoy resultados con la acción un 42 % por debajo de su último informe",
+   "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+   "id": "n20261214-oracle-resultados-hoy-consenso"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T08:10:23Z",
+   "sentiment": "neutral",
+   "source": "Newsquawk / MarketScreener",
+   "summary": "Los futuros del Euro Stoxx 50 están sin cambios tras la caída del 0,7 % del viernes y los del DAX suben un 0,1 % (Newsquawk). MarketScreener da casi por segura la subida del BCE del jueves y destaca la rueda de prensa de Lagarde.",
+   "title": "Europa apunta a una apertura plana en la semana del BCE, el Banco de Inglaterra y el Banco de Japón",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026",
+   "id": "n20261214-europa-apertura-plana-semana-bce"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T08:10:23Z",
+   "sentiment": "neutral",
+   "source": "investingLive",
+   "summary": "El crudo se mantiene estable en Asia: Irán y EE. UU. dan versiones contradictorias sobre petroleros alcanzados cerca del estrecho de Ormuz, sin confirmación independiente.",
+   "title": "El Brent recupera parte de la caída del viernes, hasta unos 85,70 $, pese a versiones enfrentadas sobre minas en Ormuz",
+   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+   "id": "n20261214-brent-estable-minas-ormuz"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T08:10:23Z",
+   "sentiment": "alcista",
+   "source": "investingLive / Business Recorder",
+   "summary": "El índice de confianza de los grandes fabricantes japoneses sube a +27, su nivel más alto desde 1991, y el Nikkei avanza hasta la zona de 58.800 puntos; el Kospi gana cerca de un 2 % con SK Hynix. El dólar se mantiene en torno a 161,40 yenes, cerca de niveles que ya provocaron advertencias de Tokio.",
+   "title": "El Nikkei sube un 2 % gracias a un Tankan en máximos desde 1991 y al rebote de los chips",
+   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+   "id": "n20261214-nikkei-tankan-maximo-1991"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T08:10:23Z",
+   "sentiment": "bajista",
+   "source": "investingLive",
+   "summary": "La subida de las rentabilidades de los bonos pesa sobre el metal ante las reuniones del Banco de Inglaterra, el BCE y el Banco de Japón, todas con sesgo de endurecimiento.",
+   "title": "El oro cae un 0,8 %, hasta cerca de 3.700 $, en una semana de bancos centrales restrictivos",
+   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+   "id": "n20261214-oro-cae-3700-bancos-centrales"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4094,61 +4157,6 @@
    "title": "El Ibex 35 se da la vuelta y cierra con una caída del 0,51 %, en 19.399,8 puntos, por el frenazo de la banca",
    "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-del-mercado-8-diciembre-2026-n-976905",
    "id": "n20261208-ibex-cierre-19399-banca"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T16:30:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters / Devdiscourse",
-   "summary": "Microsoft, Amazon y Meta compensan la caída de Nvidia (−1,1 %, más de un 16 % en cuatro sesiones) y del índice de semiconductores de Filadelfia (−0,9 %). JPMorgan cede un 1,9 % y lastra a los financieros.",
-   "title": "Microsoft sube un 2,2 % y sostiene a las tecnológicas mientras Nvidia y los chips siguen a la baja",
-   "url": "https://www.devdiscourse.com/article/international/4018474-us-stocks-sp-500-nasdaq-tread-water-as-tech-rebound-falters-ahead-of-fed-meeting",
-   "id": "n20261208-microsoft-sostiene-tecnologicas"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T16:12:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet / Yahoo Finance",
-   "summary": "El Nasdaq, que subía un 0,4 % una hora después de la apertura, cedía levemente a las 11:00 de Nueva York, y el Dow y el S&P 500 también pasaban a negativo. Nvidia giró a la baja y los chips vuelven a lastrar.",
-   "title": "Wall Street pierde las ganancias iniciales y el Nasdaq pasa a terreno negativo antes de la Fed",
-   "url": "https://www.fxstreet.com/news/stocks-lose-early-tuesday-gains-but-bulls-expect-rally-on-fed-decision-202612081612",
-   "id": "n20261208-wall-street-pierde-ganancias"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T15:07:39Z",
-   "sentiment": "neutral",
-   "source": "Business Recorder / Investing.com",
-   "summary": "Corrección: la caída del 0,5 %, hasta 3.762 $, correspondía al cierre del lunes. El martes el oro al contado sube un 0,2 %, hasta 3.783,56 $ (Business Recorder, 9:33 de Nueva York), con un 95 % de probabilidad de subida de 25 pb según CME FedWatch.",
-   "title": "El oro se mantiene estable en torno a 3.780 $ a la espera de la Fed",
-   "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
-   "id": "n20261208-oro-cede-3762-fed"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T15:07:39Z",
-   "sentiment": "mixto",
-   "source": "Euribor.com.es / DiarioBitcoin / Admiral Markets",
-   "summary": "El bitcoin sube en torno a un 2 % en el día, hasta 47.426 $, pero acumula una caída cercana al 22 % en siete días y el sentimiento sigue en «miedo extremo». Los analistas técnicos ven sobreventa, aunque con señales todavía bajistas.",
-   "title": "El índice de miedo y codicia cripto se hunde a 7 puntos pese al rebote del bitcoin hasta unos 47.400 $",
-   "url": "https://www.euribor.com.es/2026/12/08/analisis-de-mercados-8-de-diciembre-de-2026-8-diciembre-2026/",
-   "id": "n20261208-bitcoin-miedo-codicia-7"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T14:48:00Z",
-   "sentiment": "bajista",
-   "source": "TokenPost",
-   "summary": "Pierde 940 $ desde los 47.752 $ entre las 8:48 y las 9:48 de Nueva York, con 7,37 millones en liquidaciones de posiciones largas en Binance, Bybit y OKX; aún sube cerca de un 1 % en 24 horas.",
-   "title": "El bitcoin cae un 2 % en una hora, hasta 46.812 dólares",
-   "url": "https://www.tokenpost.com/news/investing/71173",
-   "id": "n20261208-bitcoin-cae-2-46812"
   }
  ]
 }
