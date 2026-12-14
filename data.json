@@ -23,46 +23,46 @@
     "value": "48.993,88"
    },
    {
-    "change": "−1,04 %",
+    "change": "−0,02 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.042,4"
+    "value": "19.039"
    },
    {
-    "change": "−0,74 %",
-    "dir": "down",
+    "change": "+0,23 %",
+    "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.075,43"
+    "value": "6.089,45"
    },
    {
-    "change": "−0,8 %",
+    "change": "−1,53 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.700 $"
+    "value": "3.680,69 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+1,1 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 85,70 $"
+    "value": "≈ 85,71 $"
    },
    {
-    "change": "+1,8 %",
-    "dir": "up",
+    "change": "−1,83 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 47.600 $"
+    "value": "≈ 47.530 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0779"
+    "value": "≈ 1,0785"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,27 %"
    }
   ],
-  "updatedAt": "2026-12-14T08:10:23Z"
+  "updatedAt": "2026-12-14T12:10:27Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 80,
+    "meter": 83,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "Probabilidad de +25 pb el 27 de enero según la CME FedWatch: ≈ 80 % tras el IPC de noviembre (3,7 % general, 2,9 % subyacente, en línea), frente al ≈ 76 % previo al dato (XTB/Reuters). Morgan Stanley y Barclays ya prevén al menos dos subidas en 2027.",
-    "value": "≈ 80 %"
+    "note": "Probabilidad de +25 pb el 27 de enero según la CME FedWatch: ≈ 82,7 % el 14 dic. (FXStreet), frente al ≈ 80 % tras el IPC de noviembre (3,7 % general, 2,9 % subyacente). Morgan Stanley y Barclays ya prevén al menos dos subidas en 2027.",
+    "value": "≈ 83 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -116,7 +116,7 @@
     "value": "≈ 3,35 %"
    }
   ],
-  "updatedAt": "2026-12-11T12:10:21Z"
+  "updatedAt": "2026-12-14T12:10:27Z"
  },
  "agenda": {
   "items": [
@@ -810,6 +810,10 @@
      {
       "t": "2026-12-12T11:37:42Z",
       "v": 47600
+     },
+     {
+      "t": "2026-12-14T12:10:27Z",
+      "v": 47530
      }
     ],
     "unit": "$"
@@ -1218,6 +1222,10 @@
      {
       "t": "2026-12-11T10:10:23Z",
       "v": 1.0774
+     },
+     {
+      "t": "2026-12-14T12:10:27Z",
+      "v": 1.0785
      }
     ],
     "unit": ""
@@ -1548,6 +1556,10 @@
      {
       "t": "2026-12-14T08:10:23Z",
       "v": 3700
+     },
+     {
+      "t": "2026-12-14T11:00:00Z",
+      "v": 3680.69
      }
     ],
     "unit": "$"
@@ -1894,6 +1906,10 @@
      {
       "t": "2026-12-11T16:35:00Z",
       "v": 19042.4
+     },
+     {
+      "t": "2026-12-14T11:30:00Z",
+      "v": 19039
      }
     ],
     "unit": ""
@@ -2505,9 +2521,75 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-14T08:10:23Z"
+  "updatedAt": "2026-12-14T12:10:27Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T11:40:00Z",
+   "sentiment": "neutral",
+   "source": "Press Digital / Demócrata",
+   "summary": "Tras abrir con una subida del 0,2 % hasta 19.083 puntos, el selectivo se mueve en torno a 19.039 puntos a mediodía, prácticamente sin cambios (−0,03 %), a la espera de la subida de tipos que el mercado descuenta para el jueves.",
+   "title": "El Ibex 35 se mantiene plano a media sesión y defiende los 19.000 puntos antes del BCE",
+   "url": "https://www.pressdigital.es/articulo/economia/2026-12-14/6130984-ibex-35-mantiene-cambios-media-sesion-defiende-19000-puntos",
+   "id": "n20261214-ibex-plano-media-sesion-19039"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T11:30:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión / TradingKey",
+   "summary": "Los futuros del Dow suben un 0,45 % (49.211) y los del S&P 500 un 0,40 % (7.094) tras una semana en la que el Dow cayó un 3,5 %. Oracle, que publica tras el cierre, avanza un 2,8 % en preapertura aunque acumula una caída de más del 60 % desde sus máximos de junio.",
+   "title": "Los futuros de Wall Street suben tras la dura semana y Oracle gana casi un 3 % antes de sus resultados",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-se-dan-una-tregua-tras-n-978427",
+   "id": "n20261214-futuros-eeuu-suben-oracle-28"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T11:00:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "La onza cotiza en 3.680,69 $ a las 6:00 (hora de Nueva York), frente al cierre previo de 3.737,72 $, en una semana con BCE, Banco de Inglaterra y Banco de Japón con sesgo de subidas.",
+   "title": "El oro cae un 1,53 %, hasta 3.680 $, presionado por el dólar y los bancos centrales",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html",
+   "id": "n20261214-oro-cae-153-3680"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T10:00:00Z",
+   "sentiment": "bajista",
+   "source": "Univest / Analytics Insight",
+   "summary": "La criptomoneda baja alrededor de un 1,83 % en 24 horas tras la subida de tipos de la Fed y las liquidaciones; el indicador de sentimiento se hunde en «miedo extremo».",
+   "title": "El bitcoin cede un 1,8 %, hasta unos 47.500 $, con el índice de miedo y codicia en 6",
+   "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
+   "id": "n20261214-bitcoin-47500-miedo-extremo-6"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T09:42:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "El EUR/USD cotiza cerca de 1,0785, apenas por encima del mínimo reciente de 1,0754; el mercado da por hecha una subida del BCE al 2,75 % el jueves y la CME FedWatch eleva al 82,7 % la probabilidad de otra subida de la Fed en enero.",
+   "title": "El euro se sostiene en torno a 1,078 dólares, cerca de mínimos de 20 meses, con la subida del BCE descontada",
+   "url": "https://www.fxstreet.com/news/euro-approaches-20-month-lows-near-10750-with-a-ecb-rate-hike-priced-in-202612140942",
+   "id": "n20261214-euro-1078-minimos-bce"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-14T08:15:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "En la apertura, el Euro Stoxx 50 sube un 0,23 %, hasta 6.089,45 puntos, y el DAX un 0,47 %, hasta 25.388; el FTSE 100 y el CAC 40 avanzan apenas un 0,05 % y un 0,02 % en la semana del BCE.",
+   "title": "Las bolsas europeas rebotan con timidez: el Euro Stoxx 50 roza los 6.100 puntos",
+   "url": "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/informes/bolsas-europeas-apertura-de-los-mercados-hoy-14-n-978253",
+   "id": "n20261214-eurostoxx-rebota-6089-dax"
+  },
   {
    "category": "empresas",
    "importance": "alta",
@@ -4091,72 +4173,6 @@
    "title": "El bitcoin se consolida cerca de 47.000 $ antes de la Fed, con entradas de 214 millones en los ETF",
    "url": "https://cryptobriefing.com/bitcoin-consolidates-47k-fed-decision",
    "id": "n20261208-bitcoin-consolida-47000-etf-214"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T18:30:00Z",
-   "sentiment": "neutral",
-   "source": "Equiti",
-   "summary": "El oro avanza ligeramente pese a que el mercado descuenta un 95 % de probabilidad de una subida de 25 pb el miércoles; el lunes llegó a tocar 3.822,83 $, máximo desde el 18 de noviembre.",
-   "title": "Los futuros del oro cierran con un alza del 0,18 %, en 3.788 dólares, antes de la Fed",
-   "url": "https://www.equiti.com/uae-en/news/trade-reviews/gold-advances-despite-persistent-hawkish-fed-expectations/",
-   "id": "n20261208-oro-futuros-3788"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T18:15:00Z",
-   "sentiment": "alcista",
-   "source": "Business Post",
-   "summary": "A las 13:15 (hora de Nueva York) el S&P 500 avanzaba un 0,36 %, hasta 7.248,90, el Nasdaq un 0,74 %, hasta 24.001,88, y el Dow un 0,34 %, hasta 50.591,29, tras haber perdido las ganancias de la apertura. El mercado descuenta en torno a un 95 % de probabilidad de una subida de 25 pb el miércoles.",
-   "title": "Wall Street remonta por la tarde: el Nasdaq sube un 0,74 % y supera los 24.000 puntos en la víspera de la Fed",
-   "url": "https://www.businesspost.ie/markets/markets-wrap-irish-and-european-stocks-close-red-investors-await-fed-interest-rate-decision/",
-   "id": "n20261208-wall-street-remonta-nasdaq-074"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T18:07:25Z",
-   "sentiment": "mixto",
-   "source": "IUX",
-   "summary": "Los grandes índices de Wall Street avanzan levemente con un dólar firme y rendimientos del Tesoro a la baja; Nvidia cede un 0,8 % ante el plazo para presentar su 10-Q.",
-   "title": "El Dow sube 131 puntos, hasta 50.553,5, en una sesión agitada antes de la Fed",
-   "url": "https://www.iux24.com/news/us-stocks-edge-higher-and-dollar-gains-ahead-of-federal-reserve-interest-rate-decision-20261208/",
-   "id": "n20261208-dow-50553-sesion-agitada"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T17:07:53Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "Cita una menor demanda de algunos chips de memoria porque los proveedores cloud chinos recortan pedidos por los controles a la exportación. Micron cae más de un 1 % tras perder más de un 6 % el lunes, y Kioxia se hundió un 6,2 % en Tokio.",
-   "title": "Bernstein rebaja a Micron a «neutral» y recorta su precio objetivo de 1.300 a 760 dólares",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-   "id": "n20261208-bernstein-rebaja-micron"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-08T16:40:00Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión",
-   "summary": "Tras llegar a subir un 0,82 % por la mañana, las bolsas europeas acabaron en rojo a la espera de la Fed: el DAX cedió un 0,07 % (25.771,55) y el FTSE 100 un 0,21 % (10.954,42).",
-   "title": "Europa borra el rebote: el Euro Stoxx 50 cierra con un −0,13 %, en 6.180,55 puntos",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-del-mercado-8-diciembre-2026-n-976905",
-   "id": "n20261208-europa-cierre-eurostoxx-6180"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-08T16:40:00Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión",
-   "summary": "El selectivo pasó de subir más de un 0,7 % por la mañana a perder los 19.400 puntos. Solo Unicaja y Sabadell (+0,17 %) acabaron en verde en la banca; Santander, BBVA y CaixaBank cedieron entre un 0,18 % y un 0,24 %.",
-   "title": "El Ibex 35 se da la vuelta y cierra con una caída del 0,51 %, en 19.399,8 puntos, por el frenazo de la banca",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/ibex-35-cierre-del-mercado-8-diciembre-2026-n-976905",
-   "id": "n20261208-ibex-cierre-19399-banca"
   }
  ]
 }
