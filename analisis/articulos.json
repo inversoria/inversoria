@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "que-es-el-sp-500",
+   "cat": "Bolsa",
+   "title": "Qué es el S&P 500 y por qué es el índice más seguido del mundo",
+   "desc": "Qué es el S&P 500, cómo se calcula, qué empresas lo forman, cómo se eligen, en qué horario cotiza desde España y qué riesgos tiene invertir en él.",
+   "date": "2026-12-14",
+   "minutes": 7
+  },
+  {
+   "slug": "invertir-con-poco-dinero",
+   "cat": "Primeros pasos",
+   "title": "Invertir con poco dinero: cómo empezar paso a paso sin errores",
+   "desc": "Cómo empezar a invertir con poco dinero: qué hacer antes, cuánto hace falta, por qué importan las comisiones y cómo ayudan las aportaciones periódicas.",
+   "date": "2026-12-14",
+   "minutes": 7
+  },
+  {
    "slug": "fondo-indexado-o-etf",
    "cat": "Primeros pasos",
    "title": "Fondo indexado o ETF: diferencias y cuál elegir según tu caso",

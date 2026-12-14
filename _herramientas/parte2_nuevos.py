@@ -531,3 +531,185 @@ art("fondo-indexado-o-etf", "Primeros pasos",
 </ul>
 <p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no prometen ninguna rentabilidad. No es una recomendación de inversión.</p>
 """)
+
+art("invertir-con-poco-dinero", "Primeros pasos",
+ "Invertir con poco dinero: cómo empezar paso a paso sin errores",
+ "Cómo empezar a invertir con poco dinero: qué hacer antes, cuánto hace falta, por qué importan las comisiones y cómo ayudan las aportaciones periódicas.",
+ "2026-12-14", 7, """
+<p>Mucha gente cree que invertir es cosa de quien tiene miles de euros ahorrados. No es así. Hoy se puede empezar con <strong>cantidades pequeñas</strong>, incluso de 50 euros al mes. Lo importante no es cuánto pones el primer día, sino <strong>empezar con buen pie</strong>: tener las cuentas ordenadas, entender lo que compras y no dejar que las comisiones se coman tu dinero. Te lo contamos paso a paso.</p>
+
+<h2>Antes de invertir: tres pasos previos</h2>
+<p>Invertir sin una base sólida es como construir una casa sin cimientos. Antes de poner un solo euro en bolsa, conviene revisar tres cosas:</p>
+<ol>
+  <li><strong>Un colchón para imprevistos.</strong> Lo habitual es reservar el equivalente a varios meses de gastos en un sitio seguro y disponible. Así, si se estropea el coche o te quedas sin trabajo, no tendrás que vender tus inversiones en mal momento.</li>
+  <li><strong>Deudas caras, fuera.</strong> Si pagas intereses altos en tarjetas revolving o préstamos al consumo, liquidarlas suele ser la «inversión» más rentable y segura que puedes hacer.</li>
+  <li><strong>Saber para qué es el dinero.</strong> No es lo mismo ahorrar para la entrada de un piso dentro de dos años que para la jubilación dentro de treinta. El plazo decide cuánto riesgo tiene sentido asumir.</li>
+</ol>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Con poco dinero, <strong>el tiempo y la constancia</strong> importan más que la cantidad inicial. Y los <strong>costes</strong> importan más que nunca, porque se llevan un porcentaje mayor de lo que inviertes.</p>
+</div>
+
+<h2>Cuánto dinero hace falta para empezar</h2>
+<p>Menos de lo que piensas. Muchos fondos de inversión admiten aportaciones desde muy pocos euros, y algunos intermediarios permiten comprar <strong>fracciones</strong> de acciones o de ETF. Las <a href="letras-del-tesoro.html">Letras del Tesoro</a>, por ejemplo, se compran a partir de 1.000 euros, pero hay productos que permiten empezar con mucho menos.</p>
+<p>La pregunta útil no es «¿cuánto necesito?», sino <strong>«¿cuánto puedo aportar de forma constante sin agobios?»</strong>. Es mejor 50 euros todos los meses durante años que 1.000 euros una vez y luego nada.</p>
+
+<h2>El poder de las aportaciones periódicas</h2>
+<p>Aportar una cantidad fija cada mes tiene dos ventajas: crea un hábito y reparte tus compras en el tiempo. Unas veces comprarás más caro y otras más barato, pero no dependerás de acertar con el «momento perfecto», que nadie conoce.</p>
+<p>Veamos un <strong>ejemplo ilustrativo</strong>. Suponemos una rentabilidad media del 5 % anual, con capitalización mensual, sin costes ni impuestos. Es una hipótesis para entender el mecanismo, no una promesa: en la realidad habrá años buenos y años malos.</p>
+<table>
+  <thead><tr><th>Aportación mensual</th><th>Plazo</th><th>Total aportado</th><th>Valor final (ejemplo)</th></tr></thead>
+  <tbody>
+    <tr><td>50 €</td><td>10 años</td><td>6.000 €</td><td>7.764 €</td></tr>
+    <tr><td>50 €</td><td>20 años</td><td>12.000 €</td><td>20.552 €</td></tr>
+    <tr><td>50 €</td><td>30 años</td><td>18.000 €</td><td>41.613 €</td></tr>
+    <tr><td>100 €</td><td>20 años</td><td>24.000 €</td><td>41.103 €</td></tr>
+    <tr><td>100 €</td><td>30 años</td><td>36.000 €</td><td>83.226 €</td></tr>
+  </tbody>
+</table>
+<p>Fíjate en que, con 50 euros al mes, pasar de 20 a 30 años de plazo duplica de sobra el resultado. Esa es la magia del <a href="interes-compuesto.html">interés compuesto</a>: las ganancias generan nuevas ganancias, y el efecto se acelera con el tiempo.</p>
+
+<h2>Por qué las comisiones pesan tanto con poco dinero</h2>
+<p>Cuando inviertes poco, una comisión fija por operación puede ser enorme en proporción. Mira este ejemplo con comisiones hipotéticas:</p>
+<table>
+  <thead><tr><th>Comisión fija por compra</th><th>Sobre 50 €</th><th>Sobre 100 €</th></tr></thead>
+  <tbody>
+    <tr><td>1 €</td><td>2 %</td><td>1 %</td></tr>
+    <tr><td>2 €</td><td>4 %</td><td>2 %</td></tr>
+    <tr><td>5 €</td><td>10 %</td><td>5 %</td></tr>
+  </tbody>
+</table>
+<p>Pagar un 4 % cada vez que compras es empezar perdiendo. Por eso, con aportaciones pequeñas, conviene fijarse en:</p>
+<ul>
+  <li><strong>Comisiones por operación:</strong> si son fijas, quizá compense aportar cada dos o tres meses en lugar de cada mes.</li>
+  <li><strong>Costes anuales de gestión:</strong> se cobran todos los años sobre todo tu patrimonio. Un producto indexado suele tener costes más bajos que uno de gestión activa.</li>
+  <li><strong>Comisiones de custodia o mantenimiento:</strong> una cuota fija anual puede ser irrelevante con 50.000 euros, pero muy cara con 500.</li>
+</ul>
+
+<h2>Qué tipo de productos se suelen usar para empezar</h2>
+<p>No te vamos a recomendar ningún producto concreto, pero sí explicarte las opciones que más se usan para invertir pequeñas cantidades de forma diversificada:</p>
+<ul>
+  <li><strong>Fondos indexados:</strong> copian un índice, suelen tener costes bajos y permiten programar aportaciones automáticas. En España, además, se pueden traspasar sin tributar.</li>
+  <li><strong>ETF:</strong> también copian índices y cotizan en bolsa. Te lo explicamos en <a href="que-es-un-etf.html">qué es un ETF</a>, y comparamos ambas opciones en <a href="fondo-indexado-o-etf.html">fondo indexado o ETF</a>.</li>
+  <li><strong>Productos de ahorro sin riesgo de mercado:</strong> cuentas remuneradas, depósitos o letras, útiles para el dinero que necesitarás pronto o como colchón.</li>
+</ul>
+<p>Lo que conviene evitar al empezar es comprar unas pocas acciones sueltas «porque están de moda», productos que no entiendes o cualquier cosa con <strong>apalancamiento</strong>, en la que puedes perder más rápido de lo que imaginas.</p>
+
+<h2>Errores típicos de quien empieza</h2>
+<ul>
+  <li><strong>Esperar a «tener suficiente».</strong> El tiempo perdido no se recupera.</li>
+  <li><strong>Mirar la cartera todos los días.</strong> Las subidas y bajadas diarias son ruido y empujan a tomar malas decisiones.</li>
+  <li><strong>Vender con pánico en las caídas.</strong> Las bajadas forman parte de invertir en bolsa. Si el plazo es largo y el dinero no te hace falta, vender en el peor momento convierte una pérdida temporal en definitiva.</li>
+  <li><strong>Perseguir rentabilidades pasadas.</strong> Que algo haya subido mucho no significa que vaya a seguir haciéndolo.</li>
+  <li><strong>Desconfiar poco.</strong> Si alguien te promete ganancias altas y seguras, es una señal de alarma. Comprueba siempre en la CNMV que la entidad está autorizada.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Merece la pena invertir solo 50 euros al mes?</h3>
+<p>Sí, siempre que los costes sean bajos y el plazo largo. Como muestra el ejemplo, la constancia durante muchos años puede tener un efecto importante, y además te permite aprender con cantidades que no te quitan el sueño.</p>
+<h3>¿Puedo perder dinero invirtiendo poco?</h3>
+<p>Sí. Invertir en bolsa siempre implica riesgo, da igual el importe. Lo que reduce el riesgo es diversificar, invertir a largo plazo y no poner en bolsa el dinero que vas a necesitar pronto.</p>
+<h3>¿Es mejor esperar a que la bolsa baje para empezar?</h3>
+<p>Nadie sabe cuándo va a bajar ni cuánto. Por eso muchas personas prefieren aportar de forma periódica, sin intentar adivinar el mercado. Si quieres entender qué mueve la bolsa cada semana, puedes seguir las <a href="../#noticias">noticias de la portada</a>.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Antes de invertir, ten un colchón para imprevistos y líbrate de las deudas caras.</li>
+  <li>Se puede empezar con poco: lo clave es aportar con constancia durante muchos años.</li>
+  <li>Con importes pequeños, las comisiones pesan mucho: revisa costes fijos y anuales.</li>
+  <li>Los productos diversificados y de bajo coste son los más usados para empezar.</li>
+  <li>Evita el apalancamiento, las modas y las promesas de rentabilidad segura.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no prometen ninguna rentabilidad. No es una recomendación de inversión.</p>
+""")
+
+art("que-es-el-sp-500", "Bolsa",
+ "Qué es el S&P 500 y por qué es el índice más seguido del mundo",
+ "Qué es el S&P 500, cómo se calcula, qué empresas lo forman, cómo se eligen, en qué horario cotiza desde España y qué riesgos tiene invertir en él.",
+ "2026-12-14", 7, """
+<p>Cuando se habla de «cómo ha ido Wall Street», casi siempre se está hablando del <strong>S&amp;P 500</strong>. Es el índice bursátil más seguido del planeta y la referencia con la que se comparan miles de fondos de inversión. Te explicamos qué es, cómo funciona y por qué le presta tanta atención todo el mundo, también desde España.</p>
+
+<h2>Qué es el S&amp;P 500</h2>
+<p>El S&amp;P 500 es un <strong>índice que agrupa a unas 500 de las mayores empresas cotizadas de Estados Unidos</strong>. Lo elabora <strong>S&amp;P Dow Jones Indices</strong>, y su nombre viene de Standard &amp; Poor's, la compañía que lo creó. En su forma actual, con 500 empresas, se calcula desde <strong>1957</strong>.</p>
+<p>Es una especie de «fotografía» de la gran empresa estadounidense: cuando el S&amp;P 500 sube, significa que, en conjunto, las grandes compañías de Estados Unidos están subiendo en bolsa.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>El S&amp;P 500 no es una empresa, sino un <strong>indicador</strong>. Y como Estados Unidos es la mayor bolsa del mundo, lo que hace este índice influye en los mercados de todo el planeta, incluido el <a href="que-es-el-ibex-35.html">Ibex 35</a>.</p>
+</div>
+
+<h2>Cómo se calcula</h2>
+<p>Igual que el Ibex 35, es un índice <strong>ponderado por capitalización ajustada por capital flotante</strong>. Dicho fácil:</p>
+<ul>
+  <li>Cada empresa pesa según lo que vale en bolsa, contando solo las acciones que se negocian libremente.</li>
+  <li>Por eso <strong>las empresas más grandes mueven mucho más el índice</strong> que las pequeñas.</li>
+</ul>
+<p>Aunque se llama «500», en realidad incluye algo más de 500 valores, porque algunas compañías tienen varias clases de acciones que cotizan por separado.</p>
+
+<h3>Qué es el S&amp;P 500 con dividendos</h3>
+<p>El índice que ves en las noticias es un <strong>índice de precios</strong>: no incluye los dividendos que pagan las empresas. Existe una versión «de rentabilidad total» (<em>Total Return</em>) que sí los suma. A largo plazo, la diferencia entre ambas versiones es notable, otra muestra del <a href="interes-compuesto.html">interés compuesto</a> en acción.</p>
+
+<h2>Qué empresas forman el S&amp;P 500</h2>
+<p>El índice cubre los <strong>once grandes sectores</strong> de la economía: tecnología, salud, finanzas, consumo, industria, energía, comunicaciones, materiales, inmobiliario, servicios públicos y consumo básico.</p>
+<p>En los últimos años, las grandes tecnológicas han ganado muchísimo peso. Compañías como Apple, Microsoft, Nvidia, Amazon, Alphabet (Google) o Meta están entre las de mayor tamaño, y las diez primeras suponen una parte muy importante del índice. Eso significa que el S&amp;P 500 depende cada vez más de lo que hagan unas pocas empresas.</p>
+<p class="meta">Mencionamos estas empresas solo como ejemplo de la composición del índice. No es una recomendación de compra ni de venta. La composición y los pesos actualizados se publican en la web de S&amp;P Dow Jones Indices.</p>
+
+<h2>Quién decide qué empresas entran y salen</h2>
+<p>A diferencia de otros índices que siguen reglas puramente automáticas, el S&amp;P 500 lo gestiona un <strong>comité</strong>. Para que una empresa pueda entrar, debe cumplir varios requisitos, entre ellos:</p>
+<ul>
+  <li>Tener su sede principal en <strong>Estados Unidos</strong>.</li>
+  <li>Superar un <strong>tamaño mínimo</strong> en bolsa, que se revisa periódicamente.</li>
+  <li>Tener suficiente <strong>liquidez</strong> y un porcentaje relevante de acciones en libre circulación.</li>
+  <li>Haber obtenido <strong>beneficios</strong>: la suma de los últimos cuatro trimestres y el último trimestre deben ser positivos.</li>
+</ul>
+<p>El índice se reequilibra cada trimestre (marzo, junio, septiembre y diciembre), aunque los cambios de empresas pueden anunciarse en cualquier momento, por ejemplo tras una fusión. Cuando se anuncia que una empresa entra, su cotización suele moverse, porque los fondos que copian el índice tendrán que comprarla.</p>
+
+<h2>Por qué es el índice más seguido del mundo</h2>
+<ul>
+  <li><strong>Representa a la mayor economía del mundo</strong> y a buena parte del valor total de la bolsa estadounidense.</li>
+  <li><strong>Es la referencia de la industria:</strong> la mayoría de los gestores de fondos de bolsa estadounidense se comparan con él, y muchos no consiguen batirlo a largo plazo.</li>
+  <li><strong>Es un termómetro global:</strong> una caída fuerte en Wall Street suele contagiarse a Europa y Asia.</li>
+  <li><strong>Sirve de base para multitud de productos:</strong> fondos indexados, <a href="que-es-un-etf.html">ETF</a>, futuros y opciones.</li>
+</ul>
+
+<h2>Horario: cuándo cotiza visto desde España</h2>
+<p>La bolsa de Nueva York abre de <strong>9:30 a 16:00, hora de Nueva York</strong>. En la España peninsular eso equivale normalmente a <strong>15:30 a 22:00</strong>. Durante unas pocas semanas al año, en primavera y otoño, la diferencia horaria cambia porque Estados Unidos y Europa no cambian la hora el mismo día. Puedes comprobar si Wall Street está abierto en los relojes de mercado de la <a href="../">portada de InversorIA</a>.</p>
+
+<h2>El riesgo de divisa para un inversor europeo</h2>
+<p>El S&amp;P 500 cotiza en <strong>dólares</strong>. Si inviertes desde euros, tu resultado depende también de lo que haga el dólar frente al euro. Un <strong>ejemplo ilustrativo</strong>:</p>
+<table>
+  <thead><tr><th>El índice en dólares</th><th>El dólar frente al euro</th><th>Tu resultado en euros (aprox.)</th></tr></thead>
+  <tbody>
+    <tr><td>+10 %</td><td>se deprecia un 5 %</td><td>+4,5 %</td></tr>
+    <tr><td>+10 %</td><td>se aprecia un 5 %</td><td>+15,5 %</td></tr>
+  </tbody>
+</table>
+<p>Existen productos «cubiertos» frente a la divisa que intentan neutralizar este efecto, aunque tienen un coste adicional.</p>
+
+<h2>Cómo se puede invertir en el S&amp;P 500</h2>
+<ul>
+  <li><strong>Fondos indexados y ETF</strong> que lo replican: dan exposición a todas sus empresas con una sola compra. Comparamos ambas opciones en <a href="fondo-indexado-o-etf.html">fondo indexado o ETF</a>.</li>
+  <li><strong>Acciones individuales</strong> de las empresas que lo forman.</li>
+  <li><strong>Derivados</strong> como futuros, opciones o CFD: son complejos, de alto riesgo y no adecuados para la mayoría de particulares.</li>
+</ul>
+<p>Ten en cuenta que invertir solo en el S&amp;P 500 supone concentrarse en un país y, cada vez más, en un sector. Por eso hay inversores que lo combinan con otras regiones.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué diferencia hay entre el S&amp;P 500, el Dow Jones y el Nasdaq?</h3>
+<p>El Dow Jones solo recoge 30 grandes empresas y se calcula según el precio de cada acción, no según su tamaño. El Nasdaq 100 agrupa a las 100 mayores empresas no financieras del mercado Nasdaq, con mucho peso tecnológico. El S&amp;P 500 es el más amplio de los tres y el más usado como referencia.</p>
+<h3>¿Puede caer mucho el S&amp;P 500?</h3>
+<p>Sí. En su historia ha sufrido caídas muy fuertes, como en 2008 o al inicio de la pandemia en 2020, y ha tardado meses o años en recuperarse. Que un índice haya subido a largo plazo en el pasado no garantiza que vaya a hacerlo en el futuro.</p>
+<h3>¿Qué mueve al S&amp;P 500?</h3>
+<p>Sobre todo los resultados de las empresas, los datos económicos de Estados Unidos y las decisiones de la Reserva Federal sobre los tipos de interés. Repasamos esos datos en el <a href="calendario-economico.html">calendario económico</a>.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>El S&amp;P 500 agrupa a unas 500 de las mayores empresas de Estados Unidos.</li>
+  <li>Las empresas más grandes pesan más, y hoy las tecnológicas tienen un peso muy alto.</li>
+  <li>Un comité decide qué empresas entran, con requisitos de tamaño, liquidez y beneficios.</li>
+  <li>Desde España cotiza normalmente de 15:30 a 22:00.</li>
+  <li>Al invertir desde euros, el tipo de cambio con el dólar también influye en el resultado.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
+""")
