@@ -37,25 +37,25 @@
     "value": "6.089,45"
    },
    {
-    "change": "−1,50 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.673,65 $"
-   },
-   {
-    "change": "+1,45 %",
-    "dir": "up",
-    "key": "brent",
-    "name": "Brent",
-    "value": "86,00 $"
+    "value": "≈ 3.700 $"
    },
    {
     "change": "",
     "dir": "flat",
+    "key": "brent",
+    "name": "Brent",
+    "value": "≈ 85,30 $"
+   },
+   {
+    "change": "−6 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 46.921 $"
+    "value": "≈ 44.350 $"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "≈ 5,23 %"
    }
   ],
-  "updatedAt": "2026-12-14T21:10:27Z"
+  "updatedAt": "2026-12-15T08:10:30Z"
  },
  "rates": {
   "items": [
@@ -122,16 +122,8 @@
   "items": [
    {
     "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Ventas minoristas: previsión +1,1 % (anterior 0,4 %) según el calendario de MetaTrader.",
-    "region": "China",
-    "time": "03:00",
-    "title": "Producción industrial y ventas minoristas de noviembre"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Fecha según Kagels Trading; sin consenso disponible.",
+    "importance": "alta",
+    "note": "Previsión: −0,2 % mensual (anterior +0,3 %); subyacente +0,2 % (Investing.com / Trading Economics).",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Índice de precios de producción (IPP) de noviembre"
@@ -139,10 +131,26 @@
    {
     "date": "2026-12-15",
     "importance": "normal",
-    "note": "Consenso entre 6 y 10,7 según la fuente; dato anterior: 7,8.",
+    "note": "Previsión: 9,5; dato anterior: 7,8 (Trading Economics).",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Índice manufacturero Empire State (diciembre)"
+   },
+   {
+    "date": "2026-12-15",
+    "importance": "normal",
+    "note": "Vicepresidenta de Supervisión de la Fed (ZeroHedge / Trading Economics).",
+    "region": "EE. UU.",
+    "time": "16:00",
+    "title": "Comparecencia de Michelle Bowman (Fed) ante el Comité Bancario del Senado"
+   },
+   {
+    "date": "2026-12-15",
+    "importance": "normal",
+    "note": "Primeras palabras del vicepresidente del FOMC tras la subida del 9 de diciembre (Investing.com).",
+    "region": "EE. UU.",
+    "time": "19:15",
+    "title": "Discurso de John Williams (Fed de Nueva York)"
    },
    {
     "date": "2026-12-15",
@@ -184,6 +192,13 @@
    {
     "date": "2026-12-16",
     "importance": "normal",
+    "note": "Se publica junto a las ventas minoristas y los PMI preliminares (ZeroHedge).",
+    "region": "EE. UU.",
+    "title": "Producción industrial de noviembre"
+   },
+   {
+    "date": "2026-12-16",
+    "importance": "normal",
     "note": "Primer termómetro de actividad de diciembre, a las puertas del BCE (LiteFinance).",
     "region": "Eurozona",
     "title": "PMI preliminares de diciembre (eurozona, Alemania, Reino Unido)"
@@ -191,7 +206,7 @@
    {
     "date": "2026-12-17",
     "importance": "alta",
-    "note": "Coincide con el BCE; el Banco de Japón decide el 18 de diciembre.",
+    "note": "Las previsiones semanales (Deutsche Bank vía ZeroHedge) esperan una subida de tipos; coincide con el BCE.",
     "region": "Reino Unido",
     "time": "13:00",
     "title": "Decisión de tipos del Banco de Inglaterra"
@@ -199,7 +214,7 @@
    {
     "date": "2026-12-17",
     "importance": "alta",
-    "note": "El mercado descuenta una subida de 25 pb hasta el 2,75 % tras unas actas de octubre de tono duro; nuevas proyecciones. Lagarde deja el cargo el 7 de febrero de 2027.",
+    "note": "El mercado descuenta una subida de 25 pb hasta el 2,75 %; nuevas proyecciones. Rabobank cree que el mercado sobrevalora las subidas de 2027. Lagarde deja el cargo el 7 de febrero de 2027.",
     "region": "Eurozona",
     "time": "14:15",
     "title": "Reunión del BCE"
@@ -226,6 +241,20 @@
     "title": "Ventas minoristas de noviembre"
    },
    {
+    "date": "2026-12-18",
+    "importance": "normal",
+    "note": "Vencimiento simultáneo de opciones y futuros sobre índices y acciones; suele elevar el volumen (TradingKey / TheStreet).",
+    "region": "EE. UU.",
+    "title": "Vencimiento trimestral de derivados («triple witching»)"
+   },
+   {
+    "date": "2026-12-23",
+    "importance": "alta",
+    "note": "Datos de impacto muy alto según el calendario de diciembre; sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "PIB del tercer trimestre y deflactor PCE"
+   },
+   {
     "date": "2027-01-27",
     "importance": "alta",
     "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el diagrama de puntos prevé dos subidas más en 2027.",
@@ -234,7 +263,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-14T21:10:27Z"
+  "updatedAt": "2026-12-15T08:10:30Z"
  },
  "history": {
   "series": {
@@ -476,6 +505,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 86
+     },
+     {
+      "t": "2026-12-15T08:10:30Z",
+      "v": 85.3
      }
     ],
     "unit": "$"
@@ -822,6 +855,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 46921
+     },
+     {
+      "t": "2026-12-15T08:10:30Z",
+      "v": 44350
      }
     ],
     "unit": "$"
@@ -1588,6 +1625,10 @@
      {
       "t": "2026-12-14T21:10:27Z",
       "v": 3673.65
+     },
+     {
+      "t": "2026-12-15T08:10:30Z",
+      "v": 3700
      }
     ],
     "unit": "$"
@@ -2573,9 +2614,97 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-14T17:10:30Z"
+  "updatedAt": "2026-12-15T08:10:30Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "bajista",
+   "source": "investingLive / Investing.com",
+   "summary": "Los fabricantes de chips lideran las caídas en Asia: SK Hynix pierde en torno a un 5 % y Samsung cerca de un 3 % por las dudas sobre el gasto en IA, los precios de la memoria y las expectativas de nuevas subidas de la Fed. El Nikkei cerró con una caída del 0,62 %.",
+   "title": "El Kospi se desploma más de un 4 % y pierde los 5.000 puntos por las dudas sobre la IA; el Nikkei cede un 0,62 %",
+   "url": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/",
+   "id": "n20261215-kospi-cae-4-chips-asia"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "bajista",
+   "source": "Crypto Times (CoinGecko)",
+   "summary": "La criptomoneda llegó a tocar unos 43.780 $ en la mañana del martes, con 276 millones de dólares en liquidaciones de posiciones apalancadas; acumula una caída de más del 30 % en un mes y está un 65 % por debajo de su máximo de octubre de 2025.",
+   "title": "El bitcoin se hunde un 6 % y cae hacia 44.300 $, con el índice de miedo y codicia en 5",
+   "url": "https://www.cryptotimes.io/2026/12/15/bitcoin-price-today-btc-slides-toward-44300-amid-extreme-fear-and-bearish-territory/",
+   "id": "n20261215-bitcoin-44300-miedo-extremo"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "mixto",
+   "source": "FXStreet",
+   "summary": "El metal se recupera durante la sesión asiática gracias al descenso de la rentabilidad de los bonos, después de haber caído a primera hora por la fortaleza del dólar y las apuestas por más subidas de la Fed antes del IPP estadounidense.",
+   "title": "El oro rebota hasta los 3.700 $ en Asia tras caer cerca de 3.650 $",
+   "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
+   "id": "n20261215-oro-vuelve-3700-rentabilidades"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "bajista",
+   "source": "FXStreet (ING)",
+   "summary": "Las ventas minoristas subieron un 0,5 % interanual, por debajo del 0,8 % previsto, lastradas por un desplome del 20,5 % en las ventas de coches; la producción industrial también defraudó. El yuan se debilita ante las apuestas por más estímulos en 2027.",
+   "title": "China decepciona: las ventas minoristas solo crecen un 0,5 % en noviembre y la inversión en activos fijos cae un 8,9 %",
+   "url": "https://www.fxstreet.com/analysis/chinese-data-comes-in-soft-amid-auto-sector-weakness-202612150749",
+   "id": "n20261215-china-ventas-minoristas-05"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "neutral",
+   "source": "Investing.com",
+   "summary": "El consenso espera que el índice de precios de producción baje un 0,2 % mensual (anterior +0,3 %) y que la subyacente suba un 0,2 %; además, Bowman comparece ante el Senado y John Williams habla por la tarde, en sus primeras intervenciones tras la subida de tipos.",
+   "title": "Hoy, IPP de noviembre en EE. UU. y comparecencias de Williams y Bowman (Fed)",
+   "url": "https://in.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5756986",
+   "id": "n20261215-ipp-williams-bowman-hoy"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "bajista",
+   "source": "FXStreet (Danske Bank)",
+   "summary": "El EUR/USD cae por debajo de 1,0750 con el dólar al alza frente a todas las divisas del G10, según Danske Bank. El mercado ya descuenta una subida del BCE al 2,75 % el jueves, y Rabobank cree que sobrevalora las subidas de 2027.",
+   "title": "El euro pierde los 1,0750 dólares a dos días de la reunión del BCE",
+   "url": "https://fxstreet.com/news/euro-falls-below-10750-against-us-dollar-danske-bank-202612150717",
+   "id": "n20261215-euro-bajo-1075-danske"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "mixto",
+   "source": "Investing.com",
+   "summary": "El índice dólar marca su nivel más alto desde marzo de 2025, sostenido por la expectativa de más subidas de la Fed, y las divisas asiáticas se debilitan en la antesala de una semana repleta de bancos centrales.",
+   "title": "El dólar toca un nuevo máximo de 21 meses y el yen cae hacia 162 pese a la esperada subida del Banco de Japón",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371",
+   "id": "n20261215-dolar-maximo-21-meses-yen-162"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T08:10:30Z",
+   "sentiment": "mixto",
+   "source": "Stocktwits / TheStreet",
+   "summary": "Las acciones subían en torno a un 3 % fuera de hora, muy por debajo del 15 % que descontaban las opciones. Oracle mantiene una inversión de 90.000-95.000 M$ en el ejercicio 2027, eleva su previsión de BPA ajustado a más de 8,10 $ y asegura que tiene financiación hasta 2030; su director financiero advierte de presión en los márgenes a corto plazo.",
+   "title": "Oracle modera su subida tras el cierre por el elevado gasto de capital: 31.000 M$ en el trimestre y flujo de caja libre de −24.400 M$",
+   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
+   "id": "n20261215-oracle-capex-flujo-caja-negativo"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4137,94 +4266,6 @@
    "title": "El oro recupera los 3.802 $ y el bitcoin se mantiene por encima de 48.100 $ en el día de la Fed",
    "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011",
    "id": "n20261209-oro-recupera-3802-fxstreet"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T10:07:49Z",
-   "sentiment": "bajista",
-   "source": "WiseVoter",
-   "summary": "El contrato de febrero del Brent baja un 0,2 %, hasta 90,75 $, y el WTI ronda los 81,20 $; las expectativas de tipos más altos en EE. UU. sostienen al dólar y encarecen el crudo para otros compradores.",
-   "title": "El Brent cede un 0,2 %, hasta 90,75 $, a la espera de la Fed",
-   "url": "https://wisevoter.com/world/2026/12/09/oil-prices-edge-lower-brent-fed-decision",
-   "id": "n20261209-brent-cede-9075-fed"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T10:07:49Z",
-   "sentiment": "bajista",
-   "source": "Trending Topics",
-   "summary": "Antes de la subida de tipos prevista de la Fed, los futuros del Nasdaq 100 bajan en torno a un 0,9 % y los del S&P 500 un 0,5 %; las 16 compañías estadounidenses entre las 20 tecnológicas más valiosas del mundo están en rojo.",
-   "title": "Todas las grandes tecnológicas cotizadas en EE. UU. caen en la preapertura: los futuros del Nasdaq 100 ceden un 0,9 %",
-   "url": "https://www.trendingtopics.eu/ahead-of-u-s-rate-hike-all-major-u-s-tech-stocks-fall-in-premarket-trading/",
-   "id": "n20261209-tecnologicas-preapertura-nasdaq-09"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T09:22:00Z",
-   "sentiment": "alcista",
-   "source": "Benzinga España",
-   "summary": "A las 10:22 el selectivo ganaba un 0,26 %, hasta 19.450,20 puntos, pendiente de la Fed y de Nvidia; la banca tiraba del índice mientras las grandes eléctricas lo lastraban.",
-   "title": "El Ibex 35 sube un 0,26 % a media mañana, hasta 19.450 puntos, con la banca al alza y las eléctricas a la baja",
-   "url": "https://es.benzinga.com/news/spain/indices/banca-sube-ibex-35-pendiente-fed-nvidia-091226",
-   "id": "n20261209-ibex-1022-banca-electricas"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T09:07:49Z",
-   "sentiment": "neutral",
-   "source": "FX Broker Trust",
-   "summary": "Las cuentas del 4T fiscal de Broadcom coinciden con la decisión de la Fed y con el fin del plazo de Nvidia para presentar su 10-Q, en una jornada clave para las tecnológicas ligadas a la IA.",
-   "title": "Broadcom publica resultados tras el cierre: el consenso espera un BPA de 3,83 $ e ingresos de 34.890 millones",
-   "url": "https://www.fxbrokertrust.com/insights/us-stock-futures-fall-ahead-of-fed-decision-nvidia-and-broadcom-tests",
-   "id": "n20261209-broadcom-consenso-383"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T08:17:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters (vía Investing.com)",
-   "summary": "La tecnología (−0,5 %) es el único sector en rojo, lastrada por los fabricantes de chips, mientras el mercado espera una subida de 25 pb de la Fed esta tarde.",
-   "title": "El Stoxx 600 sube un 0,38 %, hasta 655,68 puntos, con la defensa y la banca al frente; ASML y BE Semiconductor caen hasta un 3 %",
-   "url": "https://www.investing.com/news/economy-news/european-shares-open-higher-on-strength-in-defence-banks-fed-in-focus-5075601",
-   "id": "n20261209-stoxx600-defensa-banca-asml"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T08:07:26Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión",
-   "summary": "El metal prolonga su lento retroceso con el dólar cerca de máximos de 21 meses (índice ≈ 104,7) y el euro plano en torno a 1,086.",
-   "title": "El oro pierde los 3.800 $ y cae un 0,1 %, hasta 3.753,95 $ la onza, en el día de la Fed",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/09-12-2026",
-   "id": "n20261209-oro-pierde-3800-3754"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T08:07:26Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "Los inversores toman posiciones antes de la decisión de la Fed (20:00, hora de Madrid), con una subida de 25 pb descontada en torno al 95 %, y a la espera del 10-Q de Nvidia, cuyo plazo vence hoy.",
-   "title": "Los futuros de Wall Street caen antes de la Fed: el S&P 500 cede un 0,44 % y el Nasdaq 100 un 0,79 %",
-   "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-   "id": "n20261209-futuros-wall-street-caen-fed"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T08:05:00Z",
-   "sentiment": "alcista",
-   "source": "EFE / Infobae",
-   "summary": "El selectivo rebota tras la caída del martes y se sitúa en torno a los 19.460-19.466 puntos, con Indra, Enagás, Ferrovial y Telefónica a la cabeza. El mercado descuenta una subida de 25 pb de la Fed esta tarde.",
-   "title": "El Ibex 35 abre con un alza del 0,34 % y se acerca a los 19.500 puntos a la espera de la Fed",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/09/la-bolsa-espanola-abre-con-leve-subida-del-034-en-espera-de-decision-tipos-de-la-fed/",
-   "id": "n20261209-ibex-abre-034-19466"
   }
  ]
 }
