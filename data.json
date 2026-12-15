@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−1,18 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.308,75"
+    "value": "≈ 23.309"
    },
    {
-    "change": "−0,47 %",
+    "change": "−0,58 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 6.951"
+    "value": "≈ 6.944"
    },
    {
-    "change": "−1,01 %",
+    "change": "−1,17 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "48.499,55"
+    "value": "≈ 47.930"
    },
    {
     "change": "−0,74 %",
@@ -44,11 +44,11 @@
     "value": "≈ 3.681 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−1,90 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 84,78 $"
+    "value": "83,17 $"
    },
    {
     "change": "",
@@ -58,11 +58,11 @@
     "value": "≈ 45.670 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,15 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0754"
+    "value": "1,0759"
    },
    {
     "change": "−0,02 %",
@@ -79,7 +79,7 @@
     "value": "5,24 %"
    }
   ],
-  "updatedAt": "2026-12-15T17:10:22Z"
+  "updatedAt": "2026-12-15T21:10:34Z"
  },
  "rates": {
   "items": [
@@ -460,6 +460,10 @@
      {
       "t": "2026-12-15T08:10:30Z",
       "v": 85.3
+     },
+     {
+      "t": "2026-12-15T19:30:00Z",
+      "v": 83.17
      }
     ],
     "unit": "$"
@@ -1088,6 +1092,10 @@
      {
       "t": "2026-12-14T21:00:00Z",
       "v": 48499.55
+     },
+     {
+      "t": "2026-12-15T18:22:00Z",
+      "v": 47931
      }
     ],
     "unit": ""
@@ -1238,6 +1246,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 1.075
+     },
+     {
+      "t": "2026-12-15T16:35:00Z",
+      "v": 1.0759
      },
      {
       "t": "2026-12-15T17:10:22Z",
@@ -2470,6 +2482,10 @@
      {
       "t": "2026-12-15T15:15:00Z",
       "v": 6951.43
+     },
+     {
+      "t": "2026-12-15T18:22:00Z",
+      "v": 6944.07
      }
     ],
     "unit": ""
@@ -2585,9 +2601,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-15T17:10:22Z"
+  "updatedAt": "2026-12-15T21:10:34Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T21:10:34Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "La acción borra todo el rebote desde la vuelta de Jensen Huang como consejero delegado tras cerrar el lunes en 123,62 $, su nivel más bajo desde mayo de 2025, y vuelve a lastrar al Dow.",
+   "title": "Nvidia marca un nuevo mínimo de 2026 y acumula una caída de más del 35 % en el año",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html",
+   "id": "n20261215-nvidia-nuevo-minimo-2026"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T19:30:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters / Investing.com",
+   "summary": "El crudo de referencia europeo pierde 1,61 dólares y el WTI cierra en 76,08 $, lastrados por los temores a un exceso de oferta en 2027 que pesan más que las amenazas al transporte marítimo.",
+   "title": "El Brent cae un 1,9 % y cierra en 83,17 $, en mínimos de cuatro meses",
+   "url": "https://investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032",
+   "id": "n20261215-brent-8317-minimo-cuatro-meses"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T18:22:00Z",
+   "sentiment": "bajista",
+   "source": "Quartz / Yahoo Finance",
+   "summary": "Hacia las 13:22 h de Nueva York el Dow perdía un 1,17 % y el S&P 500 un 0,58 %, con el Nasdaq plano; el Dow apunta a su peor cierre desde el 7 de abril tras el IPP subyacente más alto de lo esperado, que reaviva el temor a nuevas subidas de la Fed.",
+   "title": "El Dow Jones borra sus ganancias de 2026 y cae más de un 1 % por el IPP y Nvidia",
+   "url": "https://qz.com/dow-drops-640-points-nvidia-new-low-121526",
+   "id": "n20261215-dow-borra-ganancias-2026"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T17:18:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "La farmacéutica espera ingresar entre 58.000 y 61.000 millones de dólares en 2027, por debajo de su previsión de 62.000-64.000 millones para 2026, y se encamina a su peor sesión desde mayo de 2025.",
+   "title": "Pfizer cae cerca de un 4,6 % tras prever menos ingresos en 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html",
+   "id": "n20261215-pfizer-cae-guia-2027"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4193,50 +4253,6 @@
    "title": "El bitcoin recupera los 50.000 $ horas antes de la decisión de la Fed",
    "url": "https://fxstreet.com/cryptocurrencies/news/bitcoin-vs-gold-forecast-btc-regains-50-000-xau-eyes-3-800-ahead-of-fed-decision-202612091533",
    "id": "n20261209-bitcoin-recupera-50000"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T14:45:00Z",
-   "sentiment": "bajista",
-   "source": "BNN Bloomberg / Banco de Canadá",
-   "summary": "La subida, esperada por el mercado, responde a una inflación del 3,1 % en octubre, por encima del rango objetivo; Macklem sitúa el tipo en la zona neutral y no da pistas claras sobre próximos movimientos.",
-   "title": "El Banco de Canadá sube los tipos 25 pb, hasta el 2,75 %, su segunda subida consecutiva",
-   "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/",
-   "id": "n20261209-banco-canada-sube-275"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T14:31:00Z",
-   "sentiment": "bajista",
-   "source": "Business Upturn / First Squawk",
-   "summary": "El Dow cae 153,6 puntos, hasta 50.585,25, el S&P 500 un 0,35 % (7.231,44) y el Nasdaq un 0,44 % (23.920,84) en la apertura; AMD y Broadcom suben más de un 1,4 % e Intel un 1,6 % antes de la subida de tipos que se espera a las 20:00 (hora de Madrid).",
-   "title": "Wall Street abre a la baja antes de la Fed: el Dow cede un 0,30 % y el Nasdaq un 0,44 %, aunque los chips rebotan",
-   "url": "https://businessupturn.com/usa/money/us-markets/dow-jones-nasdaq-and-s-p-500-fall-after-wall-street-opening-as-investors-await-fed-decision/",
-   "id": "n20261209-wall-street-abre-baja-fed"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T13:07:53Z",
-   "sentiment": "bajista",
-   "source": "Invezz",
-   "summary": "Invezz advierte de que, si la orientación de Warsh resulta más restrictiva de lo descontado y el bitcoin pierde los ≈ 40.832 $, se acabaría el rebote de sobreventa del 17 %.",
-   "title": "Analistas avisan: una señal dura de la Fed podría devolver al bitcoin a los 40.000 $",
-   "url": "https://invezz.com/news/2026/12/09/bitcoin-price-today-one-hawkish-fed-signal-could-put-40000-back-in-play/",
-   "id": "n20261209-bitcoin-riesgo-40000-halcon"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T13:00:00Z",
-   "sentiment": "mixto",
-   "source": "Swingfolio / Unusual Whales",
-   "summary": "AeroVironment supera el BPA esperado y Synopsys gana un 3,3 % tras un trimestre récord, mientras Petco recorta previsiones y Lululemon decepciona con su guía y su salida del calzado. Los futuros del Nasdaq 100 ceden ≈ 1 % por los chips.",
-   "title": "Resultados en la preapertura: AeroVironment sube un 13-16 % y Chewy un 10 %; Petco se hunde un 17,7 % y Lululemon cae un 7,6 %",
-   "url": "https://swingfolio.com/daily/us/2026-12-09/morning",
-   "id": "n20261209-preapertura-aerovironment-petco-lululemon"
   }
  ]
 }
