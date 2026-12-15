@@ -9,11 +9,11 @@
     "value": "23.308,75"
    },
    {
-    "change": "−1,15 %",
+    "change": "−0,47 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "6.984,58"
+    "value": "≈ 6.951"
    },
    {
     "change": "−1,01 %",
@@ -23,11 +23,11 @@
     "value": "48.499,55"
    },
    {
-    "change": "−0,13 %",
+    "change": "−0,74 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.018,4"
+    "value": "18.878,3"
    },
    {
     "change": "+0,23 %",
@@ -41,45 +41,45 @@
     "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.700 $"
+    "value": "≈ 3.681 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 85,30 $"
+    "value": "≈ 84,78 $"
    },
    {
-    "change": "−6 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.350 $"
+    "value": "≈ 45.670 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0750"
+    "value": "1,0754"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,02 %",
+    "dir": "down",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "105,5"
+    "value": "105,90"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "≈ 5,23 %"
+    "value": "5,24 %"
    }
   ],
-  "updatedAt": "2026-12-15T08:10:30Z"
+  "updatedAt": "2026-12-15T17:10:22Z"
  },
  "rates": {
   "items": [
@@ -121,59 +121,6 @@
  "agenda": {
   "items": [
    {
-    "date": "2026-12-15",
-    "importance": "alta",
-    "note": "Previsión: −0,2 % mensual (anterior +0,3 %); subyacente +0,2 % (Investing.com / Trading Economics).",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Índice de precios de producción (IPP) de noviembre"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Previsión: 9,5; dato anterior: 7,8 (Trading Economics).",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Índice manufacturero Empire State (diciembre)"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Vicepresidenta de Supervisión de la Fed (ZeroHedge / Trading Economics).",
-    "region": "EE. UU.",
-    "time": "16:00",
-    "title": "Comparecencia de Michelle Bowman (Fed) ante el Comité Bancario del Senado"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Primeras palabras del vicepresidente del FOMC tras la subida del 9 de diciembre (Investing.com).",
-    "region": "EE. UU.",
-    "time": "19:15",
-    "title": "Discurso de John Williams (Fed de Nueva York)"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Fecha según el calendario oficial del ZEW para 2026 (corrige la del 8 dic.). Sin consenso disponible.",
-    "region": "Alemania",
-    "title": "Índice ZEW de sentimiento económico (diciembre)"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Según el calendario semanal de LiteFinance.",
-    "region": "Suecia",
-    "title": "Decisión de tipos del Riksbank"
-   },
-   {
-    "date": "2026-12-15",
-    "importance": "normal",
-    "note": "Según el calendario semanal de LiteFinance; dos días antes del Banco de Inglaterra.",
-    "region": "Reino Unido",
-    "title": "Datos del mercado laboral"
-   },
-   {
     "date": "2026-12-16",
     "importance": "alta",
     "note": "Un día antes de la decisión del Banco de Inglaterra (LiteFinance / Newsquawk).",
@@ -206,7 +153,7 @@
    {
     "date": "2026-12-17",
     "importance": "alta",
-    "note": "Las previsiones semanales (Deutsche Bank vía ZeroHedge) esperan una subida de tipos; coincide con el BCE.",
+    "note": "Los derivados descuentan cerca de un 86 % de probabilidad de una subida, tras un paro del 4,7 % y salarios al 3,4 % (datos del 15 dic.); coincide con el BCE.",
     "region": "Reino Unido",
     "time": "13:00",
     "title": "Decisión de tipos del Banco de Inglaterra"
@@ -263,7 +210,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-15T08:10:30Z"
+  "updatedAt": "2026-12-15T17:10:22Z"
  },
  "history": {
   "series": {
@@ -505,6 +452,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 86
+     },
+     {
+      "t": "2026-12-14T19:30:00Z",
+      "v": 84.78
      },
      {
       "t": "2026-12-15T08:10:30Z",
@@ -859,6 +810,10 @@
      {
       "t": "2026-12-15T08:10:30Z",
       "v": 44350
+     },
+     {
+      "t": "2026-12-15T17:10:22Z",
+      "v": 45673
      }
     ],
     "unit": "$"
@@ -1283,6 +1238,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 1.075
+     },
+     {
+      "t": "2026-12-15T17:10:22Z",
+      "v": 1.0754
      }
     ],
     "unit": ""
@@ -1629,6 +1588,10 @@
      {
       "t": "2026-12-15T08:10:30Z",
       "v": 3700
+     },
+     {
+      "t": "2026-12-15T13:56:00Z",
+      "v": 3681
      }
     ],
     "unit": "$"
@@ -1983,6 +1946,10 @@
      {
       "t": "2026-12-14T17:10:30Z",
       "v": 19018.4
+     },
+     {
+      "t": "2026-12-15T16:35:00Z",
+      "v": 18878.3
      }
     ],
     "unit": ""
@@ -2499,6 +2466,10 @@
      {
       "t": "2026-12-14T21:00:00Z",
       "v": 6984.58
+     },
+     {
+      "t": "2026-12-15T15:15:00Z",
+      "v": 6951.43
      }
     ],
     "unit": ""
@@ -2614,9 +2585,97 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-15T08:10:30Z"
+  "updatedAt": "2026-12-15T17:10:22Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T16:40:00Z",
+   "sentiment": "bajista",
+   "source": "Estrategias de Inversión / El Economista",
+   "summary": "Unicaja, Bankinter y CaixaBank caen entre un 2,5 % y un 2,8 % y Repsol también recorta, mientras Acerinox, Indra y Cellnex suben; el índice encadena tres sesiones a la baja antes del BCE.",
+   "title": "El Ibex 35 cierra en 18.878,3 puntos (−0,74 %), su peor nivel de diciembre, lastrado por la banca",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-muestra-su-peor-cara-de-diciembre-cierra-n-979017",
+   "id": "n20261215-ibex-cierre-18878-banca"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T15:15:00Z",
+   "sentiment": "bajista",
+   "source": "Journal Arta",
+   "summary": "A las 10:15 h de Nueva York el S&P 500 cotizaba en 6.951,43 puntos (−0,47 %) pese a que los futuros subían un 0,5 % antes del dato; el Nasdaq se mantenía cerca de la línea plana.",
+   "title": "El S&P 500 cede un 0,47 % tras el IPP y devuelve las ganancias de la preapertura",
+   "url": "https://journalarta.com/en/2026/12/15/sp-500-slips-as-hot-core-producer-prices-keep-rate-pressure-in-focus/",
+   "id": "n20261215-sp500-cae-047-tras-ipp"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T15:05:00Z",
+   "sentiment": "mixto",
+   "source": "FinScans",
+   "summary": "El EUR/USD rebota después de que el índice dólar se aleje de su máximo de 21 meses (105,90 a media mañana en Nueva York), pese al mal dato del ZEW alemán.",
+   "title": "El euro toca 1,0722 dólares, mínimo desde marzo de 2025, y se recupera a 1,0754",
+   "url": "https://finscans.com/news/2026/12/15/eurusd-edges-up-to-10754-as-dollar-pauses-after-21-month",
+   "id": "n20261215-euro-minimo-1072-marzo-2025"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T15:00:00Z",
+   "sentiment": "alcista",
+   "source": "Motley Fool / Reuters",
+   "summary": "El mercado premia el crecimiento del 80 % de los ingresos en la nube y unas previsiones optimistas; Reuters destaca que los analistas valoran que su plan de inversión esté financiado hasta 2030.",
+   "title": "Oracle se dispara cerca de un 10 % tras sus resultados del segundo trimestre fiscal",
+   "url": "https://mecktimes.com/news/2026/12/15/wall-st-set-for-higher-open-after-oracle-results-revive-ai-trade/",
+   "id": "n20261215-oracle-dispara-10-nube"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T14:30:00Z",
+   "sentiment": "bajista",
+   "source": "FXEmpire / Kitco",
+   "summary": "El bono a 2 años pasa del 4,732 % al 4,740 % y el de 10 años del 4,867 % al 4,875 %; el oro se aleja de los 3.700 $ y Kitco lo situaba en 3.681 $ por la mañana en Nueva York.",
+   "title": "Las rentabilidades suben tras el IPP subyacente y el oro cede hacia 3.680 $",
+   "url": "https://fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
+   "id": "n20261215-bonos-suben-ipp-oro-cede"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T13:30:00Z",
+   "sentiment": "bajista",
+   "source": "Seeking Alpha / Journal Arta",
+   "summary": "Los precios de producción caen un 0,1 % mensual por la energía, en línea con lo esperado, mientras el subyacente avanza un 0,4 % frente al 0,2 % de consenso, lo que mantiene la presión sobre la Fed.",
+   "title": "El IPP de EE. UU. baja un 0,1 % en noviembre, pero el subyacente sube un 0,4 %, el doble de lo previsto",
+   "url": "https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains",
+   "id": "n20261215-ipp-subyacente-04-doble-previsto"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T12:00:00Z",
+   "sentiment": "bajista",
+   "source": "ZeroHedge / CNBC",
+   "summary": "La acción retrocede entre un 0,5 % y un 2 % según las fuentes y marca nuevos mínimos de 2026, en medio del escrutinio del Congreso sobre chips que llegan a China.",
+   "title": "Nvidia cae tras informaciones de que detiene sus envíos a China",
+   "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
+   "id": "n20261215-nvidia-china-envios-minimo"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-15T10:00:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet / FinScans",
+   "summary": "El sentimiento económico cae desde 35,6 hasta su nivel más bajo desde junio, frente a 31,0 previsto, y la situación actual baja a −38,1; el ZEW de la eurozona queda en 21,6 (previsión 23,5).",
+   "title": "El ZEW alemán se desploma a 24,0 en diciembre, muy por debajo de lo esperado",
+   "url": "https://www.fxstreet.com/news/germany-zew-survey-economic-sentiment-deteriorates-to-240-in-december-202612151002",
+   "id": "n20261215-zew-alemania-24-minimo-junio"
+  },
   {
    "category": "mercados",
    "importance": "alta",
@@ -2704,6 +2763,17 @@
    "title": "Oracle modera su subida tras el cierre por el elevado gasto de capital: 31.000 M$ en el trimestre y flujo de caja libre de −24.400 M$",
    "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
    "id": "n20261215-oracle-capex-flujo-caja-negativo"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-15T07:00:00Z",
+   "sentiment": "mixto",
+   "source": "ONS / InvestingCube",
+   "summary": "La tasa de desempleo de los tres meses hasta octubre sube una décima y las vacantes bajan a unas 704.000; los derivados descuentan cerca de un 86 % de probabilidad de una subida de tipos el jueves.",
+   "title": "El paro del Reino Unido sube al 4,7 % y los salarios se moderan al 3,4 % antes del Banco de Inglaterra",
+   "url": "https://wisevoter.com/world/uk/2026/12/15/uk-unemployment-rises-to-4-7-percent",
+   "id": "n20261215-reino-unido-paro-47"
   },
   {
    "category": "activos",
@@ -4158,28 +4228,6 @@
    "id": "n20261209-bitcoin-riesgo-40000-halcon"
   },
   {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T13:00:00Z",
-   "sentiment": "bajista",
-   "source": "Invezz / World Gold Council",
-   "summary": "Según el World Gold Council, los fondos cotizados respaldados por oro perdieron 1.600 millones $ el mes pasado; el oro al contado oscila entre 3.760 y 3.780 $ a la espera de la Fed.",
-   "title": "Los ETF de oro registraron salidas de 1.600 millones de dólares en noviembre",
-   "url": "https://invezz.com/ie/news/2026/12/09/gold-price-today-a-dollar16-billion-warning-emerges-just-hours-before-fed-decision/",
-   "id": "n20261209-etf-oro-salidas-1600m"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T13:00:00Z",
-   "sentiment": "alcista",
-   "source": "Benzinga / Kalkine",
-   "summary": "Según informaciones no confirmadas, Samsung Electronics habría tanteado la compra de Modexus por unos 15.000 millones de dólares; Samsung afirma que no hay ninguna decisión tomada.",
-   "title": "Modexus Solutions se dispara un 23 % en la preapertura por un posible acercamiento de Samsung valorado en 15.000 millones $",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63983646/why-aerovironment-shares-are-trading-higher-by-over-15-here-are-20-stocks-moving-premarket",
-   "id": "n20261209-modexus-samsung-15000m"
-  },
-  {
    "category": "empresas",
    "importance": "normal",
    "publishedAt": "2026-12-09T13:00:00Z",
@@ -4189,83 +4237,6 @@
    "title": "Resultados en la preapertura: AeroVironment sube un 13-16 % y Chewy un 10 %; Petco se hunde un 17,7 % y Lululemon cae un 7,6 %",
    "url": "https://swingfolio.com/daily/us/2026-12-09/morning",
    "id": "n20261209-preapertura-aerovironment-petco-lululemon"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T12:07:54Z",
-   "sentiment": "bajista",
-   "source": "Benzinga / Admiral Markets",
-   "summary": "Las opciones descuentan un movimiento de casi el 11 % en Broadcom tras sus cuentas. Adobe, que cae un 38 % en el año, prevé ingresos de 6.800–6.850 millones $ y presentará objetivos para 2027.",
-   "title": "Broadcom cae un 1,6 % en la preapertura, hasta unos 307 $, antes de sus resultados; Adobe también presenta cuentas hoy",
-   "url": "https://benzinga.com/markets/equities/26/12/63983543/broadcom-shares-fall-premarket-ahead-of-earnings",
-   "id": "n20261209-broadcom-adobe-preapertura"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T12:07:54Z",
-   "sentiment": "alcista",
-   "source": "Capital",
-   "summary": "Indra lidera las subidas con un avance del 2,55 %, mientras Cellnex cae un 1,88 %; los inversores esperan una subida de 25 pb de la Fed, que se conocerá a las 20:00.",
-   "title": "El Ibex 35 sube un 0,20 % a media sesión, hasta 19.437,8 puntos, con Indra al frente y pendiente de la Fed",
-   "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-sube-un-0-20-a-media-sesion-pendiente-de-la-decision-de-la-fed/241412",
-   "id": "n20261209-ibex-media-sesion-020-indra"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T11:07:32Z",
-   "sentiment": "mixto",
-   "source": "Bloomberg (vía Swissinfo) / Futu",
-   "summary": "Los inversores buscan refugio en el Tesoro antes de la Fed (−3 pb en el 10 años); el Brent avanza un 0,3 %, hasta 91,04 $, por los problemas de suministro ligados a Irán.",
-   "title": "El oro sube hasta 3.765–3.774 $ y el Brent supera los 91 $ mientras el bono a 10 años baja al 4,99 %",
-   "url": "https://www.swissinfo.ch/eng/stocks-fall-as-tech-worries-swirl-ahead-of-fed:-markets-wrap/92509541",
-   "id": "n20261209-oro-brent-bonos-suben"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T11:07:32Z",
-   "sentiment": "mixto",
-   "source": "Bloomberg / AP (US News)",
-   "summary": "Según CNBC y The New York Times, su asesora Natalie Harp envió el mensaje a los miembros de la Junta; el mercado descuenta en torno a un 95 % una subida de 25 pb esta tarde. La Fed declinó comentar.",
-   "title": "Trump presiona por correo a los gobernadores de la Fed para que bajen los tipos, en vísperas de una subida",
-   "url": "https://www.usnews.com/news/us/articles/2026-12-09/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates",
-   "id": "n20261209-trump-email-gobernadores-fed"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T11:07:32Z",
-   "sentiment": "alcista",
-   "source": "The Crypto Times / CryptoTicker",
-   "summary": "Cotiza en torno a 48.200 $; CME FedWatch y Polymarket dan más de un 94 % a una subida de 25 pb, y los analistas sitúan la resistencia entre 50.000 y 51.780 $.",
-   "title": "El bitcoin recupera los 48.000 $ (+1,4 %) con el regreso de las entradas en los ETF antes de la Fed",
-   "url": "https://www.cryptotimes.io/2026/12/09/bitcoin-price-today-holds-48k-ahead-of-fomc-etf-flows-return-quantum-fears-ease/",
-   "id": "n20261209-bitcoin-48000-etf"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T11:07:32Z",
-   "sentiment": "alcista",
-   "source": "FX Broker Trust / Yahoo Finance",
-   "summary": "El DAX se sitúa en 25.936,95 puntos mientras los futuros de EE. UU. ceden (Dow −0,2 %, S&P −0,4 %, Nasdaq 100 −0,8 %) a la espera de la Fed y de Broadcom.",
-   "title": "Europa abre al alza pese a la cautela de Wall Street: el Euro Stoxx 50 sube un 0,37 %, hasta 6.196 puntos, y el DAX un 0,7 %",
-   "url": "https://www.fxbrokertrust.com/insights/european-stocks-open-higher-as-us-futures-signal-caution",
-   "id": "n20261209-europa-abre-alza-dax-07"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T10:11:00Z",
-   "sentiment": "alcista",
-   "source": "FXStreet",
-   "summary": "Según FXStreet, el oro al contado gana un 0,15 %; el mercado descuenta una subida de 25 pb y otras dos de igual tamaño hasta 2027, por lo que un diagrama de puntos menos duro favorecería al oro.",
-   "title": "El oro recupera los 3.802 $ y el bitcoin se mantiene por encima de 48.100 $ en el día de la Fed",
-   "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011",
-   "id": "n20261209-oro-recupera-3802-fxstreet"
   }
  ]
 }
