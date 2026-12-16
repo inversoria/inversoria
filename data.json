@@ -23,11 +23,11 @@
     "value": "47.713,51"
    },
    {
-    "change": "−0,38 %",
+    "change": "−1,25 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "18.806,7"
+    "value": "18.644"
    },
    {
     "change": "+0,23 %",
@@ -37,39 +37,39 @@
     "value": "6.089,45"
    },
    {
-    "change": "−0,50 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.683,65 $"
+    "value": "≈ 3.674 $"
    },
    {
-    "change": "−1,90 %",
-    "dir": "down",
+    "change": "+0,79 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "83,17 $"
+    "value": "83,83 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.000 $"
+    "value": "≈ 44.590 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0740"
+    "value": "≈ 1,0712"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "105,80"
+    "value": "≈ 106,35"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,24 %"
    }
   ],
-  "updatedAt": "2026-12-16T08:10:35Z"
+  "updatedAt": "2026-12-16T12:10:35Z"
  },
  "rates": {
   "items": [
@@ -123,7 +123,7 @@
    {
     "date": "2026-12-16",
     "importance": "alta",
-    "note": "Previsión: 0,0 % mensual (algún calendario apunta a −0,1 %); dato anterior: +0,2 %. El mismo día, producción industrial y PMI preliminares.",
+    "note": "Previsión: 0,0 % mensual (algún calendario apunta a −0,1 %); dato anterior: +0,2 %. El mismo día, producción industrial y PMI preliminares de EE. UU. Los PMI europeos ya publicados decepcionaron.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Ventas minoristas de noviembre"
@@ -134,13 +134,6 @@
     "note": "Se publica junto a las ventas minoristas y los PMI preliminares (ZeroHedge).",
     "region": "EE. UU.",
     "title": "Producción industrial de noviembre"
-   },
-   {
-    "date": "2026-12-16",
-    "importance": "normal",
-    "note": "Primer termómetro de actividad de diciembre, a las puertas del BCE (LiteFinance).",
-    "region": "Eurozona",
-    "title": "PMI preliminares de diciembre (eurozona, Alemania, Reino Unido)"
    },
    {
     "date": "2026-12-17",
@@ -231,7 +224,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-16T08:10:35Z"
+  "updatedAt": "2026-12-16T12:10:35Z"
  },
  "history": {
   "series": {
@@ -485,6 +478,10 @@
      {
       "t": "2026-12-15T19:30:00Z",
       "v": 83.17
+     },
+     {
+      "t": "2026-12-16T12:10:35Z",
+      "v": 83.83
      }
     ],
     "unit": "$"
@@ -843,6 +840,10 @@
      {
       "t": "2026-12-16T08:10:35Z",
       "v": 44000
+     },
+     {
+      "t": "2026-12-16T12:10:35Z",
+      "v": 44591
      }
     ],
     "unit": "$"
@@ -1287,6 +1288,10 @@
      {
       "t": "2026-12-16T08:10:35Z",
       "v": 1.074
+     },
+     {
+      "t": "2026-12-16T12:10:35Z",
+      "v": 1.0712
      }
     ],
     "unit": ""
@@ -1641,6 +1646,10 @@
      {
       "t": "2026-12-16T08:10:35Z",
       "v": 3683.65
+     },
+     {
+      "t": "2026-12-16T12:10:35Z",
+      "v": 3674
      }
     ],
     "unit": "$"
@@ -2003,6 +2012,10 @@
      {
       "t": "2026-12-16T08:00:00Z",
       "v": 18806.7
+     },
+     {
+      "t": "2026-12-16T12:10:35Z",
+      "v": 18644
      }
     ],
     "unit": ""
@@ -2654,6 +2667,83 @@
  },
  "news": [
   {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T11:30:00Z",
+   "sentiment": "alcista",
+   "source": "The Company Chronicle / CNBC",
+   "summary": "La tecnología lidera el rebote previo a la apertura mientras los futuros del Dow apenas avanzan; se esperan unas ventas minoristas de noviembre planas a las 14:30.",
+   "title": "Los futuros del Nasdaq 100 suben en torno a un 1 % tras el desplome del martes, antes de las ventas minoristas",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
+   "id": "n20261216-futuros-nasdaq-rebote-ventas"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T11:00:00Z",
+   "sentiment": "bajista",
+   "source": "Demócrata / Benzinga España",
+   "summary": "El índice encadena su quinta sesión de caídas con 31 de 35 valores en rojo; el Ibex Bancos cede un 1,77 % mientras los bancos avisan a los clientes afectados por el ciberataque a Redsys (unas 500.000 tarjetas expuestas).",
+   "title": "El Ibex 35 cae un 1,25 % a mediodía hasta 18.644 puntos y pierde los 18.800, con la banca a la baja",
+   "url": "https://www.democrata.es/economia/el-ibex-35-pierde-un-1-25-a-mediodia-y-encadena-cinco-caidas-por-debajo-de-18-700-puntos/",
+   "id": "n20261216-ibex-mediodia-18644-banca-redsys"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T10:00:00Z",
+   "sentiment": "mixto",
+   "source": "Euribor.com.es",
+   "summary": "El crudo rebota levemente desde los 83,17 $ del martes, pero los analistas ven que la prima de riesgo de Oriente Próximo se disipa pese a los ataques; el WTI ronda los 76 $.",
+   "title": "El Brent ronda los 84 $ tras tocar mínimos de cuatro meses: el mercado desmonta la prima geopolítica",
+   "url": "https://www.euribor.com.es/2026/12/16/precio-petroleo-hoy-16-diciembre-2026",
+   "id": "n20261216-brent-pierde-prima-riesgo-84"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T09:48:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "El EUR/USD va camino de su octava semana de caídas, la racha más larga en más de tres años. El índice dólar marca máximos de 21 meses en la sesión europea.",
+   "title": "El euro cae a 1,0712 dólares, mínimo de 21 meses, tras los PMI; el índice dólar toca 106,35",
+   "url": "https://www.fxstreet.com/news/euro-dives-to-fresh-21-month-lows-following-soft-eurozone-flash-pmi-data-202612160948",
+   "id": "n20261216-euro-1071-minimo-21-meses"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T09:35:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters vía Investing.com",
+   "summary": "Las bolsas europeas suman su quinta sesión de caídas, con defensa entre los sectores más débiles, antes de la reunión del BCE del jueves.",
+   "title": "El Stoxx 600 baja un 0,55 % a 631,20 puntos, mínimo de tres semanas, por los PMI y el BCE",
+   "url": "https://www.investing.com/news/economy-news/european-shares-at-threeweek-low-as-business-activity-data-rate-outlook-weigh-5089384",
+   "id": "n20261216-stoxx600-minimo-tres-semanas"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T09:00:00Z",
+   "sentiment": "bajista",
+   "source": "HCOB / S&P Global vía FXStreet",
+   "summary": "Los servicios bajan a 50,9 (previsto 51,5) y las manufacturas a 52,1 (previsto 52,9); Francia se contrae por tercer mes. S&P Global señala que el menor crecimiento y la inflación más moderada templarán las expectativas de nuevas subidas del BCE.",
+   "title": "El PMI compuesto de la eurozona cae a 51,3 en diciembre, mínimo de seis meses y por debajo del 52,0 previsto",
+   "url": "https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903",
+   "id": "n20261216-pmi-eurozona-513-minimo-seis-meses"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T08:30:00Z",
+   "sentiment": "bajista",
+   "source": "HCOB / S&P Global vía TMGM",
+   "summary": "La actividad privada alemana se frena con fuerza en diciembre frente al 55,9 de noviembre, con un retroceso marcado de las manufacturas. El dato presiona al euro a las puertas del BCE.",
+   "title": "El PMI compuesto alemán se desploma a 53,1, muy por debajo del 55,3 esperado",
+   "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-declines-against-canadian-dollar-after-weaker-pmi-data-from-eurozone-germany-202612160918",
+   "id": "n20261216-pmi-alemania-531-decepciona"
+  },
+  {
    "category": "macro",
    "importance": "normal",
    "publishedAt": "2026-12-16T08:10:35Z",
@@ -2674,6 +2764,17 @@
    "title": "El Ibex 35 abre con una caída del 0,38 % hasta 18.806,7 puntos y encadena su quinta sesión a la baja",
    "url": "https://estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-baja-por-quinto-dia-y-pone-en-riesgo-n-979181",
    "id": "n20261216-ibex-abre-18806-quinto-dia"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T08:00:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet vía Mitrade",
+   "summary": "La inflación del 3,6 % reduce las apuestas de subida del Banco de Inglaterra, que decide mañana; el dólar prolonga su racha alcista.",
+   "title": "La libra cae a mínimos de 20 meses frente al dólar tras el IPC británico más bajo de lo previsto",
+   "url": "https://www.mitrade.com/insights/forex-analysis/more/fxstreet-EURUSDGBPUSDXAUUSD-202612161846",
+   "id": "n20261216-libra-minimo-20-meses"
   },
   {
    "category": "macro",
@@ -4214,94 +4315,6 @@
    "title": "Broadcom bate previsiones: ingresos de 35.400 millones (+97 %) y guía de 38.700 millones para el 1T",
    "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
    "id": "n20261210-broadcom-supera-guia-387"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T21:10:31Z",
-   "sentiment": "mixto",
-   "source": "Yahoo Finance",
-   "summary": "Tras caer cerca de un 0,8 % durante la rueda de prensa de Warsh, los índices remontaron al final: el S&P 500 cerró con una ligera subida, el Nasdaq ganó un 0,1 % y el Dow quedó justo por debajo de la línea plana. El mercado digiere la segunda subida del año y la previsión de dos más en 2027.",
-   "title": "Wall Street recorta las pérdidas y cierra casi plano tras la subida de la Fed: el Nasdaq sube un 0,1 % y el Dow cede levemente",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-   "id": "n20261209-wall-street-cierre-plano-tras-fed"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T20:10:22Z",
-   "sentiment": "bajista",
-   "source": "CNBC / Reuters",
-   "summary": "En su rueda de prensa, el presidente de la Fed insiste en que la inflación sigue alta y que el endurecimiento debería moderar la toma de riesgos de los inversores, sin comprometerse con una subida en enero.",
-   "title": "Warsh: la subida retira «una segunda dosis de acomodación» y no responde a la presión de Trump",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "id": "n20261209-warsh-segunda-dosis-acomodacion"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T19:14:27Z",
-   "sentiment": "bajista",
-   "source": "Reuters",
-   "summary": "Ocho de los 18 miembros de la Fed ven una tercera subida en 2027, y el mercado de bonos castiga los plazos cortos mientras el largo plazo apenas se mueve (Reuters).",
-   "title": "La curva de tipos de EE. UU. se aplana al máximo en dos años tras la Fed: el 2 años sube al 4,85 % y el 10 años cede al 5,00 %",
-   "url": "https://wtaq.com/2026/12/09/instant-view-fed-unanimously-raises-rates-by-a-quarter-point/",
-   "id": "n20261209-curva-2-10-mas-plana-fed"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T19:14:27Z",
-   "sentiment": "bajista",
-   "source": "Reuters / CNBC",
-   "summary": "Los índices caen después de que la Fed suba los tipos 25 pb y anticipe más alzas en 2027; el Dow llega a perder unos 300 puntos (CNBC), aunque los fabricantes de chips resisten (SOXX +1 %).",
-   "title": "Wall Street gira a la baja tras la subida de la Fed: el S&P 500 cede un 0,8 % y el Nasdaq un 0,7 %",
-   "url": "https://wtaq.com/2026/12/09/instant-view-fed-unanimously-raises-rates-by-a-quarter-point/",
-   "id": "n20261209-wall-street-cae-tras-fed"
-  },
-  {
-   "category": "bancos",
-   "importance": "alerta",
-   "publishedAt": "2026-12-09T19:00:00Z",
-   "sentiment": "bajista",
-   "source": "The National / NPR",
-   "summary": "La Reserva Federal aprueba por unanimidad su segunda subida de 2026, desoyendo a Trump, que pedía recortes. Las proyecciones apuntan ahora a dos alzas adicionales en 2027, frente a una prevista en septiembre, y Warsh mantiene su rechazo a dar orientación futura.",
-   "title": "La Fed sube los tipos 25 pb, hasta el 4,00–4,25 %, y su diagrama de puntos anticipa dos subidas más en 2027",
-   "url": "https://www.thenationalnews.com/business/economy/2026/12/09/federal-reserve-rate-decision/",
-   "id": "n20261209-fed-sube-425-dos-subidas-2027"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T18:10:28Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "Con un 94,9 % de probabilidad de una subida de 25 pb según CME FedWatch, los analistas advierten de que una Fed que apunte a más endurecimiento en 2027 podría frenar al metal.",
-   "title": "El oro al contado sube un 0,8 %, hasta 3.787 $, antes de la decisión de la Fed",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-gains-ahead-fed-rate-173151533.html",
-   "id": "n20261209-oro-sube-08-3787"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T17:07:48Z",
-   "sentiment": "alcista",
-   "source": "FinScans / Investing.com",
-   "summary": "El metal recupera terreno horas antes de la decisión de la Fed (20:00, hora de Madrid), aunque sigue camino de su peor año desde 2013 por unas expectativas de tipos altos alimentadas por la inflación energética.",
-   "title": "El oro rebota hasta 3.781 $ desde el mínimo de 3.736 $ a la espera de la Fed",
-   "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at",
-   "id": "n20261209-oro-rebota-3781"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T16:40:00Z",
-   "sentiment": "alcista",
-   "source": "El Boletín",
-   "summary": "El DAX gana un 0,95 %, hasta 26.003,6 puntos, en la víspera de la última decisión del año de la Fed, que se espera con una subida de 25 pb; CaixaBank Research apuntaba a una sesión más volátil por las dudas sobre la tecnología.",
-   "title": "Las bolsas europeas cierran al alza con la banca y la defensa: el Euro Stoxx 50 sube un 0,66 %, hasta 6.215,1, y el DAX supera los 26.000",
-   "url": "https://www.elboletin.com/las-bolsas-europeas-cierran-con-ganancias-impulsadas-por-la-banca-y-la-defensa-antes-de-la-fed/",
-   "id": "n20261209-europa-cierre-eurostoxx-6215"
   }
  ]
 }
