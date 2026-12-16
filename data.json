@@ -2,53 +2,53 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,87 %",
-    "dir": "down",
+    "change": "+0,58 %",
+    "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.106,43"
+    "value": "≈ 23.240"
    },
    {
-    "change": "−1,30 %",
-    "dir": "down",
+    "change": "+0,58 %",
+    "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "6.893,46"
+    "value": "≈ 6.933"
    },
    {
-    "change": "−1,62 %",
-    "dir": "down",
+    "change": "+0,28 %",
+    "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "47.713,51"
+    "value": "≈ 47.847"
    },
    {
-    "change": "−1,25 %",
+    "change": "−1,24 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "18.644"
+    "value": "18.643,8"
    },
    {
-    "change": "+0,23 %",
-    "dir": "up",
+    "change": "−0,93 %",
+    "dir": "down",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.089,45"
+    "value": "≈ 5.952"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.674 $"
+    "value": "≈ 3.646 $"
    },
    {
-    "change": "+0,79 %",
+    "change": "+2,80 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "83,83 $"
+    "value": "≈ 85,5 $"
    },
    {
     "change": "",
@@ -58,28 +58,28 @@
     "value": "≈ 44.590 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,50 %",
+    "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0712"
+    "value": "≈ 1,0705"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 106,35"
+    "value": "≈ 106,41"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,24 %"
+    "value": "5,275 %"
    }
   ],
-  "updatedAt": "2026-12-16T12:10:35Z"
+  "updatedAt": "2026-12-16T17:10:28Z"
  },
  "rates": {
   "items": [
@@ -120,21 +120,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-16",
-    "importance": "alta",
-    "note": "Previsión: 0,0 % mensual (algún calendario apunta a −0,1 %); dato anterior: +0,2 %. El mismo día, producción industrial y PMI preliminares de EE. UU. Los PMI europeos ya publicados decepcionaron.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Ventas minoristas de noviembre"
-   },
-   {
-    "date": "2026-12-16",
-    "importance": "normal",
-    "note": "Se publica junto a las ventas minoristas y los PMI preliminares (ZeroHedge).",
-    "region": "EE. UU.",
-    "title": "Producción industrial de noviembre"
-   },
    {
     "date": "2026-12-17",
     "importance": "alta",
@@ -224,7 +209,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-16T12:10:35Z"
+  "updatedAt": "2026-12-16T17:10:28Z"
  },
  "history": {
   "series": {
@@ -482,6 +467,10 @@
      {
       "t": "2026-12-16T12:10:35Z",
       "v": 83.83
+     },
+     {
+      "t": "2026-12-16T13:23:00Z",
+      "v": 85.5
      }
     ],
     "unit": "$"
@@ -1126,6 +1115,10 @@
      {
       "t": "2026-12-15T21:00:00Z",
       "v": 47713.51
+     },
+     {
+      "t": "2026-12-16T16:48:00Z",
+      "v": 47847
      }
     ],
     "unit": ""
@@ -1292,6 +1285,10 @@
      {
       "t": "2026-12-16T12:10:35Z",
       "v": 1.0712
+     },
+     {
+      "t": "2026-12-16T14:30:00Z",
+      "v": 1.0705
      }
     ],
     "unit": ""
@@ -1650,6 +1647,10 @@
      {
       "t": "2026-12-16T12:10:35Z",
       "v": 3674
+     },
+     {
+      "t": "2026-12-16T14:45:00Z",
+      "v": 3646
      }
     ],
     "unit": "$"
@@ -2016,6 +2017,10 @@
      {
       "t": "2026-12-16T12:10:35Z",
       "v": 18644
+     },
+     {
+      "t": "2026-12-16T16:35:00Z",
+      "v": 18643.8
      }
     ],
     "unit": ""
@@ -2270,6 +2275,10 @@
      {
       "t": "2026-12-15T21:00:00Z",
       "v": 23106.43
+     },
+     {
+      "t": "2026-12-16T16:48:00Z",
+      "v": 23240
      }
     ],
     "unit": ""
@@ -2548,6 +2557,10 @@
      {
       "t": "2026-12-15T21:00:00Z",
       "v": 6893.46
+     },
+     {
+      "t": "2026-12-16T16:48:00Z",
+      "v": 6933
      }
     ],
     "unit": ""
@@ -2658,6 +2671,10 @@
      {
       "t": "2026-12-14T21:10:27Z",
       "v": 5.23
+     },
+     {
+      "t": "2026-12-16T17:10:28Z",
+      "v": 5.275
      }
     ],
     "unit": "%"
@@ -2666,6 +2683,105 @@
   "updatedAt": "2026-12-16T08:10:35Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T17:10:28Z",
+   "sentiment": "bajista",
+   "source": "CNBC / Newsquawk",
+   "summary": "Los inversores sopesan el dato de consumo y el rebote de la bolsa; el índice dólar llegó a 106,41 en la sesión europea, cerca de máximos de 21 meses.",
+   "title": "La rentabilidad del bono a 30 años de EE. UU. sube más de 3 pb, hasta el 5,275 %, tras las ventas minoristas",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "id": "n20261216-bono-30-anos-5275"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T16:48:00Z",
+   "sentiment": "alcista",
+   "source": "The Company Chronicle",
+   "summary": "Hacia las 11:48 de Nueva York el Nasdaq avanzaba un 0,58 % (23.240) y el Dow un 0,28 % (47.847); Nvidia llegó a subir un 3,9 %, pero devolvió casi toda la ganancia.",
+   "title": "Wall Street rebota con los chips: el S&P 500 sube un 0,58 % a media sesión y Micron gana casi un 6 %",
+   "url": "https://thecompanychronicle.com/story/stock-market-today-chip-stocks-jump-4-percent-nvidia-fades-december-16-2026",
+   "id": "n20261216-wall-street-chips-rebotan-micron"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T16:45:00Z",
+   "sentiment": "bajista",
+   "source": "Bolsa Digital / Yahoo Finance",
+   "summary": "La desaceleración de la actividad en la eurozona, con Francia y Alemania como lastre, y la subida de tipos que se espera del BCE mañana pesan en el ánimo; Yahoo Finance sitúa el índice en torno a 5.952 puntos.",
+   "title": "Las bolsas europeas encadenan cinco sesiones a la baja; el Euro Stoxx 50 cede cerca de un 0,9 %",
+   "url": "https://bolsadigital.org/2026/12/16/las-bolsas-europeas-encadenan-cinco-jornadas-a-la-baja-ante-la-incertidumbre-economica/",
+   "id": "n20261216-europa-quinta-caida-eurostoxx"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T16:40:00Z",
+   "sentiment": "bajista",
+   "source": "Estrategias de Inversión",
+   "summary": "Merlin (−3,09 %), Indra (−2,96 %) y Acciona (−2,28 %) lideran las caídas junto a la banca, golpeada por el ciberataque a Redsys; el índice acumula un retroceso de en torno al 4,5 % en cinco sesiones antes del BCE.",
+   "title": "El Ibex 35 cierra en 18.643,8 puntos (−1,24 %), su quinta caída seguida, y vuelve a niveles de junio",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-pierde-seis-meses-en-bolsa-vuelve-a-n-979493",
+   "id": "n20261216-ibex-cierre-18643-niveles-junio"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T14:45:00Z",
+   "sentiment": "bajista",
+   "source": "Kitco",
+   "summary": "El metal prolonga su retroceso del día por la fortaleza del dólar y las expectativas de nuevas subidas de la Fed.",
+   "title": "El oro cae a 3.646 $ la onza tras el PMI de EE. UU. y con el dólar al alza",
+   "url": "http://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december",
+   "id": "n20261216-oro-3646-pmi-dolar"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T14:45:00Z",
+   "sentiment": "bajista",
+   "source": "S&P Global vía Seeking Alpha",
+   "summary": "Los servicios bajan a 51,7 (previsto 54,5) y las manufacturas a 52,2 (previsto 54,0). S&P Global señala que el dato apunta a un crecimiento anualizado de solo el 1 %, aunque los costes de los insumos se aceleran.",
+   "title": "El PMI compuesto de EE. UU. cae a 51,3 en diciembre, mínimo de nueve meses, con servicios y manufacturas por debajo de lo previsto",
+   "url": "https://seekingalpha.com/news/4683312-sp-pmi-composite-declines-to-9-month-low-in-december",
+   "id": "n20261216-pmi-eeuu-513-minimo-nueve-meses"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T14:15:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters vía GV Wire",
+   "summary": "La Reserva Federal informa de un segundo mes de caídas tras el −0,4 % de octubre; la minería sube un 2,1 % y la utilización de la capacidad baja al 76,7 %.",
+   "title": "La producción industrial de EE. UU. baja un 0,1 % en noviembre y las manufacturas un 0,2 %",
+   "url": "https://gvwire.com/2026/12/16/us-manufacturing-output-falls-in-november/",
+   "id": "n20261216-produccion-industrial-eeuu-01"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T13:30:00Z",
+   "sentiment": "mixto",
+   "source": "Reuters vía Investing.com",
+   "summary": "El abaratamiento de la gasolina (las ventas en gasolineras caen un 5,3 %) frena el dato general, mientras el grupo de control casi duplica el 0,4 % esperado; octubre se revisa al alza hasta +0,3 %.",
+   "title": "Las ventas minoristas de EE. UU. no varían en noviembre, en línea con lo previsto, pero el grupo de control sube un 0,7 %",
+   "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182",
+   "id": "n20261216-ventas-minoristas-planas-control-07"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T13:23:00Z",
+   "sentiment": "alcista",
+   "source": "FinanceFeeds / Trading Economics",
+   "summary": "El crudo recupera terreno desde los 83,17 $ del martes, su cierre más bajo desde agosto.",
+   "title": "El Brent rebota hasta unos 85,5 $ tras una caída inesperada de los inventarios de crudo en EE. UU.",
+   "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/",
+   "id": "n20261216-brent-855-inventarios"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4216,105 +4332,6 @@
    "title": "El Ibex 35 abre con una caída del 0,25 % hasta los 19.418 puntos a la espera del IPC de EE. UU.",
    "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026",
    "id": "n20261210-ibex-abre-025-19418"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T08:05:00Z",
-   "sentiment": "bajista",
-   "source": "MLQ.ai / Reuters",
-   "summary": "Nscale, participada por Aker, detiene la obra de su campus de centros de datos en Virginia Occidental hasta asegurar la financiación, lo que pesa sobre Aker y sobre la tecnología europea en una mañana ya lastrada por la Fed y Nvidia.",
-   "title": "Aker cae un 5 % después de que Nscale pause la construcción de su campus de IA en Virginia Occidental",
-   "url": "https://mlq.ai/news/european-stocks-slip-at-the-open-after-fed-hike-as-aker-falls-5-on-nscale/",
-   "id": "n20261210-aker-cae-nscale-pausa"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T07:10:32Z",
-   "sentiment": "bajista",
-   "source": "Stocktwits / TipRanks",
-   "summary": "Los futuros del Nasdaq 100 ceden entre un 0,7 % y un 1,1 %, y los del S&P 500 y el Dow alrededor de un 0,5 %, mientras el mercado digiere las proyecciones de la Fed para 2027. El consenso espera una subyacente de +0,2 % mensual y 2,9 % anual (14:30 en Madrid).",
-   "title": "Los futuros de Wall Street caen hasta un 1 % antes del IPC: se espera un −0,1 % mensual y un 3,7 % anual",
-   "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj",
-   "id": "n20261210-futuros-caen-ipc-noviembre"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T07:10:32Z",
-   "sentiment": "bajista",
-   "source": "CoinCodex / Analytics Insight",
-   "summary": "Llegó a 50.900 $ antes de la decisión, pero la subida de tipos borró parte del rebote; aun así gana entre un 2 % y un 6 % en 24 horas según la fuente. Acumula una caída de alrededor del 14 % en siete días.",
-   "title": "El bitcoin vuelve a perder los 50.000 $ tras la Fed y ronda los 48.700 $, con el miedo extremo en 14",
-   "url": "https://coincodex.com/article/96727/daily-market-update-for-december-10-2026",
-   "id": "n20261210-bitcoin-pierde-50000-fed"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T07:00:00Z",
-   "sentiment": "neutral",
-   "source": "Reuters / Business Recorder",
-   "summary": "El dato final del IPC alemán coincide con la lectura preliminar y refuerza la moderación de precios en la eurozona a una semana de la reunión del BCE.",
-   "title": "Alemania confirma que su inflación se moderó al 2,7 % en noviembre",
-   "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs",
-   "id": "n20261210-alemania-ipc-final-27"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T05:15:00Z",
-   "sentiment": "bajista",
-   "source": "Bloomberg (vía Yahoo Finance) / FXStreet",
-   "summary": "La encuesta de Bloomberg (4-8 dic.) retrasa el fin de las subidas a marzo de 2027 por los riesgos de inflación, y no espera cambios después hasta diciembre de 2027. En el sondeo de Reuters, 38 de 73 economistas ven el 3 % a finales de marzo.",
-   "title": "Los economistas prevén que el BCE suba al 2,75 % en diciembre y al 3 % en marzo",
-   "url": "https://ca.finance.yahoo.com/news/economists-extend-ecb-hike-predictions-051500697.html",
-   "id": "n20261210-bce-encuesta-bloomberg-3-marzo"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T05:00:00Z",
-   "sentiment": "alcista",
-   "source": "Free Malaysia Today / Reuters",
-   "summary": "Los chips lideran el rebote, con Samsung y SK Hynix en torno a +4,5 % al inicio, apoyados por las previsiones de Broadcom; el Kospi recorta después hasta +1,8 % (Reuters). Los analistas ven una reacción contenida porque el mercado ya esperaba una Fed dura.",
-   "title": "Asia rebota tras la Fed: el Kospi llega a subir un 3,5 % y el Nikkei avanza hasta un 0,9 %",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/asian-markets-stage-relief-rally-after-fed-hike",
-   "id": "n20261210-asia-alivio-kospi-chips"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T04:15:00Z",
-   "sentiment": "bajista",
-   "source": "Business Recorder / Reuters",
-   "summary": "El crudo se mueve entre 89,5 y 89,9 $ tras un aumento de 2,4 millones de barriles en los inventarios de EE. UU. y con el dólar fuerte; las tensiones en Oriente Medio dan algo de soporte. El WTI ronda los 81,9 $.",
-   "title": "El Brent pierde los 89 $ por primera vez desde el 24 de noviembre por el temor a un exceso de oferta en 2027",
-   "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure",
-   "id": "n20261210-brent-pierde-89-exceso-oferta"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-09T23:22:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet / Mitrade",
-   "summary": "El metal cayó al principio con la subida de tipos, pero se dio la vuelta con el tono neutral de Warsh. En la sesión asiática las fuentes lo sitúan entre unos 3.760 $ (Mitrade) y 3.825 $ (FXStreet), a la espera del IPC.",
-   "title": "El oro toca un máximo de tres semanas de 3.854 $ tras la Fed y oscila entre 3.760 y 3.825 $ en Asia",
-   "url": "https://www.fxstreet.com/news/gold-rebounds-above-3-800-despite-fed-rate-hike-us-cpi-inflation-data-in-focus-202612092322",
-   "id": "n20261210-oro-maximo-3854-oscila"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-09T21:15:00Z",
-   "sentiment": "alcista",
-   "source": "Benzinga / Yahoo Finance",
-   "summary": "Ingresos y BPA ajustado (3,91 $) superan el consenso, prevé 26.000 millones en chips de IA para el 1T fiscal, sube el dividendo un 11 % y anuncia recompras de hasta 20.000 millones. La acción sube tras el cierre (entre +1 % y +4 % según la fuente), aunque Reuters la sitúa en negativo en preapertura.",
-   "title": "Broadcom bate previsiones: ingresos de 35.400 millones (+97 %) y guía de 38.700 millones para el 1T",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars",
-   "id": "n20261210-broadcom-supera-guia-387"
   }
  ]
 }
