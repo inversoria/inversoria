@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "diversificacion",
+   "cat": "Primeros pasos",
+   "title": "Diversificación: qué es y por qué reduce el riesgo al invertir",
+   "desc": "Qué es la diversificación, por qué reduce el riesgo, qué tipos hay (empresas, sectores, países, activos y tiempo) y qué errores evitar. Con ejemplos.",
+   "date": "2026-12-16",
+   "minutes": 6
+  },
+  {
+   "slug": "renta-fija-y-renta-variable",
+   "cat": "Primeros pasos",
+   "title": "Renta fija y renta variable: diferencias, riesgos y ejemplos",
+   "desc": "Qué es la renta fija, qué es la renta variable, en qué se diferencian en riesgo y rentabilidad y por qué muchas carteras combinan ambas. Con ejemplos.",
+   "date": "2026-12-16",
+   "minutes": 7
+  },
+  {
    "slug": "que-es-el-sp-500",
    "cat": "Bolsa",
    "title": "Qué es el S&P 500 y por qué es el índice más seguido del mundo",

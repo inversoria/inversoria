@@ -713,3 +713,186 @@ art("que-es-el-sp-500", "Bolsa",
 </ul>
 <p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
 """)
+
+art("renta-fija-y-renta-variable", "Primeros pasos",
+ "Renta fija y renta variable: diferencias, riesgos y ejemplos",
+ "Qué es la renta fija, qué es la renta variable, en qué se diferencian en riesgo y rentabilidad y por qué muchas carteras combinan ambas. Con ejemplos.",
+ "2026-12-16", 7, """
+<p>Casi todo lo que se puede comprar para invertir cae en uno de dos grandes cajones: la <strong>renta fija</strong> o la <strong>renta variable</strong>. Entender la diferencia es el primer paso para saber qué riesgo estás asumiendo con tu dinero. En este artículo te explicamos qué es cada una, cómo se gana (y se pierde) dinero con ellas y por qué la mayoría de las carteras mezclan las dos.</p>
+
+<h2>Qué es la renta fija</h2>
+<p>Cuando inviertes en renta fija, <strong>prestas dinero</strong> a un Estado, a una comunidad autónoma o a una empresa. A cambio, el emisor se compromete a devolverte ese dinero en una fecha concreta y, normalmente, a pagarte unos intereses por el camino.</p>
+<p>Los productos más conocidos son:</p>
+<ul>
+  <li><strong>Letras del Tesoro:</strong> deuda pública a corto plazo, de 3 a 12 meses. Las explicamos en detalle en <a href="letras-del-tesoro.html">Letras del Tesoro: qué son y cómo comprarlas</a>.</li>
+  <li><strong>Bonos y obligaciones del Estado:</strong> deuda pública a plazos más largos, que paga un interés periódico llamado <strong>cupón</strong>.</li>
+  <li><strong>Bonos de empresa</strong> (o renta fija corporativa): préstamos a compañías, que suelen pagar algo más que los del Estado porque tienen más riesgo.</li>
+  <li><strong>Fondos de renta fija:</strong> reúnen muchos bonos distintos en un solo producto.</li>
+</ul>
+<p>Se llama «fija» porque, si el emisor cumple y mantienes el bono hasta el vencimiento, <strong>sabes de antemano lo que vas a cobrar</strong>. Eso no significa que no tenga riesgos, como veremos.</p>
+
+<h3>Un ejemplo sencillo</h3>
+<p>Imagina un bono de 1.000 euros a 5 años con un cupón del 3 % anual (cifras <strong>ilustrativas</strong>). Cada año cobras 30 euros de intereses y, al final del quinto año, te devuelven los 1.000 euros. En total, 150 euros de intereses brutos.</p>
+
+<h2>Qué es la renta variable</h2>
+<p>Cuando inviertes en renta variable, <strong>te conviertes en dueño</strong> de una pequeña parte de una empresa. El ejemplo típico son las <strong>acciones</strong>, pero también entran aquí los fondos y <a href="que-es-un-etf.html">ETF</a> que invierten en bolsa.</p>
+<p>No hay ningún compromiso de devolverte nada. Ganas dinero de dos formas:</p>
+<ul>
+  <li><strong>Si la acción sube de precio</strong> y la vendes por más de lo que pagaste.</li>
+  <li><strong>Si la empresa reparte dividendos</strong>, es decir, parte de sus beneficios.</li>
+</ul>
+<p>Se llama «variable» porque <strong>no sabes lo que vas a obtener</strong>: depende de cómo le vaya a la empresa y del ánimo del mercado. Puede subir mucho, pero también caer con fuerza.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>En la renta fija eres <strong>prestamista</strong>: te prometen devolverte el dinero con intereses. En la renta variable eres <strong>socio</strong>: participas de las ganancias y de las pérdidas, sin ninguna promesa.</p>
+</div>
+
+<h2>Las diferencias principales</h2>
+<table>
+  <thead><tr><th></th><th>Renta fija</th><th>Renta variable</th></tr></thead>
+  <tbody>
+    <tr><td>Qué eres</td><td>Acreedor (prestas dinero)</td><td>Propietario (socio)</td></tr>
+    <tr><td>Qué cobras</td><td>Intereses pactados</td><td>Dividendos y subida del precio, si los hay</td></tr>
+    <tr><td>Devolución del dinero</td><td>Prometida al vencimiento</td><td>No hay vencimiento ni promesa</td></tr>
+    <tr><td>Oscilaciones de precio</td><td>Normalmente menores</td><td>Normalmente mayores</td></tr>
+    <tr><td>Rentabilidad esperada a largo plazo</td><td>Más moderada</td><td>Más alta, a cambio de más riesgo</td></tr>
+    <tr><td>Si la empresa quiebra</td><td>Cobras antes que los accionistas</td><td>Eres el último en cobrar</td></tr>
+  </tbody>
+</table>
+
+<h2>Los riesgos de la renta fija (que también los tiene)</h2>
+<h3>Riesgo de tipos de interés</h3>
+<p>Es el más importante y el menos intuitivo. Si después de comprar tu bono <strong>los tipos de interés suben</strong>, salen bonos nuevos que pagan más, y el tuyo vale menos si quieres venderlo antes del vencimiento. Si los tipos bajan, ocurre lo contrario.</p>
+<p>Siguiendo con el <strong>ejemplo ilustrativo</strong> del bono de 1.000 euros al 3 %:</p>
+<table>
+  <thead><tr><th>Situación</th><th>Precio aproximado del bono</th></tr></thead>
+  <tbody>
+    <tr><td>Tipos suben al 4 %, quedan 5 años</td><td>955,48 €</td></tr>
+    <tr><td>Tipos bajan al 2 %, quedan 5 años</td><td>1.047,13 €</td></tr>
+    <tr><td>Tipos suben al 4 %, quedan 10 años (bono a 10 años)</td><td>918,89 €</td></tr>
+  </tbody>
+</table>
+<p>Fíjate en que, cuanto <strong>más largo es el plazo</strong>, más le afecta el cambio de tipos. Por eso los bancos centrales mueven tanto los mercados de bonos, como explicamos en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>. Si mantienes el bono hasta el vencimiento, en cambio, cobras los 1.000 euros igualmente.</p>
+
+<h3>Riesgo de crédito</h3>
+<p>Es la posibilidad de que el emisor <strong>no pueda pagar</strong>. Prestar al Estado suele considerarse menos arriesgado que prestar a una empresa pequeña y muy endeudada. Por eso estas últimas tienen que ofrecer intereses más altos para atraer inversores.</p>
+
+<h3>Riesgo de inflación</h3>
+<p>Si cobras un 3 % y los precios suben un 4 %, en términos reales pierdes poder de compra. Lo explicamos en <a href="que-es-la-inflacion.html">qué es la inflación y cómo afecta a tu dinero</a>.</p>
+
+<h2>Los riesgos de la renta variable</h2>
+<ul>
+  <li><strong>Volatilidad:</strong> la bolsa puede caer un 20 % o un 30 % en pocos meses, y tardar años en recuperarse.</li>
+  <li><strong>Riesgo de la empresa:</strong> una compañía concreta puede hundirse por malos resultados, deudas o cambios en su sector.</li>
+  <li><strong>Riesgo emocional:</strong> ver caer tu inversión tienta a vender en el peor momento.</li>
+</ul>
+<p>A cambio de soportar estos vaivenes, históricamente la renta variable ha ofrecido rentabilidades superiores a largo plazo, aunque eso <strong>no garantiza</strong> que vaya a ocurrir en el futuro.</p>
+
+<h2>Por qué muchas carteras combinan las dos</h2>
+<p>Mezclar renta fija y renta variable sirve para equilibrar crecimiento y estabilidad. Un <strong>ejemplo ilustrativo</strong> con una cartera de 60 % en acciones y 40 % en bonos:</p>
+<ul>
+  <li>Un año malo, si las acciones caen un 20 % y los bonos suben un 2 %, la cartera cae aproximadamente un <strong>11,2 %</strong>, en lugar del 20 %.</li>
+  <li>Un año bueno, si las acciones suben un 15 % y los bonos un 3 %, la cartera sube aproximadamente un <strong>10,2 %</strong>, algo menos que solo con acciones.</li>
+</ul>
+<p>La proporción adecuada depende de tu <strong>plazo</strong>, de cómo toleras las caídas y de para qué es el dinero. Como regla general, el dinero que vas a necesitar pronto encaja peor en renta variable. Hablamos de cómo repartir el riesgo en el artículo sobre <a href="diversificacion.html">diversificación</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿La renta fija es siempre segura?</h3>
+<p>No. Es, en general, menos volátil que la renta variable, pero puede perder valor si suben los tipos de interés o si el emisor tiene problemas para pagar. Su riesgo depende mucho del emisor y del plazo.</p>
+<h3>¿Qué es mejor, renta fija o renta variable?</h3>
+<p>Ninguna es mejor en abstracto. La renta fija aporta estabilidad e ingresos más previsibles; la renta variable, más potencial de crecimiento a largo plazo con más riesgo. Lo importante es que la mezcla encaje con tu plazo y tu situación.</p>
+<h3>¿Un fondo puede tener renta fija y renta variable a la vez?</h3>
+<p>Sí. Son los llamados <strong>fondos mixtos</strong>, que combinan ambos tipos de activos en distintas proporciones según su política de inversión.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>En la renta fija prestas dinero a cambio de intereses; en la renta variable eres socio de la empresa.</li>
+  <li>La renta fija suele oscilar menos, pero tiene riesgos de tipos de interés, de crédito y de inflación.</li>
+  <li>La renta variable ofrece más potencial a largo plazo a cambio de caídas más fuertes.</li>
+  <li>Combinar ambas permite ajustar el riesgo de la cartera a tu plazo y a tu situación.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no prometen ninguna rentabilidad. No es una recomendación de inversión.</p>
+""")
+
+art("diversificacion", "Primeros pasos",
+ "Diversificación: qué es y por qué reduce el riesgo al invertir",
+ "Qué es la diversificación, por qué reduce el riesgo, qué tipos hay (empresas, sectores, países, activos y tiempo) y qué errores evitar. Con ejemplos.",
+ "2026-12-16", 6, """
+<p>«No pongas todos los huevos en la misma cesta». Es el refrán más repetido en el mundo de la inversión, y con razón. Detrás de esa frase está la <strong>diversificación</strong>, una de las pocas herramientas que permiten <strong>reducir el riesgo sin renunciar necesariamente a la rentabilidad</strong>. Te explicamos qué es, por qué funciona y cómo se aplica en la práctica.</p>
+
+<h2>Qué es la diversificación</h2>
+<p>Diversificar consiste en <strong>repartir tu dinero entre muchas inversiones distintas</strong>, de forma que el mal comportamiento de una de ellas no hunda todo tu patrimonio. Si una empresa, un sector o un país pasa por un mal momento, el resto de tu cartera amortigua el golpe.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Diversificar no evita que tu cartera baje cuando cae todo el mercado, pero sí reduce mucho el riesgo de que <strong>un solo problema concreto</strong> te haga perder una parte grande de tu dinero.</p>
+</div>
+
+<h2>Por qué reduce el riesgo: un ejemplo</h2>
+<p>Imagina que tienes 10.000 euros para invertir (ejemplo <strong>ilustrativo</strong>):</p>
+<ul>
+  <li><strong>Opción A:</strong> lo pones todo en las acciones de una sola empresa.</li>
+  <li><strong>Opción B:</strong> lo repartes a partes iguales entre 20 empresas distintas, 500 euros en cada una.</li>
+</ul>
+<p>Supón ahora que una de esas empresas quiebra y sus acciones pasan a valer cero:</p>
+<table>
+  <thead><tr><th></th><th>Opción A (1 empresa)</th><th>Opción B (20 empresas)</th></tr></thead>
+  <tbody>
+    <tr><td>Dinero invertido en la empresa que quiebra</td><td>10.000 €</td><td>500 €</td></tr>
+    <tr><td>Lo que te queda si el resto no cambia</td><td>0 €</td><td>9.500 €</td></tr>
+    <tr><td>Pérdida</td><td>100 %</td><td>5 %</td></tr>
+  </tbody>
+</table>
+<p>Con la opción B, el mismo problema te cuesta un 5 % en lugar de todo. Y lo normal es que, mientras una empresa va mal, otras vayan bien.</p>
+
+<h3>Inversiones que no se mueven a la vez</h3>
+<p>La diversificación funciona mejor cuando las inversiones <strong>no suben y bajan al mismo tiempo</strong>. El ejemplo clásico: un negocio de helados y otro de paraguas. En un verano soleado, los helados ganan y los paraguas pierden; en uno lluvioso, al revés. Con la mitad en cada uno, el resultado es más estable.</p>
+<p>Un caso numérico <strong>ilustrativo</strong>: si un año una inversión sube un 20 % y otra baja un 10 %, una cartera repartida al 50 % gana un 5 %. Si al año siguiente ocurre lo contrario, vuelve a ganar un 5 %. Con cada inversión por separado habrías vivido una montaña rusa; juntas, el camino es mucho más tranquilo.</p>
+
+<h2>Tipos de diversificación</h2>
+<h3>Por empresas</h3>
+<p>Tener muchas compañías en lugar de unas pocas. Es la forma más básica. Un índice como el <a href="que-es-el-sp-500.html">S&amp;P 500</a> reúne unas 500 empresas, y un índice mundial puede incluir miles.</p>
+<h3>Por sectores</h3>
+<p>No concentrarlo todo en un solo sector, como la tecnología, la banca o la energía. Cada sector tiene sus propios ciclos. El <a href="que-es-el-ibex-35.html">Ibex 35</a>, por ejemplo, tiene mucho peso en banca y energía, así que invertir solo en él supone cierta concentración sectorial.</p>
+<h3>Por países y regiones</h3>
+<p>La economía de un país puede pasar años estancada mientras otras crecen. Repartir entre regiones (Europa, Estados Unidos, Asia, emergentes) reduce la dependencia de una sola economía y de una sola divisa.</p>
+<h3>Por tipos de activos</h3>
+<p>Combinar acciones, bonos, liquidez y otros activos. La <a href="renta-fija-y-renta-variable.html">renta fija y la renta variable</a> suelen comportarse de forma distinta, por eso muchas carteras mezclan ambas.</p>
+<h3>En el tiempo</h3>
+<p>Invertir poco a poco, con aportaciones periódicas, en lugar de todo de golpe. Así no dependes de haber entrado justo en el peor momento. Lo contamos en <a href="invertir-con-poco-dinero.html">cómo empezar a invertir con poco dinero</a>.</p>
+
+<h2>Lo que la diversificación no puede hacer</h2>
+<p>Hay dos tipos de riesgo:</p>
+<ul>
+  <li><strong>Riesgo específico:</strong> el de cada empresa o sector concreto (una mala gestión, un producto que fracasa, un escándalo). <strong>Este sí se reduce</strong> mucho diversificando.</li>
+  <li><strong>Riesgo de mercado o sistemático:</strong> el que afecta a casi todo a la vez, como una recesión mundial o una crisis financiera. <strong>Este no desaparece</strong> por mucho que diversifiques.</li>
+</ul>
+<p>En 2008 o al inicio de la pandemia en 2020, cayeron casi todas las bolsas al mismo tiempo. Una cartera diversificada también bajó, aunque normalmente con menos intensidad que una concentrada en los sectores más castigados.</p>
+
+<h2>Errores frecuentes</h2>
+<ul>
+  <li><strong>Creer que muchos productos es diversificar.</strong> Tener cinco fondos que invierten en las mismas grandes empresas no te diversifica: solo complica tu cartera.</li>
+  <li><strong>Sobrediversificar sin sentido.</strong> Pasado cierto punto, añadir más productos apenas reduce el riesgo y aumenta costes y confusión.</li>
+  <li><strong>Concentrarse en lo conocido.</strong> Invertir solo en empresas de tu país o del sector en el que trabajas aumenta tu exposición a un mismo riesgo: si va mal, puede afectar a la vez a tu empleo y a tus ahorros.</li>
+  <li><strong>Olvidarse de revisar.</strong> Con el tiempo, lo que más sube acaba pesando más en la cartera. Revisar el reparto de vez en cuando ayuda a mantener el nivel de riesgo que elegiste.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuántas empresas hacen falta para estar diversificado?</h3>
+<p>No hay un número mágico, pero cuantas más y más distintas sean (en sectores y países), menor es el riesgo específico. Por eso muchos inversores particulares recurren a fondos indexados o ETF, que reúnen cientos o miles de empresas en un solo producto.</p>
+<h3>¿Diversificar reduce la rentabilidad?</h3>
+<p>Reduce la posibilidad de grandes aciertos con una sola inversión, pero también la de grandes desastres. A largo plazo, se trata de obtener una rentabilidad razonable con un riesgo más controlado.</p>
+<h3>¿Un fondo indexado ya está diversificado?</h3>
+<p>Depende del índice que copie. Uno sobre un índice mundial está muy diversificado; uno sobre un solo sector o un solo país, mucho menos. Comparamos las opciones en <a href="fondo-indexado-o-etf.html">fondo indexado o ETF</a>.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Diversificar es repartir el dinero entre muchas inversiones distintas.</li>
+  <li>Reduce el riesgo de que un problema concreto te haga perder mucho.</li>
+  <li>Se puede diversificar por empresas, sectores, países, tipos de activos y en el tiempo.</li>
+  <li>No elimina el riesgo de mercado: en una crisis general también se pierde.</li>
+  <li>Tener muchos productos no es lo mismo que estar diversificado.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
+""")
