@@ -2,11 +2,11 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,58 %",
+    "change": "+1,54 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 23.240"
+    "value": "≈ 23.462"
    },
    {
     "change": "+0,58 %",
@@ -79,7 +79,7 @@
     "value": "5,275 %"
    }
   ],
-  "updatedAt": "2026-12-16T17:10:28Z"
+  "updatedAt": "2026-12-16T21:10:20Z"
  },
  "rates": {
   "items": [
@@ -2279,6 +2279,10 @@
      {
       "t": "2026-12-16T16:48:00Z",
       "v": 23240
+     },
+     {
+      "t": "2026-12-16T21:10:20Z",
+      "v": 23462
      }
     ],
     "unit": ""
@@ -2680,9 +2684,31 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-16T08:10:35Z"
+  "updatedAt": "2026-12-16T21:10:20Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-16T21:05:00Z",
+   "sentiment": "alcista",
+   "source": "IUX",
+   "summary": "Las tecnológicas del S&P 500 ganan cerca de un 2 % y Nvidia sube un 2,5 % tras haber perdido la mitad de lo ganado desde su máximo de octubre; el Dow, más rezagado, osciló en torno a cero durante la sesión.",
+   "title": "El Nasdaq cierra con una subida del 1,54 % gracias al rebote de los semiconductores",
+   "url": "https://www.iux24.com/news/us-stocks-rally-led-by-technology-shares-and-semiconductor-gains-20261216/",
+   "id": "n20261216-nasdaq-cierra-154-chips"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T17:30:00Z",
+   "sentiment": "alcista",
+   "source": "Bloomberg Línea",
+   "summary": "Apple encarga a Micron la fabricación de chips de memoria en Estados Unidos por 8.500 millones de dólares; el valor lidera el rebote de los semiconductores a un día de presentar resultados.",
+   "title": "Micron se dispara más de un 6 % tras firmar un acuerdo de 8.500 millones de dólares con Apple",
+   "url": "https://www.bloomberglinea.com/mercados/sp-500-repunta-con-las-tecnologicas-y-micron-avanza-tras-su-acuerdo-con-apple/",
+   "id": "n20261216-micron-acuerdo-apple-8500-millones"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4310,28 +4336,6 @@
    "title": "El Banco Nacional Suizo mantiene los tipos en el 0 % y entra así en 2027",
    "url": "https://aktiencheck.de/artikel/snb-holds-rates-at-zero-december-10-2026-swiss-franc-smi-en",
    "id": "n20261210-snb-mantiene-0"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T08:18:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters / Business Recorder",
-   "summary": "El índice paneuropeo marca 654,22 puntos a las 08:10 GMT; ASML pierde un 1,2 % tras advertir de un proyecto de ley de EE. UU. que limitaría más sus ventas a China, y banca y salud ceden alrededor de un 0,5 %. El mercado descuenta otros 50 pb de subidas de la Fed hasta finales de 2027 (LSEG).",
-   "title": "Europa abre a la baja tras la Fed: el Stoxx 600 cede un 0,27 % y la tecnología cae un 1,1 %",
-   "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs",
-   "id": "n20261210-stoxx600-abre-baja-asml"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T08:05:00Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión",
-   "summary": "La bolsa española arranca el jueves en rojo, en línea con los futuros europeos y de Wall Street, tras la subida de tipos de la Fed y antes del dato de inflación de noviembre en EE. UU. (14:30).",
-   "title": "El Ibex 35 abre con una caída del 0,25 % hasta los 19.418 puntos a la espera del IPC de EE. UU.",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/10-12-2026",
-   "id": "n20261210-ibex-abre-025-19418"
   }
  ]
 }
