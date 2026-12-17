@@ -2,67 +2,67 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,44 %",
+    "change": "+2,02 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "23.439,1"
+    "value": "≈ 23.913"
    },
    {
-    "change": "+1,11 %",
+    "change": "+1,45 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "6.970,3"
+    "value": "≈ 7.071"
    },
    {
-    "change": "+0,40 %",
+    "change": "+0,71 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "47.906,5"
+    "value": "≈ 48.247"
    },
    {
-    "change": "+0,80 %",
+    "change": "+1,04 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "18.793,8"
+    "value": "18.838,2"
    },
    {
-    "change": "−0,93 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
     "value": "≈ 5.952"
    },
    {
-    "change": "+0,30 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.668 $"
+    "value": "≈ 3.700 $"
    },
    {
-    "change": "+2,80 %",
+    "change": "+2,07 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 85,5 $"
+    "value": "84,89 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.590 $"
+    "value": "≈ 45.000 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0695"
+    "value": "≈ 1,0700"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,275 %"
+    "value": "5,30 %"
    }
   ],
-  "updatedAt": "2026-12-17T12:10:26Z"
+  "updatedAt": "2026-12-17T17:10:27Z"
  },
  "rates": {
   "items": [
@@ -89,26 +89,25 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 83,
+    "meter": 80,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "Probabilidad de +25 pb el 27 de enero según la CME FedWatch: ≈ 82,7 % el 14 dic. (FXStreet), frente al ≈ 80 % tras el IPC de noviembre (3,7 % general, 2,9 % subyacente). Morgan Stanley y Barclays ya prevén al menos dos subidas en 2027.",
-    "value": "≈ 83 %"
+    "note": "El mercado descuenta en torno a un 80 % de probabilidad de una subida de 25 pb el 27 de enero (Invezz, 17 dic.), frente al ≈ 83 % del 14 dic. Las peticiones de subsidio cayeron a 181.000, mínimo desde 1969, aunque afectadas por ciberataques en al menos 17 estados.",
+    "value": "≈ 80 %"
    },
    {
     "name": "BCE · facilidad de depósito",
-    "note": "Sin cambios el 29 oct. tras dos subidas en 2026. El mercado descuenta en torno a un 97 % de probabilidad de una subida de 25 pb el 17 dic. (hasta el 2,75 %), según Reuters; Nagel y Moulin apuntan a otra subida este mes. El IPC preliminar de noviembre (3,7 %, subyacente 2,4 %), por debajo de lo previsto, resta presión a nuevas subidas después de diciembre. Una encuesta de Bloomberg (4-8 dic.) prevé la subida al 2,75 % el 17 dic. y un último paso al 3 % en marzo, nivel en el que se mantendría hasta diciembre de 2027.",
-    "value": "2,50 %"
+    "note": "El BCE sube 25 pb el 17 dic. (efectivo el 23 dic.), su tercera subida de 2026. Lagarde dice que los riesgos al alza para la inflación «están más equilibrados» y no fija senda; varios analistas (Ebury, Finect) creen que es la última subida del ciclo. Lagarde dejará el cargo tras la reunión de febrero.",
+    "value": "2,75 %"
    },
    {
-    "meter": 97,
-    "name": "Mercado · subida del BCE el 17 dic.",
-    "note": "Probabilidad descontada por el mercado de +25 pb en la reunión del 17 de diciembre (Reuters, 11 dic.).",
-    "value": "≈ 97 %"
+    "name": "Banco de Inglaterra · tipo oficial",
+    "note": "Sorpresa el 17 dic.: mantiene el tipo en el 4 % por 5 votos a 4 cuando el mercado esperaba una subida de 25 pb; el comunicado deja abierta una subida en febrero.",
+    "value": "4,00 %"
    },
    {
     "name": "BCE · operaciones principales",
-    "note": "Las actas de octubre confirman el sesgo restrictivo: otra subida sería probablemente necesaria salvo mejora clara de la inflación.",
-    "value": "2,65 %"
+    "note": "Sube al 2,90 % y la facilidad marginal de crédito al 3,15 %, con efecto desde el 23 de diciembre (EFE).",
+    "value": "2,90 %"
    },
    {
     "name": "Euríbor 12 meses (diario)",
@@ -116,38 +115,14 @@
     "value": "≈ 3,35 %"
    }
   ],
-  "updatedAt": "2026-12-14T12:10:27Z"
+  "updatedAt": "2026-12-17T17:10:27Z"
  },
  "agenda": {
   "items": [
    {
     "date": "2026-12-17",
-    "importance": "alta",
-    "note": "Decisión ajustada: el mercado descuenta una subida de 25 pb, pero parte de los analistas (FinScans) espera una pausa tras el IPC de noviembre (3,6 %, por debajo del 3,7 % previsto). Coincide con el BCE.",
-    "region": "Reino Unido",
-    "time": "13:00",
-    "title": "Decisión de tipos del Banco de Inglaterra"
-   },
-   {
-    "date": "2026-12-17",
-    "importance": "alta",
-    "note": "Se da por hecha una subida de 25 pb hasta el 2,75 % (Commerzbank: «decisión cerrada»); la clave es si deja la puerta abierta a marzo. Encuesta de Reuters: 38 economistas ven el 3 % en el primer trimestre y 34 creen que diciembre cierra el ciclo. Rueda de prensa de Lagarde a las 14:45. Nuevas proyecciones.",
-    "region": "Eurozona",
-    "time": "14:15",
-    "title": "Reunión del BCE"
-   },
-   {
-    "date": "2026-12-17",
     "importance": "normal",
-    "note": "Dato anterior: 193.000 (semana al 5 de diciembre), frente a 181.000 la semana previa, mínimo desde 1969.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Peticiones semanales de subsidio por desempleo"
-   },
-   {
-    "date": "2026-12-17",
-    "importance": "normal",
-    "note": "Tras el cierre; prueba clave para el ciclo de la memoria y el negocio de la IA, después de que la acción subiera un 7,9 % el miércoles por su acuerdo de 8.500 millones de dólares con Apple.",
+    "note": "Hoy tras el cierre; el consenso espera ingresos de unos 62.200 millones de dólares, un BPA ajustado de unos 38,30 $ y un margen bruto superior al 86 % (Investing.com). La acción sube cerca de un 3 % antes de publicar.",
     "region": "EE. UU.",
     "title": "Resultados de Micron"
    },
@@ -217,7 +192,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-17T08:10:26Z"
+  "updatedAt": "2026-12-17T17:10:27Z"
  },
  "history": {
   "series": {
@@ -479,6 +454,10 @@
      {
       "t": "2026-12-16T13:23:00Z",
       "v": 85.5
+     },
+     {
+      "t": "2026-12-16T19:30:00Z",
+      "v": 84.89
      }
     ],
     "unit": "$"
@@ -841,6 +820,10 @@
      {
       "t": "2026-12-16T12:10:35Z",
       "v": 44591
+     },
+     {
+      "t": "2026-12-17T17:10:27Z",
+      "v": 45000
      }
     ],
     "unit": "$"
@@ -1131,6 +1114,10 @@
      {
       "t": "2026-12-16T21:00:00Z",
       "v": 47906.5
+     },
+     {
+      "t": "2026-12-17T17:10:27Z",
+      "v": 48247
      }
     ],
     "unit": ""
@@ -1305,6 +1292,10 @@
      {
       "t": "2026-12-17T08:10:26Z",
       "v": 1.0695
+     },
+     {
+      "t": "2026-12-17T13:30:00Z",
+      "v": 1.07
      }
     ],
     "unit": ""
@@ -1671,6 +1662,10 @@
      {
       "t": "2026-12-17T08:10:26Z",
       "v": 3668
+     },
+     {
+      "t": "2026-12-17T17:10:27Z",
+      "v": 3700
      }
     ],
     "unit": "$"
@@ -2045,6 +2040,10 @@
      {
       "t": "2026-12-17T12:10:26Z",
       "v": 18793.8
+     },
+     {
+      "t": "2026-12-17T16:35:00Z",
+      "v": 18838.2
      }
     ],
     "unit": ""
@@ -2307,6 +2306,10 @@
      {
       "t": "2026-12-16T21:00:00Z",
       "v": 23439.13
+     },
+     {
+      "t": "2026-12-17T17:10:27Z",
+      "v": 23913
      }
     ],
     "unit": ""
@@ -2593,6 +2596,10 @@
      {
       "t": "2026-12-16T21:00:00Z",
       "v": 6970.32
+     },
+     {
+      "t": "2026-12-17T17:10:27Z",
+      "v": 7071
      }
     ],
     "unit": ""
@@ -2707,6 +2714,10 @@
      {
       "t": "2026-12-16T17:10:28Z",
       "v": 5.275
+     },
+     {
+      "t": "2026-12-16T21:00:00Z",
+      "v": 5.3
      }
     ],
     "unit": "%"
@@ -2715,6 +2726,105 @@
   "updatedAt": "2026-12-17T12:10:26Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T17:10:27Z",
+   "sentiment": "alcista",
+   "source": "Invezz / Yahoo Finance",
+   "summary": "A media sesión el Nasdaq avanza un 2,02 %, el S&P 500 un 1,45 % y el Dow Jones un 0,71 %; el índice de semiconductores llegó a subir un 6,2 %. Nvidia había cerrado el martes un 50 % por debajo de su máximo de octubre.",
+   "title": "Wall Street sube con fuerza liderada por los chips: Nvidia gana casi un 8 %",
+   "url": "https://invezz.com/en-ae/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7percent/",
+   "id": "n20261217-wall-street-chips-nvidia-8"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T17:10:27Z",
+   "sentiment": "alcista",
+   "source": "Kitco",
+   "summary": "El metal amplía su rebote tras el dato de peticiones de subsidio y la retirada del dólar después de las decisiones del BCE y del Banco de Inglaterra.",
+   "title": "El oro se acerca a los 3.700 $ la onza mientras el dólar retrocede",
+   "url": "https://kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
+   "id": "n20261217-oro-roza-3700"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T17:10:27Z",
+   "sentiment": "alcista",
+   "source": "CoinDesk",
+   "summary": "La criptomoneda sube junto a las tecnológicas mientras el dólar se relaja, tras haber caído esta semana por debajo de 44.000 $.",
+   "title": "El bitcoin recupera los 45.000 $ con el giro al riesgo de los mercados",
+   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "id": "n20261217-bitcoin-recupera-45000"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T17:10:27Z",
+   "sentiment": "neutral",
+   "source": "Investing.com",
+   "summary": "El consenso prevé un BPA ajustado de unos 38,30 $ y un margen bruto superior al 86 %; la atención está en las previsiones y en la solidez de la demanda de memoria para IA. Nike también presenta tras el cierre.",
+   "title": "Micron publica hoy resultados: se esperan ingresos de unos 62.200 millones de dólares",
+   "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
+   "id": "n20261217-micron-resultados-hoy-62200"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T16:40:00Z",
+   "sentiment": "alcista",
+   "source": "EFE / Infobae",
+   "summary": "El selectivo suma 194,4 puntos apoyado en las tecnológicas de Wall Street, pese a la subida del BCE; Merlin rebota un 3,93 % y Rovi un 2,87 %, mientras Acciona y Acciona Energía caen tras su fusión. En el año gana un 8,84 %.",
+   "title": "El Ibex 35 sube un 1,04 % hasta 18.838,2 puntos y corta cinco sesiones de caídas",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/17/el-ibex-corta-su-racha-negativa-y-sube-un-104-ante-el-impulso-de-las-tecnologicas/",
+   "id": "n20261217-ibex-cierre-18838-rompe-racha"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T13:30:00Z",
+   "sentiment": "mixto",
+   "source": "FXStreet / Reuters",
+   "summary": "Bajan en 14.000, muy por debajo de las 194.000-195.000 previstas; la media de cuatro semanas cae a 187.000. Reuters advierte de que ciberataques contra los sistemas de desempleo de al menos 17 estados probablemente exageran la caída.",
+   "title": "Las peticiones de subsidio por desempleo caen a 181.000, mínimo desde 1969",
+   "url": "https://fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333",
+   "id": "n20261217-paro-181000-minimo-1969"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T13:30:00Z",
+   "sentiment": "alcista",
+   "source": "FXStreet",
+   "summary": "La moneda única se aleja de los mínimos de 21 meses del miércoles; los analistas coinciden en que el ciclo de subidas del BCE probablemente termina con esta decisión.",
+   "title": "El euro se mantiene al alza en torno a 1,07 dólares tras la subida del BCE",
+   "url": "https://www.fxstreet.com/news/experts-agree-ecbs-tightening-cycle-will-likely-end-after-thursdays-rate-hike-202612171019",
+   "id": "n20261217-euro-sube-tras-bce"
+  },
+  {
+   "category": "bancos",
+   "importance": "alerta",
+   "publishedAt": "2026-12-17T13:15:00Z",
+   "sentiment": "neutral",
+   "source": "EFE / Infobae",
+   "summary": "Es la tercera subida de 2026: las operaciones principales pasan al 2,90 % y la facilidad marginal al 3,15 %, con efecto el 23 de diciembre. Lagarde dice que los riesgos al alza para la inflación «están más equilibrados» y no fija senda, lo que lleva a varios analistas a ver esta como la última subida del ciclo.",
+   "title": "El BCE sube los tipos 25 pb y deja la facilidad de depósito en el 2,75 %",
+   "url": "https://www.infobae.com/america/agencias/2026/12/17/lagarde-muestra-que-el-bce-no-tiene-prisa-por-volver-a-subir-los-tipos-de-interes-en-2027/",
+   "id": "n20261217-bce-sube-tipos-275"
+  },
+  {
+   "category": "bancos",
+   "importance": "alerta",
+   "publishedAt": "2026-12-17T12:00:00Z",
+   "sentiment": "mixto",
+   "source": "Newsquawk / Bolsamanía",
+   "summary": "El mercado esperaba una subida de 25 pb. La libra cayó tras la decisión, aunque recortó pérdidas porque el comunicado deja la puerta abierta a una subida en febrero.",
+   "title": "Sorpresa del Banco de Inglaterra: mantiene los tipos en el 4 % por 5 votos a 4",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebounds-ahead-of-micron-earnings",
+   "id": "n20261217-boe-mantiene-4-sorpresa"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4265,105 +4375,6 @@
    "title": "El Ibex 35 baja un 0,63 % hasta los 19.346 puntos con Wall Street en rojo",
    "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-baja-un-063-hasta-19346-puntos--24436254.html",
    "id": "n20261210-ibex-baja-063-19346"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T14:35:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters / Investing.com",
-   "summary": "El dato de inflación en línea con lo previsto refuerza las apuestas de nuevas subidas de tipos un día después de la Fed; el Dow abre en 50.310,74, el S&P 500 en 7.206,08 y el Nasdaq en 23.872,02 (−0,80 %), con la tecnología lastrada por Nvidia.",
-   "title": "Wall Street abre a la baja tras el IPC: el Dow cede un 0,84 % y el S&P 500 un 0,72 %",
-   "url": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
-   "id": "n20261210-wall-street-abre-baja-ipc"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T14:20:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters / Devdiscourse",
-   "summary": "Según la CME FedWatch citada por Reuters, los operadores descuentan una subida de 25 pb el 27 de enero; Morgan Stanley y Barclays elevan sus previsiones a al menos dos subidas en 2027.",
-   "title": "El mercado eleva al 80 % la probabilidad de otra subida de la Fed en enero tras el IPC",
-   "url": "https://www.devdiscourse.com/article/international/4019478-us-stocks-wall-st-set-to-open-lower-after-inflation-data-fuels-rate-hike-bets",
-   "id": "n20261210-fedwatch-80-enero"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T14:00:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "El 30 años apenas se mueve (5,321 %) después de haber caído el miércoles tras la subida de la Fed; la subyacente en el 2,9 % mantiene la presión sobre los tipos.",
-   "title": "El rendimiento del bono a 10 años sube 4 pb hasta el 4,977 % tras un IPC «persistente»",
-   "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html",
-   "id": "n20261210-bono-10a-4977-ipc"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:44:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance / TipRanks",
-   "summary": "Hacia las 14:44 (hora de Madrid), los futuros del Nasdaq 100, el S&P 500 y el Dow caían un 1,04 %, un 0,84 % y un 1,08 %, respectivamente. Pesan la Fed, que prevé más subidas en 2027, la comparecencia de Jensen Huang y las dudas sobre la financiación de la IA.",
-   "title": "Los futuros de Wall Street amplían las caídas tras el IPC: el Nasdaq 100 cede alrededor de un 1 % y el Dow un 1,1 %",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
-   "id": "n20261210-futuros-caen-tras-ipc"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:40:00Z",
-   "sentiment": "bajista",
-   "source": "CoinDesk / Yahoo Finance",
-   "summary": "La criptomoneda y el oro subieron tras el dato y lo perdieron enseguida; los analistas señalan los 48.000 $ como soporte clave y advierten de que su ruptura podría llevarla hacia 38.800 $.",
-   "title": "El bitcoin salta a 48.823 $ con el IPC pero lo devuelve en minutos y vuelve a los 48.000 $",
-   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-   "id": "n20261210-bitcoin-48823-ipc-devuelve"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T13:30:00Z",
-   "sentiment": "neutral",
-   "source": "Reuters / Investing.com",
-   "summary": "La subyacente sube un 0,2 % mensual y un 2,9 % anual, también según el consenso; la gasolina se abarata un 8,6 % en el mes, pero sigue un 22,2 % por encima de hace un año. Es el primer dato tras la subida de la Fed y no da motivos para relajar el tono.",
-   "title": "El IPC de EE. UU. cae un 0,1 % en noviembre y la inflación anual se mantiene en el 3,7 %, en línea con lo previsto",
-   "url": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
-   "id": "n20261210-ipc-noviembre-37-en-linea"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:10:29Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "Además de subir los tipos al 4,00–4,25 %, la Reserva Federal revisó al alza sus proyecciones de inflación general y subyacente. Warsh dijo que la economía es fuerte, pero que la inflación es demasiado alta.",
-   "title": "La Fed eleva sus previsiones de inflación y no espera volver al 2 % hasta 2029",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "id": "n20261210-fed-inflacion-objetivo-2029"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:10:29Z",
-   "sentiment": "bajista",
-   "source": "FXStreet / Cryptonews",
-   "summary": "El metal pierde terreno en una sesión volátil y se aleja del máximo de tres semanas de 3.854 $; un IPC más suave podría bajar las rentabilidades y darle apoyo.",
-   "title": "El oro cede hasta 3.762 $ antes del IPC de EE. UU. tras rozar los 3.825 $ en Asia",
-   "url": "https://cryptonews.net/news/finance/33880430/",
-   "id": "n20261210-oro-3762-antes-ipc"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:10:29Z",
-   "sentiment": "bajista",
-   "source": "CNBC / Bloomberg",
-   "summary": "El consejero delegado de Nvidia testifica en una audiencia clasificada sobre si el espionaje chino contra la compañía puso en riesgo la seguridad nacional; no se publicará transcripción ni resumen. Los futuros del Nasdaq 100 caen en torno a un 1,1 %.",
-   "title": "Jensen Huang comparece hoy a puerta cerrada ante el Comité de Inteligencia de la Cámara por el espionaje chino",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-   "id": "n20261210-huang-audiencia-secreta-espionaje"
   }
  ]
 }
