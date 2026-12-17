@@ -23,11 +23,11 @@
     "value": "47.906,5"
    },
    {
-    "change": "−1,24 %",
-    "dir": "down",
+    "change": "+0,80 %",
+    "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "18.643,8"
+    "value": "18.793,8"
    },
    {
     "change": "−0,93 %",
@@ -79,7 +79,7 @@
     "value": "5,275 %"
    }
   ],
-  "updatedAt": "2026-12-17T08:10:26Z"
+  "updatedAt": "2026-12-17T12:10:26Z"
  },
  "rates": {
   "items": [
@@ -2041,6 +2041,10 @@
      {
       "t": "2026-12-16T16:35:00Z",
       "v": 18643.8
+     },
+     {
+      "t": "2026-12-17T12:10:26Z",
+      "v": 18793.8
      }
     ],
     "unit": ""
@@ -2708,9 +2712,20 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-17T08:10:26Z"
+  "updatedAt": "2026-12-17T12:10:26Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T11:30:00Z",
+   "sentiment": "alcista",
+   "source": "Valencia Plaza / El Boletín",
+   "summary": "El selectivo avanza hasta unos 18.794 puntos tras abrir con un alza del 0,61 % (18.757), después de cerrar el miércoles en 18.643,8; los futuros de Wall Street anticipan subidas a la espera de la decisión del BCE, que se da por hecha con una subida de 25 pb hasta el 2,75 %.",
+   "title": "El Ibex 35 sube un 0,8 % a media sesión y recupera los 18.800 puntos antes del BCE",
+   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-avanza-un-089-en-la-media-sesion-hasta-los-18800-puntos-a-la-espera-del-bce",
+   "id": "n20261217-ibex-media-sesion-18793-bce"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -2743,6 +2758,17 @@
    "title": "El oro rebota hasta unos 3.668 $ tras tocar mínimos de dos semanas",
    "url": "https://www.markets.com/news/gold-price-today-december-17-2026",
    "id": "n20261217-oro-rebota-3668"
+  },
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T08:00:00Z",
+   "sentiment": "mixto",
+   "source": "FXStreet / Pound Sterling Live",
+   "summary": "En una encuesta de Reuters, 34 de 60 economistas esperaban una subida desde el 4 %; Goldman Sachs y Deutsche Bank prevén una votación de 5-4 y Danske Bank y Lloyds apuestan por mantener. La libra cayó por debajo de 1,28 dólares tras el IPC y los PMI británicos más débiles.",
+   "title": "El Banco de Inglaterra decide entre subir al 4,25 % o pausar, con la libra en mínimos desde abril de 2025",
+   "url": "https://www.fxstreet.com/news/boe-expected-to-hike-interest-rate-to-425-as-markets-monitor-policy-clues-202612170800",
+   "id": "n20261217-boe-decision-ajustada-libra"
   },
   {
    "category": "activos",
@@ -4338,28 +4364,6 @@
    "title": "Jensen Huang comparece hoy a puerta cerrada ante el Comité de Inteligencia de la Cámara por el espionaje chino",
    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
    "id": "n20261210-huang-audiencia-secreta-espionaje"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T13:10:29Z",
-   "sentiment": "bajista",
-   "source": "Coin Gabbar / CryptoTimes",
-   "summary": "Según CoinGecko, el bitcoin cede un 1,7 % en el día tras no poder sostener los 50.000 $ después de la subida de la Fed; el índice de sentimiento marca miedo extremo.",
-   "title": "El bitcoin cae a la zona de 47.870 $ y el índice de miedo y codicia se hunde hasta 5",
-   "url": "https://www.coingabbar.com/en/bitcoin-news-today-btc-price-drop-etf-inflows-whale-buying",
-   "id": "n20261210-bitcoin-47870-miedo-extremo"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T11:10:21Z",
-   "sentiment": "bajista",
-   "source": "Investing.com / Bloomberg",
-   "summary": "El informe trimestral, presentado con retraso, revela posibles infracciones de los controles de exportación de EE. UU. en envíos a Taiwán, una citación de un gran jurado ligada a Megaspeed y ocho demandas de accionistas; la compañía aún no puede estimar el importe de las multas. La acción se mueve en torno a cero en la preapertura.",
-   "title": "Nvidia presenta por fin su 10-Q y advierte de posibles multas «materiales» por controles de exportación",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
-   "id": "n20261210-nvidia-10q-multas-exportacion"
   }
  ]
 }
