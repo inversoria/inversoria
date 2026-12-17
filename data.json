@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,54 %",
+    "change": "+1,44 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 23.462"
+    "value": "23.439,1"
    },
    {
-    "change": "+0,58 %",
+    "change": "+1,11 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 6.933"
+    "value": "6.970,3"
    },
    {
-    "change": "+0,28 %",
+    "change": "+0,40 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 47.847"
+    "value": "47.906,5"
    },
    {
     "change": "−1,24 %",
@@ -37,11 +37,11 @@
     "value": "≈ 5.952"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,30 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.646 $"
+    "value": "≈ 3.668 $"
    },
    {
     "change": "+2,80 %",
@@ -58,18 +58,18 @@
     "value": "≈ 44.590 $"
    },
    {
-    "change": "−0,50 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0705"
+    "value": "≈ 1,0695"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 106,41"
+    "value": "≈ 106,50"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,275 %"
    }
   ],
-  "updatedAt": "2026-12-16T21:10:20Z"
+  "updatedAt": "2026-12-17T08:10:26Z"
  },
  "rates": {
   "items": [
@@ -123,7 +123,7 @@
    {
     "date": "2026-12-17",
     "importance": "alta",
-    "note": "Los derivados descontaban cerca de un 86 % de probabilidad de subida; el IPC de noviembre (3,6 %, por debajo del 3,7 % previsto) puede enfriar esas apuestas. Coincide con el BCE.",
+    "note": "Decisión ajustada: el mercado descuenta una subida de 25 pb, pero parte de los analistas (FinScans) espera una pausa tras el IPC de noviembre (3,6 %, por debajo del 3,7 % previsto). Coincide con el BCE.",
     "region": "Reino Unido",
     "time": "13:00",
     "title": "Decisión de tipos del Banco de Inglaterra"
@@ -131,7 +131,7 @@
    {
     "date": "2026-12-17",
     "importance": "alta",
-    "note": "El mercado descuenta una subida de 25 pb hasta el 2,75 %; nuevas proyecciones. Rabobank cree que el mercado sobrevalora las subidas de 2027. Lagarde deja el cargo el 7 de febrero de 2027.",
+    "note": "Se da por hecha una subida de 25 pb hasta el 2,75 % (Commerzbank: «decisión cerrada»); la clave es si deja la puerta abierta a marzo. Encuesta de Reuters: 38 economistas ven el 3 % en el primer trimestre y 34 creen que diciembre cierra el ciclo. Rueda de prensa de Lagarde a las 14:45. Nuevas proyecciones.",
     "region": "Eurozona",
     "time": "14:15",
     "title": "Reunión del BCE"
@@ -139,7 +139,15 @@
    {
     "date": "2026-12-17",
     "importance": "normal",
-    "note": "Tras el cierre; prueba clave para los fabricantes de chips y la demanda de memoria para IA.",
+    "note": "Dato anterior: 193.000 (semana al 5 de diciembre), frente a 181.000 la semana previa, mínimo desde 1969.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Peticiones semanales de subsidio por desempleo"
+   },
+   {
+    "date": "2026-12-17",
+    "importance": "normal",
+    "note": "Tras el cierre; prueba clave para el ciclo de la memoria y el negocio de la IA, después de que la acción subiera un 7,9 % el miércoles por su acuerdo de 8.500 millones de dólares con Apple.",
     "region": "EE. UU.",
     "title": "Resultados de Micron"
    },
@@ -153,7 +161,7 @@
    {
     "date": "2026-12-18",
     "importance": "alta",
-    "note": "El mercado contempla una posible subida hasta el 1,5 % (investingLive); el yen ronda 160,9 por dólar.",
+    "note": "Se espera una subida hasta el 1,5 % (FX Leaders); el yen ronda 162 por dólar, cerca del mínimo de julio (163,99).",
     "region": "Japón",
     "title": "Decisión de tipos del Banco de Japón"
    },
@@ -181,7 +189,7 @@
    {
     "date": "2026-12-23",
     "importance": "alta",
-    "note": "La BEA publica ambos datos a la vez; sin consenso disponible.",
+    "note": "La BEA publica la tercera estimación del PIB, el deflactor PCE de noviembre y los beneficios empresariales del tercer trimestre; sin consenso disponible.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
@@ -209,7 +217,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-16T17:10:28Z"
+  "updatedAt": "2026-12-17T08:10:26Z"
  },
  "history": {
   "series": {
@@ -1119,6 +1127,10 @@
      {
       "t": "2026-12-16T16:48:00Z",
       "v": 47847
+     },
+     {
+      "t": "2026-12-16T21:00:00Z",
+      "v": 47906.5
      }
     ],
     "unit": ""
@@ -1289,6 +1301,10 @@
      {
       "t": "2026-12-16T14:30:00Z",
       "v": 1.0705
+     },
+     {
+      "t": "2026-12-17T08:10:26Z",
+      "v": 1.0695
      }
     ],
     "unit": ""
@@ -1651,6 +1667,10 @@
      {
       "t": "2026-12-16T14:45:00Z",
       "v": 3646
+     },
+     {
+      "t": "2026-12-17T08:10:26Z",
+      "v": 3668
      }
     ],
     "unit": "$"
@@ -2281,8 +2301,8 @@
       "v": 23240
      },
      {
-      "t": "2026-12-16T21:10:20Z",
-      "v": 23462
+      "t": "2026-12-16T21:00:00Z",
+      "v": 23439.13
      }
     ],
     "unit": ""
@@ -2565,6 +2585,10 @@
      {
       "t": "2026-12-16T16:48:00Z",
       "v": 6933
+     },
+     {
+      "t": "2026-12-16T21:00:00Z",
+      "v": 6970.32
      }
     ],
     "unit": ""
@@ -2684,18 +2708,73 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-16T21:10:20Z"
+  "updatedAt": "2026-12-17T08:10:26Z"
  },
  "news": [
   {
    "category": "mercados",
    "importance": "normal",
+   "publishedAt": "2026-12-17T08:10:26Z",
+   "sentiment": "alcista",
+   "source": "FX Leaders",
+   "summary": "El índice japonés gana un 2,7 % hasta unos 59.600 puntos siguiendo a Wall Street, a un día de que el Banco de Japón suba previsiblemente los tipos al 1,5 %; el yen se mantiene en torno a 162 por dólar.",
+   "title": "El Nikkei sube cerca de un 3 % y roza los 60.000 puntos arrastrado por los chips",
+   "url": "https://www.fxleaders.com/news/2026/12/17/nikkei-225-forecast-index-presses-60000-as-chip-rally-meets-expected-boj-hike/",
+   "id": "n20261217-nikkei-sube-27-chips-boj"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T08:10:26Z",
+   "sentiment": "neutral",
+   "source": "Morningstar / FXStreet",
+   "summary": "El mercado da casi por segura una subida de 25 pb del BCE (14:15) y la atención está en si cierra el ciclo: en una encuesta de Reuters, 38 economistas ven el 3 % en marzo y 34 creen que diciembre es la última. En el Banco de Inglaterra (13:00) se descuenta una subida, aunque algunos analistas esperan una pausa tras el IPC más bajo de lo previsto.",
+   "title": "El BCE subirá hoy los tipos al 2,75 %, según el consenso; el Banco de Inglaterra, más incierto",
+   "url": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17",
+   "id": "n20261217-bce-boe-deciden-hoy"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T08:10:26Z",
+   "sentiment": "alcista",
+   "source": "Markets.com / FXStreet",
+   "summary": "El metal sube en torno a un 0,3 % después de caer el miércoles hacia los 3.600 $ y cerrar por encima de 3.650 $; la expectativa de tipos altos de la Fed limita su recorrido.",
+   "title": "El oro rebota hasta unos 3.668 $ tras tocar mínimos de dos semanas",
+   "url": "https://www.markets.com/news/gold-price-today-december-17-2026",
+   "id": "n20261217-oro-rebota-3668"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T07:18:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "Las expectativas de nuevas subidas de la Fed sostienen al dólar; el EUR/USD se mueve entre 1,0680 y 1,0710 antes de la reunión del BCE, tras caer el miércoles a mínimos de 21 meses.",
+   "title": "El índice dólar ronda 106,50, máximo desde marzo de 2025, y el euro sigue en mínimos de 21 meses",
+   "url": "https://www.fxstreet.com/news/forex-today-investors-gear-up-for-ecb-and-boe-interest-rate-decisions-202612170718",
+   "id": "n20261217-dolar-10650-euro-minimo"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-16T21:30:00Z",
+   "sentiment": "alcista",
+   "source": "TechFlow / TalkMarkets",
+   "summary": "Informaciones, aún no confirmadas por la Casa Blanca, de que aceptaría más envíos de chips a China impulsaron el sector al final de la sesión; Micron cerró con una subida del 7,87 % tras su acuerdo con Apple y presenta resultados este jueves.",
+   "title": "El índice de semiconductores se dispara cerca de un 6 % ante la posible apertura de la Casa Blanca a más chips para China",
+   "url": "https://www.techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal",
+   "id": "n20261216-chips-china-casa-blanca-sox-6"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
    "publishedAt": "2026-12-16T21:05:00Z",
    "sentiment": "alcista",
-   "source": "IUX",
-   "summary": "Las tecnológicas del S&P 500 ganan cerca de un 2 % y Nvidia sube un 2,5 % tras haber perdido la mitad de lo ganado desde su máximo de octubre; el Dow, más rezagado, osciló en torno a cero durante la sesión.",
-   "title": "El Nasdaq cierra con una subida del 1,54 % gracias al rebote de los semiconductores",
-   "url": "https://www.iux24.com/news/us-stocks-rally-led-by-technology-shares-and-semiconductor-gains-20261216/",
+   "source": "Invezz / TalkMarkets",
+   "summary": "El S&P 500 cerró en 6.970,32 puntos, el Nasdaq en 23.439,13 y el Dow Jones en 47.906,50 (+0,40 %), cortando una racha de cinco caídas. Muchos operadores lo ven como un rebote y no como un cambio de tendencia.",
+   "title": "Wall Street cierra al alza con los chips: el Nasdaq sube un 1,44 % y el S&P 500 un 1,11 %",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
    "id": "n20261216-nasdaq-cierra-154-chips"
   },
   {
@@ -4281,61 +4360,6 @@
    "title": "Nvidia presenta por fin su 10-Q y advierte de posibles multas «materiales» por controles de exportación",
    "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
    "id": "n20261210-nvidia-10q-multas-exportacion"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T11:00:00Z",
-   "sentiment": "bajista",
-   "source": "Infobae (Europa Press)",
-   "summary": "A las 12:00, el selectivo marcaba 19.359 puntos, lastrado por la subida de tipos de la Fed y a la espera del IPC de EE. UU.; el Brent subía hasta 90,2 dólares.",
-   "title": "El Ibex 35 cede un 0,55 % a media sesión y pierde los 19.400 puntos, con el Brent en 90 dólares",
-   "url": "https://www.infobae.com/america/agencias/2026/12/10/el-ibex-35-cede-un-05-en-la-media-sesion-y-pierde-los-19400-puntos-con-el-crudo-en-90-dolares/",
-   "id": "n20261210-ibex-media-sesion-19359"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T10:10:22Z",
-   "sentiment": "mixto",
-   "source": "Trading Economics / FX Leaders",
-   "summary": "La subida de tipos impulsó al billete verde, aunque la rueda de prensa de Warsh le restó parte del avance; el EUR/USD oscila entre 1,0847 y 1,0893 según la fuente antes del IPC de EE. UU.",
-   "title": "El índice dólar toca 105,2 tras la Fed, su nivel más alto desde marzo de 2025, y se modera hacia 104,6–104,95",
-   "url": "https://tradingeconomics.com/united-states/currency",
-   "id": "n20261210-dolar-maximo-marzo-2025"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T10:10:22Z",
-   "sentiment": "bajista",
-   "source": "El Economista / El Español (Invertia)",
-   "summary": "El selectivo cede entre un 0,35 % y un 0,5 % según la fuente (19.399,8 puntos en El Economista), lastrado por la subida de tipos de la Fed y a la espera del IPC de noviembre de EE. UU. y de la revisión de la composición del índice.",
-   "title": "El Ibex 35 amplía las caídas a media mañana y se mueve en torno a los 19.400 puntos",
-   "url": "https://eleconomista.es/flash/20261210",
-   "id": "n20261210-ibex-media-manana-19400"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T10:10:22Z",
-   "sentiment": "bajista",
-   "source": "FX Leaders / FinanceFeeds",
-   "summary": "Las proyecciones de la Fed, que anticipan dos subidas más en 2027, pesan sobre el sentimiento; los futuros del Nasdaq 100 caen en torno a un 1 % antes del IPC de noviembre (14:30 en Madrid), del que se espera un 3,7 % anual frente al 3,8 % de octubre.",
-   "title": "Los futuros de Wall Street profundizan las caídas: el Dow cede hasta un 0,8 % y el S&P 500 ronda los 7.210 puntos",
-   "url": "https://www.fxleaders.com/news/2026/12/10/dow-futures-retreat-as-hawkish-fed-outlook-weighs-on-sentiment-ahead-of-key-cpi-print/",
-   "id": "n20261210-futuros-dow-08-ipc"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T08:30:00Z",
-   "sentiment": "neutral",
-   "source": "Aktiencheck",
-   "summary": "El BNS deja el tipo oficial en el 0 % por sexta reunión consecutiva, pese a que la inflación suiza subió al 1,5 % en octubre y el mercado daba entre un 10 % y un 20 % de probabilidad a una subida. El franco venía de mínimos de 20 meses frente al dólar.",
-   "title": "El Banco Nacional Suizo mantiene los tipos en el 0 % y entra así en 2027",
-   "url": "https://aktiencheck.de/artikel/snb-holds-rates-at-zero-december-10-2026-swiss-franc-smi-en",
-   "id": "n20261210-snb-mantiene-0"
   }
  ]
 }
