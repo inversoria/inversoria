@@ -896,3 +896,189 @@ art("diversificacion", "Primeros pasos",
 </ul>
 <p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
 """)
+
+art("fondo-de-emergencia", "Ahorro",
+ "Fondo de emergencia: cuánto ahorrar antes de empezar a invertir",
+ "Qué es un fondo de emergencia, cuántos meses de gastos conviene guardar, dónde tenerlo y cómo construirlo paso a paso antes de invertir. Con ejemplos.",
+ "2026-12-17", 6, """
+<p>Antes de pensar en bolsa, fondos o ETF, hay un paso que casi todos los expertos en finanzas personales ponen en primer lugar: tener un <strong>fondo de emergencia</strong>. Es el dinero que te permite afrontar un imprevisto sin endeudarte y sin tener que vender tus inversiones en mal momento. Te explicamos qué es, cuánto conviene guardar y dónde tenerlo.</p>
+
+<h2>Qué es un fondo de emergencia</h2>
+<p>Un fondo de emergencia es una <strong>reserva de dinero apartada solo para imprevistos</strong>: una avería del coche, una reparación urgente en casa, un gasto médico, la pérdida del empleo o una bajada temporal de ingresos.</p>
+<p>No es dinero para las vacaciones ni para cambiar de móvil. Tampoco es una inversión: su objetivo no es ganar dinero, sino <strong>estar disponible cuando lo necesites</strong>.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>El fondo de emergencia es lo que te permite <strong>invertir con tranquilidad</strong>. Si llega un imprevisto, tiras de él y no de tus inversiones, que pueden estar en pérdidas justo en ese momento.</p>
+</div>
+
+<h2>Por qué es tan importante antes de invertir</h2>
+<p>Las bolsas suben y bajan, y a veces caen con fuerza durante meses. Si no tienes un colchón y surge un gasto grande, quizá tengas que <strong>vender tus inversiones en plena caída</strong>, convirtiendo una pérdida temporal en definitiva.</p>
+<p>Además, las crisis económicas suelen traer a la vez dos problemas: las bolsas caen y aumenta el riesgo de perder el empleo. Por eso el colchón es especialmente útil justo cuando peor van los mercados. La otra alternativa, recurrir a tarjetas o préstamos al consumo, suele salir muy cara por sus intereses.</p>
+
+<h2>Cuánto dinero conviene guardar</h2>
+<p>La referencia más habitual es tener entre <strong>3 y 6 meses de gastos básicos</strong>. Ojo: de gastos, no de sueldo. Se trata de lo que necesitas para vivir: alquiler o hipoteca, comida, suministros, transporte, seguros y deudas.</p>
+<p>Un <strong>ejemplo ilustrativo</strong> con unos gastos básicos de 1.800 euros al mes:</p>
+<table>
+  <thead><tr><th>Cobertura</th><th>Cálculo</th><th>Fondo de emergencia</th></tr></thead>
+  <tbody>
+    <tr><td>3 meses</td><td>1.800 € × 3</td><td>5.400 €</td></tr>
+    <tr><td>6 meses</td><td>1.800 € × 6</td><td>10.800 €</td></tr>
+  </tbody>
+</table>
+
+<h3>Cuándo acercarse a 3 meses y cuándo a 6 (o más)</h3>
+<ul>
+  <li><strong>Puede bastar con algo menos</strong> si tienes un empleo muy estable, hay dos sueldos en casa y no tienes personas a tu cargo.</li>
+  <li><strong>Conviene tener más</strong> si eres autónomo o tus ingresos varían, si solo hay un sueldo en casa, si tienes hijos u otras personas a tu cargo, o si tu sector es muy sensible a las crisis.</li>
+  <li><strong>También influye tu vivienda y tu coche:</strong> si son antiguos y pueden necesitar reparaciones, conviene un colchón algo mayor.</li>
+</ul>
+
+<h2>Cómo calcular tus gastos básicos</h2>
+<ol>
+  <li>Revisa los movimientos de tu cuenta de los últimos tres a seis meses.</li>
+  <li>Separa los gastos <strong>imprescindibles</strong> (vivienda, comida, suministros, transporte, seguros, deudas) de los prescindibles (ocio, suscripciones, compras).</li>
+  <li>Suma los imprescindibles y saca la media mensual.</li>
+  <li>Multiplica por el número de meses que quieras cubrir.</li>
+</ol>
+<p>No hace falta precisión absoluta: una buena estimación es suficiente para empezar.</p>
+
+<h2>Dónde tener el fondo de emergencia</h2>
+<p>Este dinero debe cumplir tres condiciones: <strong>seguro, disponible y separado</strong> de tu cuenta del día a día.</p>
+<ul>
+  <li><strong>Seguro:</strong> no puede estar expuesto a caídas de la bolsa. Por eso no se suele invertir en acciones ni en fondos de renta variable.</li>
+  <li><strong>Disponible:</strong> tienes que poder usarlo en uno o dos días, sin penalizaciones importantes.</li>
+  <li><strong>Separado:</strong> si está mezclado con el dinero de tus gastos, es fácil que se vaya gastando sin darte cuenta.</li>
+</ul>
+<p>Las opciones más habituales son las <strong>cuentas remuneradas</strong>, que permiten disponer del dinero en cualquier momento, y una parte en <strong>depósitos a corto plazo</strong> que se pueden ir escalonando. Explicamos cómo funcionan en <a href="cuentas-remuneradas-y-depositos.html">cuentas remuneradas y depósitos</a>. Algunas personas usan también <a href="letras-del-tesoro.html">Letras del Tesoro</a> para la parte que no prevén necesitar de inmediato.</p>
+
+<h3>El coste de tenerlo parado</h3>
+<p>Un dinero sin remunerar pierde poder de compra con la <a href="que-es-la-inflacion.html">inflación</a>. En un <strong>ejemplo ilustrativo</strong>, 10.000 euros quietos durante 5 años con una inflación media del 3 % anual equivaldrían a unos 8.626 euros de hoy. Por eso tiene sentido que el colchón esté en un producto seguro que pague algo de interés, aunque sea modesto.</p>
+
+<h2>Cómo construirlo paso a paso</h2>
+<ol>
+  <li><strong>Fíjate un primer objetivo pequeño</strong>, por ejemplo 1.000 euros o un mes de gastos. Es motivador y ya te cubre de muchos imprevistos.</li>
+  <li><strong>Automatiza el ahorro:</strong> programa una transferencia el día que cobras, antes de empezar a gastar.</li>
+  <li><strong>Destina ingresos extra:</strong> pagas extra, devolución de la renta o trabajos puntuales pueden acelerar mucho el proceso.</li>
+  <li><strong>Avanza hasta tu objetivo completo.</strong> Siguiendo el ejemplo anterior, ahorrando 200 euros al mes tardarías 27 meses en reunir 5.400 euros.</li>
+  <li><strong>Repón lo que uses.</strong> Si tiras del fondo, el siguiente objetivo es volver a llenarlo.</li>
+</ol>
+<p>Una vez completo, el dinero que puedas ahorrar cada mes ya puede dirigirse a otros objetivos, como empezar a invertir a largo plazo. Lo contamos en <a href="invertir-con-poco-dinero.html">cómo empezar a invertir con poco dinero</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Tengo que tener el fondo completo antes de invertir nada?</h3>
+<p>Es lo más prudente, pero no una regla rígida. Algunas personas empiezan a invertir pequeñas cantidades mientras terminan de completarlo. Lo importante es no invertir el dinero que podrías necesitar pronto ni el que te dejaría sin margen ante un imprevisto.</p>
+<h3>¿Y si tengo deudas?</h3>
+<p>Si son deudas caras, como tarjetas revolving, suele tener sentido reunir un pequeño colchón inicial y dedicar después el esfuerzo a liquidarlas, para luego completar el fondo. Una hipoteca a tipo razonable no suele considerarse deuda cara.</p>
+<h3>¿Puede el fondo de emergencia estar en un fondo de inversión?</h3>
+<p>No es lo más habitual. Incluso los fondos más prudentes pueden tener pequeñas pérdidas y tardan unos días en reembolsarse. Para dinero de emergencia se priorizan la seguridad y la disponibilidad inmediata.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>El fondo de emergencia es una reserva solo para imprevistos, no una inversión.</li>
+  <li>La referencia habitual es cubrir de 3 a 6 meses de gastos básicos, más si tus ingresos son inestables.</li>
+  <li>Debe estar en un lugar seguro, disponible y separado de tu cuenta del día a día.</li>
+  <li>Se construye poco a poco, automatizando el ahorro y reponiéndolo cuando se usa.</li>
+  <li>Tenerlo te permite invertir sin tener que vender en mal momento.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
+""")
+
+art("cuentas-remuneradas-y-depositos", "Ahorro",
+ "Cuentas remuneradas y depósitos: cómo funcionan y diferencias",
+ "Qué es una cuenta remunerada, qué es un depósito a plazo fijo, qué significan TIN y TAE, cómo tributan los intereses y qué protege el Fondo de Garantía.",
+ "2026-12-17", 7, """
+<p>Cuando el dinero está quieto en una cuenta corriente, normalmente no gana nada. Las <strong>cuentas remuneradas</strong> y los <strong>depósitos a plazo fijo</strong> son las dos formas más sencillas de que tus ahorros generen algo de interés sin exponerte a las subidas y bajadas de la bolsa. Te explicamos cómo funcionan, en qué se diferencian y en qué fijarte antes de contratar uno.</p>
+
+<h2>Qué es una cuenta remunerada</h2>
+<p>Es una cuenta bancaria que <strong>te paga intereses por el saldo</strong> que mantienes en ella. Su gran ventaja es la <strong>disponibilidad</strong>: puedes sacar o meter dinero cuando quieras, sin penalización.</p>
+<p>Sus características habituales son:</p>
+<ul>
+  <li>El tipo de interés <strong>puede cambiar</strong> con el tiempo, normalmente al ritmo de los tipos del Banco Central Europeo.</li>
+  <li>Muchas pagan intereses solo hasta un <strong>saldo máximo</strong>, o durante un <strong>periodo promocional</strong>, tras el cual el tipo baja.</li>
+  <li>Algunas exigen <strong>condiciones</strong>, como domiciliar la nómina o contratar otros productos.</li>
+  <li>Los intereses suelen liquidarse cada mes.</li>
+</ul>
+
+<h2>Qué es un depósito a plazo fijo</h2>
+<p>Con un depósito, <strong>entregas una cantidad al banco durante un plazo concreto</strong> (por ejemplo, 3, 6, 12 o 24 meses) y, a cambio, te paga un tipo de interés <strong>pactado desde el principio</strong>.</p>
+<ul>
+  <li><strong>Ventaja:</strong> sabes exactamente lo que vas a cobrar, aunque los tipos del mercado bajen durante ese tiempo.</li>
+  <li><strong>Inconveniente:</strong> el dinero queda comprometido. Si lo necesitas antes, algunos depósitos no permiten cancelarlos y otros sí, pero con una <strong>penalización</strong> que puede reducir o eliminar los intereses.</li>
+</ul>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>La cuenta remunerada te da <strong>flexibilidad</strong> a cambio de un tipo que puede cambiar. El depósito te da <strong>un tipo garantizado</strong> a cambio de inmovilizar el dinero durante un plazo.</p>
+</div>
+
+<h2>Diferencias principales</h2>
+<table>
+  <thead><tr><th></th><th>Cuenta remunerada</th><th>Depósito a plazo fijo</th></tr></thead>
+  <tbody>
+    <tr><td>Disponibilidad</td><td>Inmediata</td><td>Al vencimiento (o con penalización)</td></tr>
+    <tr><td>Tipo de interés</td><td>Variable, puede cambiar</td><td>Fijo durante todo el plazo</td></tr>
+    <tr><td>Límites</td><td>A veces, saldo máximo remunerado</td><td>Importe mínimo y máximo por contrato</td></tr>
+    <tr><td>Pago de intereses</td><td>Normalmente mensual</td><td>Al vencimiento o periódico</td></tr>
+    <tr><td>Uso típico</td><td>Fondo de emergencia, dinero a mano</td><td>Dinero que no necesitarás hasta una fecha</td></tr>
+  </tbody>
+</table>
+
+<h2>TIN y TAE: cómo leer el tipo de interés</h2>
+<p>En cualquier oferta verás dos siglas:</p>
+<ul>
+  <li><strong>TIN (tipo de interés nominal):</strong> el tipo «puro» que se aplica a tu dinero, sin tener en cuenta cada cuánto se pagan los intereses.</li>
+  <li><strong>TAE (tasa anual equivalente):</strong> tiene en cuenta la frecuencia de pago de los intereses y su reinversión, y permite <strong>comparar productos entre sí</strong> en igualdad de condiciones.</li>
+</ul>
+<p>Un <strong>ejemplo ilustrativo</strong>: con un TIN del 2 % y liquidación mensual, si dejas los intereses en la cuenta, cada mes ganas intereses también sobre los intereses anteriores. El resultado es una TAE de aproximadamente el <strong>2,018 %</strong>. Sobre 10.000 euros durante un año, serían unos 201,84 euros brutos en lugar de 200. La diferencia es pequeña, pero es la razón por la que para comparar conviene mirar siempre la TAE. Es el mismo mecanismo que explicamos en el <a href="interes-compuesto.html">interés compuesto</a>.</p>
+
+<h2>Cuánto se gana: un ejemplo con impuestos</h2>
+<p>Supón un depósito de 10.000 euros a 12 meses con un tipo del 2,5 % (cifra <strong>ilustrativa</strong>, no la de ninguna oferta concreta):</p>
+<table>
+  <thead><tr><th>Concepto</th><th>Importe</th></tr></thead>
+  <tbody>
+    <tr><td>Intereses brutos</td><td>250,00 €</td></tr>
+    <tr><td>Retención del 19 %</td><td>−47,50 €</td></tr>
+    <tr><td>Intereses netos cobrados</td><td>202,50 €</td></tr>
+  </tbody>
+</table>
+<p>Los intereses de cuentas y depósitos son <strong>rendimientos del capital mobiliario</strong>. El banco aplica una retención del 19 % al pagarlos, que es un adelanto a cuenta del IRPF. Después, en la declaración de la renta, se integran en la base del ahorro, cuyos tipos empiezan en el 19 % y suben por tramos para importes más altos.</p>
+<p>Y recuerda comparar con la <a href="que-es-la-inflacion.html">inflación</a>: si los intereses netos no la superan, tus ahorros pierden poder de compra en términos reales.</p>
+
+<h2>Qué protege el Fondo de Garantía de Depósitos</h2>
+<p>En España, el <strong>Fondo de Garantía de Depósitos de Entidades de Crédito (FGD)</strong> protege el dinero de cuentas y depósitos hasta <strong>100.000 euros por titular y por entidad</strong> en caso de que el banco no pueda devolverlo. Algunos matices importantes:</p>
+<ul>
+  <li>El límite es <strong>por entidad</strong>, no por cuenta: dos cuentas en el mismo banco comparten los 100.000 euros.</li>
+  <li>Si el banco opera en España pero tiene licencia de otro país de la Unión Europea, te cubre el fondo de garantía de ese país, con el mismo límite armonizado de 100.000 euros.</li>
+  <li>No cubre productos de inversión como acciones o fondos, que tienen otras protecciones distintas.</li>
+</ul>
+<p>Puedes comprobar que una entidad está registrada en la web del Banco de España.</p>
+
+<h2>En qué fijarte antes de contratar</h2>
+<ul>
+  <li><strong>La TAE</strong> y si es promocional o permanente.</li>
+  <li><strong>El plazo de la promoción</strong> y qué tipo se aplica después.</li>
+  <li><strong>El saldo máximo remunerado</strong> en cuentas, y el mínimo y máximo en depósitos.</li>
+  <li><strong>Condiciones y vinculación:</strong> nómina, recibos, seguros u otros productos.</li>
+  <li><strong>Comisiones</strong> de mantenimiento de la cuenta asociada.</li>
+  <li><strong>Penalización por cancelación anticipada</strong> en depósitos.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es mejor, una cuenta remunerada o un depósito?</h3>
+<p>Depende de cuándo necesites el dinero. Para el dinero que debe estar siempre disponible, como el <a href="fondo-de-emergencia.html">fondo de emergencia</a>, encaja mejor una cuenta remunerada. Para dinero que no tocarás hasta una fecha, un depósito permite asegurar el tipo.</p>
+<h3>¿Por qué cambian los tipos que ofrecen los bancos?</h3>
+<p>Porque dependen en gran medida de los tipos de interés del BCE y de la necesidad de captar ahorro de cada entidad. Cuando el BCE baja tipos, las remuneraciones tienden a bajar. Lo explicamos en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>.</p>
+<h3>¿Se puede perder dinero en un depósito?</h3>
+<p>El capital de un depósito tradicional no depende de los mercados, y está cubierto por el Fondo de Garantía hasta 100.000 euros por titular y entidad. Ojo con los llamados «depósitos estructurados» o combinados con fondos: son productos distintos y más complejos.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>La cuenta remunerada paga intereses con el dinero siempre disponible, pero su tipo puede cambiar.</li>
+  <li>El depósito fija el tipo durante un plazo a cambio de inmovilizar el dinero.</li>
+  <li>Para comparar ofertas, mira la TAE y las condiciones, no solo el titular.</li>
+  <li>Los intereses tienen una retención del 19 % y tributan en la base del ahorro.</li>
+  <li>El Fondo de Garantía cubre hasta 100.000 euros por titular y entidad.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no corresponden a ninguna oferta concreta. No es una recomendación de ningún producto ni entidad.</p>
+""")

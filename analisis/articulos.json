@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "cuentas-remuneradas-y-depositos",
+   "cat": "Ahorro",
+   "title": "Cuentas remuneradas y depósitos: cómo funcionan y diferencias",
+   "desc": "Qué es una cuenta remunerada, qué es un depósito a plazo fijo, qué significan TIN y TAE, cómo tributan los intereses y qué protege el Fondo de Garantía.",
+   "date": "2026-12-17",
+   "minutes": 7
+  },
+  {
+   "slug": "fondo-de-emergencia",
+   "cat": "Ahorro",
+   "title": "Fondo de emergencia: cuánto ahorrar antes de empezar a invertir",
+   "desc": "Qué es un fondo de emergencia, cuántos meses de gastos conviene guardar, dónde tenerlo y cómo construirlo paso a paso antes de invertir. Con ejemplos.",
+   "date": "2026-12-17",
+   "minutes": 6
+  },
+  {
    "slug": "diversificacion",
    "cat": "Primeros pasos",
    "title": "Diversificación: qué es y por qué reduce el riesgo al invertir",
