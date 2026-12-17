@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+2,02 %",
+    "change": "+4,02 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 23.913"
+    "value": "≈ 24.390"
    },
    {
-    "change": "+1,45 %",
+    "change": "+3,06 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.071"
+    "value": "≈ 7.188"
    },
    {
-    "change": "+0,71 %",
+    "change": "+2,10 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 48.247"
+    "value": "≈ 48.923"
    },
    {
     "change": "+1,04 %",
@@ -37,25 +37,25 @@
     "value": "≈ 5.952"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+1,49 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.700 $"
+    "value": "≈ 3.693 $"
    },
    {
-    "change": "+2,07 %",
+    "change": "+3,21 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "84,89 $"
+    "value": "≈ 88,95 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+3,43 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 45.000 $"
+    "value": "≈ 45.496 $"
    },
    {
     "change": "",
@@ -65,11 +65,11 @@
     "value": "≈ 1,0700"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,37 %",
+    "dir": "down",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 106,50"
+    "value": "≈ 105,90"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,30 %"
    }
   ],
-  "updatedAt": "2026-12-17T17:10:27Z"
+  "updatedAt": "2026-12-17T21:10:26Z"
  },
  "rates": {
   "items": [
@@ -119,20 +119,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-17",
-    "importance": "normal",
-    "note": "Hoy tras el cierre; el consenso espera ingresos de unos 62.200 millones de dólares, un BPA ajustado de unos 38,30 $ y un margen bruto superior al 86 % (Investing.com). La acción sube cerca de un 3 % antes de publicar.",
-    "region": "EE. UU.",
-    "title": "Resultados de Micron"
-   },
-   {
-    "date": "2026-12-17",
-    "importance": "normal",
-    "note": "Tras el cierre; foco en ventas en China, inventarios y costes de reestructuración.",
-    "region": "EE. UU.",
-    "title": "Resultados de Nike"
-   },
    {
     "date": "2026-12-18",
     "importance": "alta",
@@ -192,7 +178,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-17T17:10:27Z"
+  "updatedAt": "2026-12-17T21:10:26Z"
  },
  "history": {
   "series": {
@@ -458,6 +444,10 @@
      {
       "t": "2026-12-16T19:30:00Z",
       "v": 84.89
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 88.95
      }
     ],
     "unit": "$"
@@ -824,6 +814,10 @@
      {
       "t": "2026-12-17T17:10:27Z",
       "v": 45000
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 45496
      }
     ],
     "unit": "$"
@@ -1118,6 +1112,10 @@
      {
       "t": "2026-12-17T17:10:27Z",
       "v": 48247
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 48923
      }
     ],
     "unit": ""
@@ -1666,6 +1664,10 @@
      {
       "t": "2026-12-17T17:10:27Z",
       "v": 3700
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 3693
      }
     ],
     "unit": "$"
@@ -2310,6 +2312,10 @@
      {
       "t": "2026-12-17T17:10:27Z",
       "v": 23913
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 24390
      }
     ],
     "unit": ""
@@ -2600,6 +2606,10 @@
      {
       "t": "2026-12-17T17:10:27Z",
       "v": 7071
+     },
+     {
+      "t": "2026-12-17T21:10:26Z",
+      "v": 7188
      }
     ],
     "unit": ""
@@ -2723,9 +2733,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-17T12:10:26Z"
+  "updatedAt": "2026-12-17T21:10:26Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T21:10:26Z",
+   "sentiment": "alcista",
+   "source": "Investing.com",
+   "summary": "Los futuros del Brent cotizan en torno a 88,95 $ (+3,21 %) por el riesgo para el transporte marítimo en Oriente Medio, con informaciones aún sin confirmar sobre ataques a petroleros.",
+   "title": "El Brent sube más de un 3 % y se acerca a los 89 dólares",
+   "url": "https://www.investing.com/commodities/brent-oil",
+   "id": "n20261217-brent-sube-3-89"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T21:10:26Z",
+   "sentiment": "neutral",
+   "source": "Investing.com",
+   "summary": "El índice dólar retrocede un 0,37 % hasta unos 105,9 puntos tras cerrar el miércoles cerca de 106,57, su nivel más alto desde marzo de 2025, lo que da aire al oro (≈ 3.693 $, +1,5 %) y al bitcoin (≈ 45.500 $).",
+   "title": "El dólar cede desde máximos de 21 meses: el índice baja a 105,9",
+   "url": "https://www.investing.com/indices/usdollar",
+   "id": "n20261217-dolar-cede-1059"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T21:05:00Z",
+   "sentiment": "mixto",
+   "source": "Stock Titan / TipRanks",
+   "summary": "Micron ingresó 63.610 millones de dólares en su primer trimestre fiscal de 2027 (consenso: 62.280 millones) y ganó 39,93 $ por acción ajustada (consenso: 38,50 $); prevé 68.000 ± 1.500 millones para el próximo trimestre. Aun así, la acción retrocede en el mercado fuera de hora.",
+   "title": "Micron bate previsiones con ingresos récord de 63.610 millones, pero cae tras el cierre",
+   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+   "id": "n20261217-micron-record-63610-millones"
+  },
+  {
+   "category": "mercados",
+   "importance": "alerta",
+   "publishedAt": "2026-12-17T21:00:00Z",
+   "sentiment": "alcista",
+   "source": "Yahoo Finance / NBC News",
+   "summary": "Los chips lideran un rebote que suma unos 1,5 billones de dólares de valor bursátil: el Nasdaq ronda los 24.390 puntos (+4 %), el S&P 500 los 7.188 (+3 %) y el Dow los 48.923 (+2,1 %) al final de la sesión. Las cifras son las últimas disponibles y pueden variar ligeramente respecto al cierre oficial.",
+   "title": "El Nasdaq se dispara un 4 % y el S&P 500 sube un 3 % en el mejor día de Wall Street en semanas",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "id": "n20261217-nasdaq-sube-4-mejor-dia"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-17T19:00:00Z",
+   "sentiment": "alcista",
+   "source": "NBC News",
+   "summary": "El secretario de Comercio dijo ante el Comité Bancario del Senado que es improbable que los chips de IA de Nvidia fueran a China directamente desde la empresa; el mercado lo leyó como que el escándalo no se agrava. Es el mejor día de Nvidia desde la vuelta de Jensen Huang como consejero delegado el 23 de noviembre.",
+   "title": "Nvidia sube más de un 10 % después de que Lutnick vea «improbable» que sus chips llegaran directamente a China",
+   "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+   "id": "n20261217-lutnick-nvidia-sube-10"
+  },
   {
    "category": "mercados",
    "importance": "alta",
@@ -4320,61 +4385,6 @@
    "title": "Caterpillar se desploma cerca de un 6 % y lidera las caídas del Dow; CoreWeave y Nebius también se hunden",
    "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-drops-766-points-s-p-500-falls-0-85-as-nvidia-slides-on",
    "id": "n20261210-caterpillar-cae-nscale"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:10:28Z",
-   "sentiment": "mixto",
-   "source": "Invezz",
-   "summary": "El bitcoin ronda los 48.150 $ (−4,5 %, según Invezz), pero los ETF al contado suman entradas tras un noviembre con salidas netas de 6.200 millones.",
-   "title": "Los ETF de bitcoin captan 809 millones en tres días pese a la caída tras la Fed",
-   "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/",
-   "id": "n20261210-bitcoin-etf-809m"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:10:28Z",
-   "sentiment": "bajista",
-   "source": "USAGold / Reuters",
-   "summary": "Las previsiones de más subidas en 2027 pesan más que un IPC en línea; Reuters llegó a situar el mínimo del día en 3.753,79 $, lejos del máximo de tres semanas del miércoles (3.853,67 $).",
-   "title": "El oro cae un 1,1 %, hasta 3.790 $, y la plata un 2,5 % por las proyecciones duras de la Fed",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-10-2026/",
-   "id": "n20261210-oro-3790-plata-cae"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:10:28Z",
-   "sentiment": "bajista",
-   "source": "El Español (Invertia) / El Conciso",
-   "summary": "El selectivo sigue en negativo por la banca, la Fed y el IPC de EE. UU.; OHLA destaca al alza tras la venta de su negocio checo.",
-   "title": "El Ibex 35 llega a caer un 1 % y tantea los 19.300 puntos antes de recuperar los 19.400",
-   "url": "https://www.elespanol.com/invertia/mercados/20261210/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744488850_10.html",
-   "id": "n20261210-ibex-toca-19300"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T16:10:28Z",
-   "sentiment": "bajista",
-   "source": "AroundPrague / Reuters",
-   "summary": "El Dow cede un 1,51 % (49.968,86) y el S&P 500 un 0,85 %, mientras Nvidia cae un 3,1 % después de que Nscale detenga la obra de su campus de centros de datos de Virginia Occidental por falta de financiación. Otras fuentes sitúan la caída del Dow en 836 puntos (−1,65 %).",
-   "title": "El Dow se hunde más de 750 puntos y pierde los 50.000 por los temores sobre la financiación de la IA",
-   "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-drops-766-points-s-p-500-falls-0-85-as-nvidia-slides-on",
-   "id": "n20261210-dow-cae-766-nscale"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T15:10:31Z",
-   "sentiment": "bajista",
-   "source": "Bolsamanía",
-   "summary": "El selectivo español sigue por debajo de los 19.400 puntos tras el IPC de EE. UU. y la subida de tipos de la Fed, con presión en la banca.",
-   "title": "El Ibex 35 baja un 0,63 % hasta los 19.346 puntos con Wall Street en rojo",
-   "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-baja-un-063-hasta-19346-puntos--24436254.html",
-   "id": "n20261210-ibex-baja-063-19346"
   }
  ]
 }
