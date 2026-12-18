@@ -23,46 +23,46 @@
     "value": "48.973,8"
    },
    {
-    "change": "−0,17 %",
+    "change": "−0,16 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "≈ 18.806"
+    "value": "≈ 18.809"
    },
    {
-    "change": "+1,72 %",
+    "change": "+0,43 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.051,3"
-   },
-   {
-    "change": "+0,20 %",
-    "dir": "up",
-    "key": "gold",
-    "name": "Oro (oz)",
-    "value": "≈ 3.700 $"
-   },
-   {
-    "change": "+3,21 %",
-    "dir": "up",
-    "key": "brent",
-    "name": "Brent",
-    "value": "≈ 88,95 $"
-   },
-   {
-    "change": "+3,43 %",
-    "dir": "up",
-    "key": "btc",
-    "name": "Bitcoin",
-    "value": "≈ 45.496 $"
+    "value": "6.077,2"
    },
    {
     "change": "",
     "dir": "flat",
+    "key": "gold",
+    "name": "Oro (oz)",
+    "value": "≈ 3.690 $"
+   },
+   {
+    "change": "",
+    "dir": "flat",
+    "key": "brent",
+    "name": "Brent",
+    "value": "≈ 89 $"
+   },
+   {
+    "change": "",
+    "dir": "flat",
+    "key": "btc",
+    "name": "Bitcoin",
+    "value": "≈ 44.700 $"
+   },
+   {
+    "change": "+0,62 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0700"
+    "value": "1,0738"
    },
    {
     "change": "−0,37 %",
@@ -79,7 +79,7 @@
     "value": "5,38 %"
    }
   ],
-  "updatedAt": "2026-12-18T08:10:23Z"
+  "updatedAt": "2026-12-18T12:10:34Z"
  },
  "rates": {
   "items": [
@@ -461,6 +461,10 @@
      {
       "t": "2026-12-17T21:10:26Z",
       "v": 88.95
+     },
+     {
+      "t": "2026-12-18T12:10:34Z",
+      "v": 89
      }
     ],
     "unit": "$"
@@ -831,6 +835,10 @@
      {
       "t": "2026-12-17T21:10:26Z",
       "v": 45496
+     },
+     {
+      "t": "2026-12-18T12:10:34Z",
+      "v": 44701
      }
     ],
     "unit": "$"
@@ -1307,6 +1315,10 @@
      {
       "t": "2026-12-17T13:30:00Z",
       "v": 1.07
+     },
+     {
+      "t": "2026-12-18T12:10:34Z",
+      "v": 1.0738
      }
     ],
     "unit": ""
@@ -1685,6 +1697,10 @@
      {
       "t": "2026-12-18T08:10:23Z",
       "v": 3699.64
+     },
+     {
+      "t": "2026-12-18T12:10:34Z",
+      "v": 3690
      }
     ],
     "unit": "$"
@@ -2067,6 +2083,10 @@
      {
       "t": "2026-12-18T08:10:23Z",
       "v": 18806.28
+     },
+     {
+      "t": "2026-12-18T11:58:00Z",
+      "v": 18808.6
      }
     ],
     "unit": ""
@@ -2758,9 +2778,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-18T08:10:23Z"
+  "updatedAt": "2026-12-18T12:10:34Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T11:58:00Z",
+   "sentiment": "neutral",
+   "source": "Bolsamanía / Estrategias de Inversión",
+   "summary": "El selectivo cotiza en torno a 18.808 puntos; Unicaja, ArcelorMittal y Acciona lideran las caídas, mientras Indra y Telefónica suben.",
+   "title": "El Ibex 35 cede un 0,16 % a mediodía y defiende los 18.800 puntos",
+   "url": "https://www.bolsamania.com/noticias/cronica-ibex/18-diciembre-2026-cuadruple-hora-bruja-rebote-gato-muerto--24479432.html",
+   "id": "n20261218-ibex-mediodia-18808-unicaja"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-18T11:30:00Z",
+   "sentiment": "bajista",
+   "source": "Invezz / CNBC",
+   "summary": "Los futuros del S&P 500 ceden un 0,43 % y los del Dow un 0,11 % tras el rally del jueves; Micron pierde un 5,4 % en preapertura por los controles a la exportación y la débil demanda china. Morgan Stanley advierte de que la exposición gamma de los intermediarios es la más negativa desde 2010, lo que puede amplificar la volatilidad.",
+   "title": "Los futuros del Nasdaq caen un 0,93 % antes de un vencimiento récord de opciones de más de 9 billones de dólares",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
+   "id": "n20261218-vencimiento-record-9-billones"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T11:10:00Z",
+   "sentiment": "alcista",
+   "source": "finanzen.at / Investing.com",
+   "summary": "Las bolsas europeas giran al alza tras una apertura con leves caídas, impulsadas por bancos y tecnología, en plena cuádruple hora bruja.",
+   "title": "El Euro Stoxx 50 sube un 0,43 % a mediodía, hasta 6.077 puntos",
+   "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-anleger-lassen-euro-stoxx-50-am-mittag-steigen-1036847208",
+   "id": "n20261218-eurostoxx-mediodia-6077"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T10:00:00Z",
+   "sentiment": "mixto",
+   "source": "DiarioBitcoin / Bolsamanía",
+   "summary": "El bitcoin pierde los 45.000 $ recuperados el jueves con señales mixtas; el oro sigue por encima del soporte de 3.650 $ y el Brent ronda los 89 $.",
+   "title": "El bitcoin cae a la zona de 44.500-44.700 $ y el oro se mantiene cerca de 3.690 $",
+   "url": "https://diariobitcoin.com/analisis/btc-el-18-de-diciembre-de-2026-senales-mixtas-mantienen-al-mercado-en-alerta",
+   "id": "n20261218-bitcoin-44700-oro-3690"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T09:00:00Z",
+   "sentiment": "alcista",
+   "source": "Bolsamanía",
+   "summary": "La moneda única avanza frente al cierre de 1,0672 del jueves, mientras el BCE (2,75 %) y el Banco de Japón endurecen su política monetaria.",
+   "title": "El euro sube a 1,0738 dólares tras la subida de tipos del BCE",
+   "url": "https://www.bolsamania.com/noticias/cronica-ibex/18-diciembre-2026-cuadruple-hora-bruja-rebote-gato-muerto--24479432.html",
+   "id": "n20261218-euro-sube-1073"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4355,61 +4430,6 @@
    "title": "Wall Street cierra con su peor sesión desde noviembre: el Dow se hunde 1.586 puntos (−3,1 %) y el Nasdaq un 3 %",
    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
    "id": "n20261210-dow-cierre-1586-peor-dia-noviembre"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T19:59:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "El presidente carga contra la Reserva Federal de Warsh, que subió los tipos el miércoles, mientras Wall Street sufre una fuerte venta. Aumenta la presión política sobre el banco central antes de la reunión de enero.",
-   "title": "Trump culpa a la Fed de la caída de la bolsa: «es como si quisieran que al país le vaya mal»",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-blames-fed-driving-down-195909427.html",
-   "id": "n20261210-trump-culpa-fed-caida-bolsa"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T19:30:00Z",
-   "sentiment": "bajista",
-   "source": "GV Wire / BNN Bloomberg",
-   "summary": "A media tarde el S&P 500 cae un 2,6 %, el Nasdaq un 2,7 % y el Dow hasta un 2,86 %, presionados por las dudas sobre la financiación de los centros de datos de IA (pausa de Nscale) y la perspectiva de más subidas de tipos. El índice del miedo VIX sube por encima de 25.",
-   "title": "Wall Street se hunde casi un 3 %: el Dow cede 1.451 puntos hasta 49.283,59 y el VIX supera 25",
-   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/",
-   "id": "n20261210-dow-cae-1451-wall-street-casi-3"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T19:00:00Z",
-   "sentiment": "mixto",
-   "source": "CNBC",
-   "summary": "Los inversores se refugian en la deuda pública ante el desplome de la bolsa: el rendimiento del bono a 10 años cae 2 pb y el del 2 años, más de 1 pb hasta el 4,765 %, revirtiendo las subidas posteriores al IPC.",
-   "title": "Los bonos de EE. UU. actúan como refugio: el 10 años baja a 4,917 % y el 30 años a 5,298 %",
-   "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html",
-   "id": "n20261210-treasuries-refugio-10a-4917"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T19:00:00Z",
-   "sentiment": "bajista",
-   "source": "Quartz / The Private Banker",
-   "summary": "La pausa del campus de IA de Nscale y la perspectiva de más subidas de la Fed tras el IPC castigan a Caterpillar, bancos y valores de IA; el S&P 500 y el Nasdaq caen en torno a un 2 % por la tarde.",
-   "title": "El Dow amplía la caída hasta 1.324 puntos (−2,6 %); Nvidia cede un 4 % y Nebius un 7 %",
-   "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026",
-   "id": "n20261210-dow-1324-nvidia-nebius"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T19:00:00Z",
-   "sentiment": "alcista",
-   "source": "BNN Bloomberg / GV Wire",
-   "summary": "La acción avanza alrededor de un 3 % tras elevar su previsión de ingresos de semiconductores de IA para 2027, mientras Nvidia cae entre un 4 % y un 5 % y Caterpillar más de un 7 %.",
-   "title": "Broadcom, la única gran tecnológica que sube (+3 %) en plena venta masiva de IA",
-   "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
-   "id": "n20261210-broadcom-unica-tecnologica-alza"
   }
  ]
 }
