@@ -23,25 +23,25 @@
     "value": "48.973,8"
    },
    {
-    "change": "−0,16 %",
-    "dir": "down",
+    "change": "+0,88 %",
+    "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "≈ 18.809"
+    "value": "19.003,5"
    },
    {
-    "change": "+0,43 %",
+    "change": "+1,21 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.077,2"
+    "value": "6.124,8"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,70 %",
+    "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.690 $"
+    "value": "≈ 3.669 $"
    },
    {
     "change": "",
@@ -55,14 +55,14 @@
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.700 $"
+    "value": "≈ 44.835 $"
    },
    {
-    "change": "+0,62 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0738"
+    "value": "≈ 1,0742"
    },
    {
     "change": "−0,37 %",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,38 %"
+    "value": "5,37 %"
    }
   ],
-  "updatedAt": "2026-12-18T12:10:34Z"
+  "updatedAt": "2026-12-18T17:10:22Z"
  },
  "rates": {
   "items": [
@@ -124,13 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-18",
-    "importance": "normal",
-    "note": "Vencimiento simultáneo de opciones y futuros sobre índices y acciones; suele elevar el volumen (TradingKey / TheStreet).",
-    "region": "EE. UU.",
-    "title": "Vencimiento trimestral de derivados («triple witching»)"
-   },
    {
     "date": "2026-12-22",
     "importance": "normal",
@@ -191,7 +184,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-18T08:10:23Z"
+  "updatedAt": "2026-12-18T17:10:22Z"
  },
  "history": {
   "series": {
@@ -839,6 +832,10 @@
      {
       "t": "2026-12-18T12:10:34Z",
       "v": 44701
+     },
+     {
+      "t": "2026-12-18T17:10:22Z",
+      "v": 44835
      }
     ],
     "unit": "$"
@@ -1319,6 +1316,10 @@
      {
       "t": "2026-12-18T12:10:34Z",
       "v": 1.0738
+     },
+     {
+      "t": "2026-12-18T17:10:22Z",
+      "v": 1.0742
      }
     ],
     "unit": ""
@@ -1701,6 +1702,10 @@
      {
       "t": "2026-12-18T12:10:34Z",
       "v": 3690
+     },
+     {
+      "t": "2026-12-18T17:10:22Z",
+      "v": 3669
      }
     ],
     "unit": "$"
@@ -2087,6 +2092,10 @@
      {
       "t": "2026-12-18T11:58:00Z",
       "v": 18808.6
+     },
+     {
+      "t": "2026-12-18T16:35:00Z",
+      "v": 19003.5
      }
     ],
     "unit": ""
@@ -2773,14 +2782,62 @@
      {
       "t": "2026-12-17T21:00:00Z",
       "v": 5.38
+     },
+     {
+      "t": "2026-12-18T15:00:00Z",
+      "v": 5.368
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-18T12:10:34Z"
+  "updatedAt": "2026-12-18T17:10:22Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T16:40:00Z",
+   "sentiment": "alcista",
+   "source": "MLQ.ai (datos de Yahoo Finance)",
+   "summary": "Europa pasó casi toda la sesión plana tras los resultados de Micron y remontó por la tarde; el Stoxx 600 gana un 1,22 % hasta 644,30 y el Euro Stoxx 50 acaba la semana con un avance de alrededor del 0,8 %.",
+   "title": "El Euro Stoxx 50 sube un 1,21 % hasta 6.124,75 puntos impulsado por Wall Street",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
+   "id": "n20261218-eurostoxx-cierre-6124"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T16:35:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "El selectivo recupera los 19.000 puntos con el empuje de Grifols (+2,33 %) y Acerinox (+2,14 %), mientras ACS y Ferrovial caen; en el conjunto de la semana cede ligeramente.",
+   "title": "El Ibex 35 sube un 0,88 % y cierra en 19.003,5 puntos en la última cuádruple hora bruja del año",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463",
+   "id": "n20261218-ibex-cierre-19003-hora-bruja"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T14:45:00Z",
+   "sentiment": "mixto",
+   "source": "Reuters / Investing.com",
+   "summary": "Micron cae en torno a un 6-8 % pese a su trimestre récord por unas previsiones que no convencen y por los controles a la exportación y la debilidad en China, y arrastra a Nvidia y otros chips; Nike baja alrededor de un 3 %. El Dow gana terreno mientras el Nasdaq retrocede ligeramente en una sesión de vencimiento récord de derivados.",
+   "title": "Wall Street abre mixta: el Dow sube y el Nasdaq cede por la caída de Micron",
+   "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213",
+   "id": "n20261218-wall-street-abre-mixto-micron"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T14:00:00Z",
+   "sentiment": "neutral",
+   "source": "CNBC",
+   "summary": "Las rentabilidades quedan planas tras dos días de subidas; el mercado espera dos subidas más de la Fed en 2027 y mira al dato de PCE de la próxima semana.",
+   "title": "El bono de EE. UU. a 10 años se estabiliza en el 4,97 % y el de 30 años en el 5,37 %",
+   "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html",
+   "id": "n20261218-bono-10-anos-497-pce"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4386,50 +4443,6 @@
    "title": "El oro pierde los 3.650 $ con el dólar cerca de máximos de 21 meses",
    "url": "https://www.tmgm.com/eng/analysis/market-news/article/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441",
    "id": "n20261211-oro-pierde-3650-dolar"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T04:30:00Z",
-   "sentiment": "bajista",
-   "source": "investingLive (resumen Asia-Pacífico)",
-   "summary": "La criptomoneda pierde el soporte de 48.000 $ en la sesión asiática, arrastrada por la venta de tecnológicas y las nuevas dudas sobre la financiación de la IA.",
-   "title": "El bitcoin cae un 4 % hasta unos 46.900 $ por la aversión al riesgo",
-   "url": "https://www.louisvelazquez.com/investinglive-asia-pacific-market-news-asia-catches-wall-streets-perfect-storm/",
-   "id": "n20261211-bitcoin-46900-riesgo"
-  },
-  {
-   "category": "mercados",
-   "importance": "alerta",
-   "publishedAt": "2026-12-11T04:00:00Z",
-   "sentiment": "bajista",
-   "source": "investingLive / Free Press Journal / Korea JoongAng Daily",
-   "summary": "El Nikkei 225 pierde unos 1.870 puntos hasta ≈57.950 y Corea activa el mecanismo sidecar con el Kospi cayendo entre un 4,3 % y un 4,9 %. Los chips lideran las ventas por las dudas sobre la financiación de la IA (pausa de Nscale) y el temor a más subidas de la Fed; Hong Kong y Shanghái ceden en torno a un 1 %.",
-   "title": "Asia se desploma tras Wall Street: el Nikkei cae un 3,1 %, el Kospi más de un 4 % y el Taiex un 5 %",
-   "url": "https://www.freepressjournal.in/business/asian-stock-markets-plunge-kospi-taiex-fall-over-4-as-ai-funding-concerns-trigger-tech-selloff",
-   "id": "n20261211-asia-se-hunde-kospi-taiex"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T00:37:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "El EUR/USD se hundió el jueves un 0,8 % por la huida al dólar tras la caída de Wall Street y las previsiones de nuevas subidas de la Fed; en la sesión asiática del viernes rebota ligeramente hasta 1,0770.",
-   "title": "El euro cae hacia 1,077 dólares, en mínimos desde abril de 2025",
-   "url": "https://fxstreet.com/news/euro-recovers-above-10750-on-soft-us-cpi-inflation-data-202612110037",
-   "id": "n20261211-euro-1077-minimo-abril-2025"
-  },
-  {
-   "category": "mercados",
-   "importance": "alerta",
-   "publishedAt": "2026-12-10T21:05:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC / Yahoo Finance",
-   "summary": "El S&P 500 cae un 2,9 % y el Nasdaq un 3 % al cierre, con casi el 97 % de los valores del S&P en rojo, por el IPC del 3,7 %, la perspectiva de más subidas de la Fed y las dudas sobre la financiación de la IA. Nvidia cae ≈ 5 % y se acerca a su mínimo de 2026 mientras Jensen Huang declara a puerta cerrada en el Congreso.",
-   "title": "Wall Street cierra con su peor sesión desde noviembre: el Dow se hunde 1.586 puntos (−3,1 %) y el Nasdaq un 3 %",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "id": "n20261210-dow-cierre-1586-peor-dia-noviembre"
   }
  ]
 }
