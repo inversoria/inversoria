@@ -2,46 +2,46 @@
  "quotes": {
   "items": [
    {
-    "change": "+4,02 %",
+    "change": "+4,14 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.390"
+    "value": "24.420,2"
    },
    {
-    "change": "+3,06 %",
+    "change": "+3,19 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.188"
+    "value": "7.196,6"
    },
    {
-    "change": "+2,10 %",
+    "change": "+2,21 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 48.923"
+    "value": "48.973,8"
    },
    {
-    "change": "+1,04 %",
-    "dir": "up",
+    "change": "−0,17 %",
+    "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "18.838,2"
+    "value": "≈ 18.806"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+1,72 %",
+    "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "≈ 5.952"
+    "value": "6.051,3"
    },
    {
-    "change": "+1,49 %",
+    "change": "+0,20 %",
     "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.693 $"
+    "value": "≈ 3.700 $"
    },
    {
     "change": "+3,21 %",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,30 %"
+    "value": "5,38 %"
    }
   ],
-  "updatedAt": "2026-12-17T21:10:26Z"
+  "updatedAt": "2026-12-18T08:10:23Z"
  },
  "rates": {
   "items": [
@@ -105,6 +105,11 @@
     "value": "4,00 %"
    },
    {
+    "name": "Banco de Japón · tipo oficial",
+    "note": "Sube 25 pb el 18 dic. por 7 votos a 2, hasta el nivel más alto desde 1995 (efectivo el 21 dic.); es su tercera subida en menos de un año. Dice que seguirá subiendo si la economía y los precios lo justifican; el mercado descuenta un 2 % para junio (Reuters).",
+    "value": "1,50 %"
+   },
+   {
     "name": "BCE · operaciones principales",
     "note": "Sube al 2,90 % y la facilidad marginal de crédito al 3,15 %, con efecto desde el 23 de diciembre (EFE).",
     "value": "2,90 %"
@@ -115,24 +120,10 @@
     "value": "≈ 3,35 %"
    }
   ],
-  "updatedAt": "2026-12-17T17:10:27Z"
+  "updatedAt": "2026-12-18T08:10:23Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-18",
-    "importance": "alta",
-    "note": "Se espera una subida hasta el 1,5 % (FX Leaders); el yen ronda 162 por dólar, cerca del mínimo de julio (163,99).",
-    "region": "Japón",
-    "title": "Decisión de tipos del Banco de Japón"
-   },
-   {
-    "date": "2026-12-18",
-    "importance": "normal",
-    "note": "Según el calendario semanal de LiteFinance; el día después del Banco de Inglaterra.",
-    "region": "Reino Unido",
-    "title": "Ventas minoristas de noviembre"
-   },
    {
     "date": "2026-12-18",
     "importance": "normal",
@@ -143,9 +134,16 @@
    {
     "date": "2026-12-22",
     "importance": "normal",
-    "note": "Según varios calendarios de diciembre; sin consenso disponible.",
+    "note": "Dato de noviembre; algunos calendarios lo sitúan el 23 de diciembre. Sin consenso disponible.",
     "region": "EE. UU.",
     "title": "Pedidos de bienes duraderos"
+   },
+   {
+    "date": "2026-12-22",
+    "importance": "normal",
+    "note": "Fecha según varios calendarios (alguno la sitúa el 29 de diciembre); sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "Confianza del consumidor de la Conference Board (diciembre)"
    },
    {
     "date": "2026-12-23",
@@ -154,6 +152,14 @@
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
+   },
+   {
+    "date": "2026-12-23",
+    "importance": "normal",
+    "note": "Publica la Oficina del Censo; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "16:00",
+    "title": "Ventas de viviendas nuevas (noviembre)"
    },
    {
     "date": "2026-12-24",
@@ -170,6 +176,13 @@
     "title": "Navidad: mercados cerrados"
    },
    {
+    "date": "2027-01-01",
+    "importance": "normal",
+    "note": "Cerradas las bolsas de EE. UU. y Europa.",
+    "region": "Global",
+    "title": "Año Nuevo: mercados cerrados"
+   },
+   {
     "date": "2027-01-27",
     "importance": "alta",
     "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el diagrama de puntos prevé dos subidas más en 2027.",
@@ -178,7 +191,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-17T21:10:26Z"
+  "updatedAt": "2026-12-18T08:10:23Z"
  },
  "history": {
   "series": {
@@ -1114,8 +1127,8 @@
       "v": 48247
      },
      {
-      "t": "2026-12-17T21:10:26Z",
-      "v": 48923
+      "t": "2026-12-17T21:00:00Z",
+      "v": 48973.79
      }
     ],
     "unit": ""
@@ -1668,6 +1681,10 @@
      {
       "t": "2026-12-17T21:10:26Z",
       "v": 3693
+     },
+     {
+      "t": "2026-12-18T08:10:23Z",
+      "v": 3699.64
      }
     ],
     "unit": "$"
@@ -2046,6 +2063,10 @@
      {
       "t": "2026-12-17T16:35:00Z",
       "v": 18838.2
+     },
+     {
+      "t": "2026-12-18T08:10:23Z",
+      "v": 18806.28
      }
     ],
     "unit": ""
@@ -2314,8 +2335,8 @@
       "v": 23913
      },
      {
-      "t": "2026-12-17T21:10:26Z",
-      "v": 24390
+      "t": "2026-12-17T21:00:00Z",
+      "v": 24420.18
      }
     ],
     "unit": ""
@@ -2608,8 +2629,8 @@
       "v": 7071
      },
      {
-      "t": "2026-12-17T21:10:26Z",
-      "v": 7188
+      "t": "2026-12-17T21:00:00Z",
+      "v": 7196.6
      }
     ],
     "unit": ""
@@ -2728,14 +2749,95 @@
      {
       "t": "2026-12-16T21:00:00Z",
       "v": 5.3
+     },
+     {
+      "t": "2026-12-17T21:00:00Z",
+      "v": 5.38
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-17T21:10:26Z"
+  "updatedAt": "2026-12-18T08:10:23Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T08:05:00Z",
+   "sentiment": "bajista",
+   "source": "El Español / Estrategias de Inversión",
+   "summary": "El selectivo cede tras recuperar el jueves los 18.800 puntos, lastrado por ArcelorMittal, mientras Indra destaca al alza; el vencimiento de derivados puede aumentar la volatilidad.",
+   "title": "El Ibex 35 abre con una caída del 0,17 % hasta 18.806 puntos en la última hora bruja del año",
+   "url": "https://www.elespanol.com/invertia/mercados/20261218/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744499354_10.html",
+   "id": "n20261218-ibex-abre-18806-hora-bruja"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T07:00:00Z",
+   "sentiment": "alcista",
+   "source": "FXStreet / Reuters",
+   "summary": "Los analistas esperaban un retroceso de entre el 0,2 % y el 0,3 %; en tasa anual crecen un 2,7 %. El Black Friday infló el dato y en tres meses el avance es solo del 0,1 %.",
+   "title": "Las ventas minoristas británicas suben un 0,3 % en noviembre, frente a la caída prevista",
+   "url": "https://www.fxstreet.com/news/united-kingdom-retail-sales-surprisingly-rises-03-mom-in-november-202612180702",
+   "id": "n20261218-ventas-minoristas-reino-unido-03"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T06:30:00Z",
+   "sentiment": "alcista",
+   "source": "CNBC / Economy Middle East",
+   "summary": "El índice japonés cierra en 60.482 puntos siguiendo el rebote de Wall Street, aunque la caída de Micron enfría el impulso de los chips en Asia; el Kospi también avanza.",
+   "title": "El Nikkei sube un 1,2 % y recupera los 60.000 puntos tras la subida del Banco de Japón",
+   "url": "https://economymiddleeast.com/news/stock-market-today-japans-nikkei-south-koreas-kospi-rise-as-micron-earnings-temper-tech-rally-yen-steadies-after-boj-hike/",
+   "id": "n20261218-nikkei-recupera-60000"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-18T06:00:00Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Pese a batir previsiones y prever unos ingresos de unos 68.000 millones para el próximo trimestre, la acción se hunde por dudas sobre el ciclo de la memoria. Los futuros del Nasdaq 100 caen un 0,86 % y los del S&P 500 un 0,42 % en el día del último vencimiento trimestral de derivados del año.",
+   "title": "Micron cae más de un 7 % tras sus resultados y arrastra a los futuros del Nasdaq",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "id": "n20261218-micron-cae-futuros-nasdaq"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-12-18T03:30:00Z",
+   "sentiment": "neutral",
+   "source": "Infobae / Reuters",
+   "summary": "La subida de 25 pb, aprobada por 7 votos a 2 y efectiva el 21 de diciembre, es la tercera en menos de un año; el banco promete más alzas si la economía y los precios lo justifican. El yen apenas reacciona y sigue en torno a 161 por dólar.",
+   "title": "El Banco de Japón sube los tipos al 1,5 %, su nivel más alto desde 1995",
+   "url": "https://www.infobae.com/america/mundo/2026/12/18/el-banco-de-japon-subio-las-tasas-de-interes-al-15-por-el-avance-de-la-inflacion-y-la-caida-del-yen/",
+   "id": "n20261218-boj-sube-tipos-15"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T21:40:00Z",
+   "sentiment": "alcista",
+   "source": "Yahoo Finance",
+   "summary": "El Nasdaq termina en 24.420,18 puntos y el Dow Jones en 48.973,79 (+2,21 %, más de 1.000 puntos); es la mayor subida del S&P 500 desde el 23 de noviembre. Nvidia cierra con un alza del 11,75 % y AMD del 11,6 %.",
+   "title": "Cierre oficial: el S&P 500 sube un 3,19 % hasta 7.196,60 y el Nasdaq un 4,14 %",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+   "id": "n20261218-wall-street-cierre-oficial-sp500-319"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T21:30:00Z",
+   "sentiment": "bajista",
+   "source": "Pomegra / CNBC",
+   "summary": "La compañía facturó 11.020 millones de dólares en su segundo trimestre fiscal, por debajo de los 11.100 millones esperados, y ganó 0,37 $ por acción frente a 0,38 $ previstos. Mantiene su previsión anual y la acción cede en torno a un 2 % fuera de hora.",
+   "title": "Nike decepciona: sus ingresos caen un 11 % y las ventas en China se hunden un 29 %",
+   "url": "https://pomegra.io/news/nike-q2-2027-revenue-falls-11-as-china-sales-plunge-29",
+   "id": "n20261218-nike-ingresos-caen-11-china"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -2779,6 +2881,17 @@
    "title": "El Nasdaq se dispara un 4 % y el S&P 500 sube un 3 % en el mejor día de Wall Street en semanas",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
    "id": "n20261217-nasdaq-sube-4-mejor-dia"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T21:00:00Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "La rentabilidad del bono a 30 años sube 8 pb y la del 10 años 9 pb, hasta el 4,99 %, por segundo día consecutivo, con la recuperación de la bolsa y la subida del petróleo.",
+   "title": "Los bonos de EE. UU. vuelven a caer: el 30 años sube al 5,38 % y el 10 años roza el 5 %",
+   "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+   "id": "n20261218-bono-30-anos-538"
   },
   {
    "category": "empresas",
@@ -2834,6 +2947,17 @@
    "title": "Micron publica hoy resultados: se esperan ingresos de unos 62.200 millones de dólares",
    "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
    "id": "n20261217-micron-resultados-hoy-62200"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-17T16:50:00Z",
+   "sentiment": "alcista",
+   "source": "MarketScreener / OANDA TMS",
+   "summary": "El rebote de las tecnológicas compensa la subida de tipos del BCE; el Stoxx 600 también rompe su racha negativa.",
+   "title": "El Euro Stoxx 50 sube un 1,72 % hasta 6.051 puntos y Europa corta cinco sesiones de caídas",
+   "url": "https://es.marketscreener.com/noticias/los-ndices-burs-tiles-europeos-suben-ante-la-prolongaci-n-del-repunte-tecnol-gico-market-talk-ce7851d9dd88f026",
+   "id": "n20261218-eurostoxx-sube-172-6051"
   },
   {
    "category": "mercados",
@@ -4286,105 +4410,6 @@
    "title": "Broadcom, la única gran tecnológica que sube (+3 %) en plena venta masiva de IA",
    "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
    "id": "n20261210-broadcom-unica-tecnologica-alza"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T18:52:00Z",
-   "sentiment": "bajista",
-   "source": "TMGM / TradingNews",
-   "summary": "Según TMGM, el metal cae más de un 3 % desde los máximos posteriores a la Fed; otras fuentes lo sitúan entre 3.735 y 3.770 $ a media sesión.",
-   "title": "El oro se desploma hasta 3.719 $ por la aversión al riesgo y el avance del dólar",
-   "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852",
-   "id": "n20261210-oro-3719-dolar"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T18:10:30Z",
-   "sentiment": "bajista",
-   "source": "XTB",
-   "summary": "Según XTB, el S&P 500 y el Nasdaq 100 ceden en torno a un 1,7 % por Nscale y Nvidia, mientras la CME FedWatch pasa del 76 % al 80 % tras el IPC; el gas natural se dispara por previsiones de frío.",
-   "title": "El mercado mantiene un 80 % de probabilidad de subida en enero; el gas natural de EE. UU. sube un 8 %",
-   "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-market-still-expects-a-january-rate-hike-nscale-and-nvidia-pull-indices-lower-10-12-2026",
-   "id": "n20261210-xtb-gas-natural-8-fedwatch"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T17:31:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "La aversión al riesgo en Wall Street y el tono duro de la Fed impulsan al billete verde; el oro se aleja de los 3.800 $ y retrocede hacia la zona de 3.700–3.760 $.",
-   "title": "El índice dólar sube hasta 105,36, máximo de 21 meses, y la libra se desploma",
-   "url": "https://fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731",
-   "id": "n20261210-dolar-105-maximo-21-meses"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T17:00:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC / AP",
-   "summary": "La venta se intensifica a media sesión por los temores sobre la financiación de la infraestructura de IA tras la pausa de Nscale y por la previsión de la Fed de dos subidas más en 2027.",
-   "title": "El Dow llega a caer 1.200 puntos (−2,4 %) y el S&P 500 y el Nasdaq ceden un 2 % por la IA y los tipos",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-   "id": "n20261210-dow-cae-1200-ia-tipos"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:50:00Z",
-   "sentiment": "bajista",
-   "source": "MLQ.ai",
-   "summary": "La tecnología lidera las pérdidas en Europa ante las dudas sobre la financiación de la IA y la perspectiva de más subidas de tipos en 2027.",
-   "title": "El Stoxx 600 pierde un 1,24 % hasta 647,87 puntos; SAP cae y NCC se desploma un 25 %",
-   "url": "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
-   "id": "n20261210-stoxx600-sap-ncc"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T16:45:00Z",
-   "sentiment": "bajista",
-   "source": "ad-hoc-news / SquawkNews",
-   "summary": "El temor a más subidas de tipos tras la Fed y el dato de inflación de EE. UU. hunden a las bolsas europeas; el DAX termina en 25.605 puntos, el CAC 40 cae un 1,37 % y el FTSE 100 un 0,92 %.",
-   "title": "Europa cierra con fuertes caídas: el Euro Stoxx 50 cede un 1,44 % hasta 6.120,96 puntos y el DAX un 1,43 %",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-closes-1-43-prozent-lower-at-25-605-05-as-rate-fears-bite/70663815",
-   "id": "n20261210-eurostoxx-cierre-6121-dax"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-10T16:40:00Z",
-   "sentiment": "bajista",
-   "source": "Bolsamanía / Estrategias de Inversión",
-   "summary": "El selectivo pierde los 19.300 puntos tras el IPC de EE. UU. y la subida de tipos de la Fed, lastrado por Amadeus y ArcelorMittal y por la aversión al riesgo que provoca la pausa del proyecto de Nscale.",
-   "title": "El Ibex 35 cierra con una caída del 1,15 %, hasta los 19.242,7 puntos, su nivel más bajo de diciembre",
-   "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-caidas-del-115-hasta-1924270-puntos--24438244.html",
-   "id": "n20261210-ibex-cierre-19242-minimo-diciembre"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:30:00Z",
-   "sentiment": "mixto",
-   "source": "MLQ.ai / CNBC",
-   "summary": "Tras la pausa de Nscale en Virginia Occidental y la advertencia de Nvidia sobre la financiación de sus socios, UBS Wealth Management cree que el problema es de ritmo y no estructural; Nebius cae un 5,9 % y CoreWeave un 2,7 %.",
-   "title": "UBS ve riesgo de «indigestión» en la inversión en IA, pero de calendario y no de demanda",
-   "url": "https://mlq.ai/news/dow-drops-1060-points-as-ai-buildout-and-rate-worries-deepen-sell-off/",
-   "id": "n20261210-ubs-capex-ia-calendario"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-10T16:12:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC / Reuters",
-   "summary": "Caterpillar iba a suministrar energía al campus de Nscale en Virginia Occidental, cuya financiación no está cerrada; CoreWeave cae un 3 % y Nebius un 7 %, según CNBC. Nscale espera la financiación en el primer trimestre de 2027.",
-   "title": "Caterpillar se desploma cerca de un 6 % y lidera las caídas del Dow; CoreWeave y Nebius también se hunden",
-   "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-drops-766-points-s-p-500-falls-0-85-as-nvidia-slides-on",
-   "id": "n20261210-caterpillar-cae-nscale"
   }
  ]
 }
