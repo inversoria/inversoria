@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+4,14 %",
+    "change": "+1,78 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.420,2"
+    "value": "24.855,2"
    },
    {
-    "change": "+3,19 %",
+    "change": "+1,46 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.196,6"
+    "value": "7.301,5"
    },
    {
-    "change": "+2,21 %",
+    "change": "+1,37 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "48.973,8"
+    "value": "49.644,8"
    },
    {
     "change": "+0,88 %",
@@ -79,7 +79,7 @@
     "value": "5,37 %"
    }
   ],
-  "updatedAt": "2026-12-18T17:10:22Z"
+  "updatedAt": "2026-12-18T21:10:23Z"
  },
  "rates": {
   "items": [
@@ -1134,6 +1134,10 @@
      {
       "t": "2026-12-17T21:00:00Z",
       "v": 48973.79
+     },
+     {
+      "t": "2026-12-18T21:00:00Z",
+      "v": 49644.76
      }
     ],
     "unit": ""
@@ -2366,6 +2370,10 @@
      {
       "t": "2026-12-17T21:00:00Z",
       "v": 24420.18
+     },
+     {
+      "t": "2026-12-18T21:00:00Z",
+      "v": 24855.15
      }
     ],
     "unit": ""
@@ -2660,6 +2668,10 @@
      {
       "t": "2026-12-17T21:00:00Z",
       "v": 7196.6
+     },
+     {
+      "t": "2026-12-18T21:00:00Z",
+      "v": 7301.48
      }
     ],
     "unit": ""
@@ -2791,9 +2803,20 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-18T17:10:22Z"
+  "updatedAt": "2026-12-18T21:10:23Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T21:00:00Z",
+   "sentiment": "alcista",
+   "source": "Business Upturn / Yahoo Finance",
+   "summary": "Pese a la caída de Micron tras sus previsiones, el S&P 500 cierra en 7.301,48 puntos, el Nasdaq en 24.855,15 y el Dow Jones en 49.644,76 (+1,37 %) en una jornada de vencimiento récord de derivados; los tres índices acaban la semana en positivo y recortan las pérdidas de diciembre.",
+   "title": "Wall Street encadena tres días de subidas: el Nasdaq gana un 1,78 % y el S&P 500 un 1,46 %",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/",
+   "id": "n20261218-wall-street-cierre-tercer-dia-alzas"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4432,17 +4455,6 @@
    "title": "El Nikkei cierra con una caída del 3,8 %, hasta 57.564,61 puntos, y pierde un 4 % en la semana",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/why-did-japans-stock-market-073442580.html",
    "id": "n20261211-nikkei-cierre-38-57564"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T04:41:00Z",
-   "sentiment": "bajista",
-   "source": "TMGM / FXStreet",
-   "summary": "Tras desplomarse un 3,9 % el jueves hasta 3.682,70 $, su mayor caída diaria desde el 30 de octubre, el oro sigue cediendo en Asia por las apuestas de nuevas subidas de la Fed; FXStreet no descarta que vuelva a probar los 3.425 $.",
-   "title": "El oro pierde los 3.650 $ con el dólar cerca de máximos de 21 meses",
-   "url": "https://www.tmgm.com/eng/analysis/market-news/article/gold-weakens-below-3-650-as-usd-sits-near-21-month-top-on-fed-hike-bets-and-iran-risks-202612110441",
-   "id": "n20261211-oro-pierde-3650-dolar"
   }
  ]
 }
