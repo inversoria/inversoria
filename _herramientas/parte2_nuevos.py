@@ -1082,3 +1082,179 @@ art("cuentas-remuneradas-y-depositos", "Ahorro",
 </ul>
 <p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no corresponden a ninguna oferta concreta. No es una recomendación de ningún producto ni entidad.</p>
 """)
+
+art("hipoteca-fija-o-variable", "Hipotecas",
+ "Hipoteca fija o variable: cómo elegir la que mejor te encaja",
+ "Hipoteca fija, variable o mixta: cómo funciona cada una, cuánto puede cambiar tu cuota con el Euríbor y qué preguntarte antes de elegir. Con ejemplos.",
+ "2026-12-18", 7, """
+<p>Elegir entre una <strong>hipoteca fija o variable</strong> es una de las decisiones financieras más importantes que tomará la mayoría de la gente. Te acompañará 20, 25 o 30 años, y de ella depende cuánto pagarás cada mes y cuánto puede cambiar esa cuota. No hay una respuesta correcta para todo el mundo, pero sí unas cuantas claves para decidir con criterio. Te las explicamos con ejemplos.</p>
+
+<h2>Cómo funciona una hipoteca fija</h2>
+<p>En una hipoteca a <strong>tipo fijo</strong>, el tipo de interés se pacta al firmar y <strong>no cambia durante toda la vida del préstamo</strong>. Pase lo que pase con el Euríbor o con los tipos del BCE, pagarás la misma cuota cada mes.</p>
+<ul>
+  <li><strong>Ventaja:</strong> seguridad total. Sabes desde el primer día cuánto pagarás cada mes y cuánto te costará la hipoteca en total.</li>
+  <li><strong>Inconveniente:</strong> si los tipos bajan, no te beneficias. Además, el banco asume el riesgo de que suban, y eso suele reflejarse en un tipo inicial algo más alto que el de una variable.</li>
+</ul>
+
+<h2>Cómo funciona una hipoteca variable</h2>
+<p>En una hipoteca a <strong>tipo variable</strong>, el interés se compone de dos partes:</p>
+<ul>
+  <li><strong>Un índice de referencia</strong>, casi siempre el <strong>Euríbor a 12 meses</strong>, que cambia con el mercado.</li>
+  <li><strong>Un diferencial</strong> fijo que añade el banco, por ejemplo «Euríbor + 0,70 %».</li>
+</ul>
+<p>Cada 6 o 12 meses, según el contrato, el banco <strong>revisa el tipo</strong> con el Euríbor de ese momento y recalcula la cuota. Si el Euríbor ha subido, pagarás más; si ha bajado, pagarás menos. Explicamos qué es el Euríbor y cómo se calcula en <a href="euribor-hipoteca.html">Euríbor: qué es y cuánto puede cambiar tu hipoteca</a>.</p>
+<p>Es habitual que el primer año tenga un tipo fijo inicial y que las revisiones empiecen después.</p>
+
+<h2>Y la hipoteca mixta</h2>
+<p>La <strong>hipoteca mixta</strong> combina ambas: tiene un <strong>tipo fijo durante los primeros años</strong> (por ejemplo, 5, 10 o 15) y después pasa a ser variable. Es una opción intermedia para quien quiere estabilidad en los primeros años, que suelen ser los más ajustados, sin comprometerse a un tipo fijo durante toda la vida del préstamo.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Con una hipoteca fija <strong>pagas por la tranquilidad</strong>: el riesgo de que suban los tipos lo asume el banco. Con una variable, ese riesgo <strong>lo asumes tú</strong>, a cambio de poder beneficiarte si los tipos bajan.</p>
+</div>
+
+<h2>Un ejemplo con números</h2>
+<p>Imagina una hipoteca de <strong>150.000 euros a 25 años</strong>. Todas las cifras son <strong>ilustrativas</strong>, no ofertas reales ni previsiones del Euríbor.</p>
+<h3>Si fuera a tipo fijo</h3>
+<table>
+  <thead><tr><th>Tipo fijo</th><th>Cuota mensual</th><th>Intereses totales en 25 años</th></tr></thead>
+  <tbody>
+    <tr><td>2,5 %</td><td>672,93 €</td><td>51.877,53 €</td></tr>
+    <tr><td>2,8 %</td><td>695,81 €</td><td>58.743,52 €</td></tr>
+    <tr><td>3,0 %</td><td>711,32 €</td><td>63.395,09 €</td></tr>
+  </tbody>
+</table>
+<h3>Si fuera variable (Euríbor + 0,70 %)</h3>
+<p>Cuota aproximada según el nivel del Euríbor, suponiendo que ese nivel se mantuviera durante todo el préstamo:</p>
+<table>
+  <thead><tr><th>Euríbor</th><th>Tipo total</th><th>Cuota mensual</th><th>Pago anual</th></tr></thead>
+  <tbody>
+    <tr><td>1,5 %</td><td>2,2 %</td><td>650,49 €</td><td>7.805,85 €</td></tr>
+    <tr><td>2,0 %</td><td>2,7 %</td><td>688,13 €</td><td>8.257,60 €</td></tr>
+    <tr><td>3,0 %</td><td>3,7 %</td><td>767,12 €</td><td>9.205,45 €</td></tr>
+    <tr><td>4,0 %</td><td>4,7 %</td><td>850,87 €</td><td>10.210,41 €</td></tr>
+  </tbody>
+</table>
+<p>Fíjate en el rango: entre el escenario más bajo y el más alto hay unos <strong>200 euros al mes</strong> de diferencia, más de 2.400 euros al año. La pregunta clave no es solo cuánto pagarías hoy, sino <strong>si podrías asumir la cuota en el peor escenario razonable</strong>. Puedes seguir cada mes el dato del Euríbor y las decisiones del BCE en las <a href="../#noticias">noticias de la portada</a>.</p>
+
+<h2>Qué preguntas hacerte antes de elegir</h2>
+<h3>1. ¿Cuánto margen tiene tu presupuesto?</h3>
+<p>Si una subida de 150 o 200 euros en la cuota te pondría en apuros, la seguridad de un tipo fijo tiene mucho valor. Si tienes un buen margen y un <a href="fondo-de-emergencia.html">fondo de emergencia</a> sólido, puedes soportar mejor las oscilaciones.</p>
+<h3>2. ¿Cuánto vas a tardar en pagarla?</h3>
+<p>Cuanto más largo es el plazo, más incertidumbre hay sobre los tipos futuros. En plazos cortos, o si piensas amortizar anticipadamente, la diferencia entre fija y variable se reduce.</p>
+<h3>3. ¿Cómo están los tipos ahora?</h3>
+<p>Nadie sabe qué hará el Euríbor en 10 o 20 años. Lo que sí puedes comparar es <strong>la diferencia entre el tipo fijo y el variable que te ofrecen hoy</strong>. Si es pequeña, la fija sale relativamente «barata» como seguro; si es grande, la variable parte con ventaja, pero asumes el riesgo de subidas. Repasamos qué mueve los tipos en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>.</p>
+<h3>4. ¿Cómo duermes con la incertidumbre?</h3>
+<p>No es un factor menor. Hay personas que prefieren pagar algo más a cambio de no mirar el Euríbor nunca más.</p>
+
+<h2>Otros puntos que conviene comparar</h2>
+<ul>
+  <li><strong>TAE de la hipoteca:</strong> incluye intereses y algunos gastos, y permite comparar ofertas. En las variables, la TAE se calcula con hipótesis sobre el índice, así que tómala como orientación.</li>
+  <li><strong>Bonificaciones:</strong> muchas hipotecas bajan el tipo si contratas nómina, seguros u otros productos. Calcula el coste de esos productos para saber si compensa.</li>
+  <li><strong>Comisiones por amortización anticipada</strong> y por cambio de tipo: la ley fija unos límites máximos, distintos para hipotecas fijas y variables.</li>
+  <li><strong>Posibilidad de cambiar después:</strong> con la subrogación o la novación se puede pasar de variable a fija (o al revés), aunque depende de lo que acepte el banco y puede tener costes.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es más barato, una hipoteca fija o una variable?</h3>
+<p>Depende de lo que haga el Euríbor durante toda la vida del préstamo, y eso no se puede saber de antemano. La variable puede salir más barata si los tipos se mantienen bajos, y más cara si suben. La fija te da certeza a cambio de renunciar a posibles bajadas.</p>
+<h3>¿Cada cuánto se revisa una hipoteca variable?</h3>
+<p>Normalmente cada 6 o cada 12 meses, según lo que diga el contrato. En cada revisión se toma el Euríbor publicado en una fecha concreta y se le suma el diferencial.</p>
+<h3>¿Puedo cambiar mi hipoteca variable a fija?</h3>
+<p>Sí, negociando con tu banco una novación o llevándola a otra entidad mediante subrogación. Antes conviene comparar costes, comisiones y el nuevo tipo que te ofrecen.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>La hipoteca fija mantiene la misma cuota toda la vida del préstamo; la variable cambia con el Euríbor.</li>
+  <li>La mixta combina unos años a tipo fijo con un periodo posterior variable.</li>
+  <li>Con la fija pagas por la tranquilidad; con la variable asumes el riesgo de subidas.</li>
+  <li>Comprueba si podrías pagar la cuota en un escenario de tipos altos.</li>
+  <li>Compara TAE, bonificaciones, comisiones y la diferencia entre tipo fijo y variable.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos y no corresponden a ninguna oferta ni previsión. No es una recomendación de ningún producto ni entidad.</p>
+""")
+
+art("que-son-los-dividendos", "Bolsa",
+ "Qué son los dividendos y cómo se cobran: fechas e impuestos",
+ "Qué son los dividendos, por qué se reparten, qué fechas importan para cobrarlos, cómo tributan en España y qué es la rentabilidad por dividendo.",
+ "2026-12-18", 6, """
+<p>Una de las formas de ganar dinero con las acciones, además de que suban de precio, son los <strong>dividendos</strong>: el dinero que algunas empresas reparten entre sus accionistas. Para mucha gente son la parte más tangible de invertir en bolsa. Te explicamos qué son, cuándo se cobran, cómo tributan y algunos errores habituales al interpretarlos.</p>
+
+<h2>Qué es un dividendo</h2>
+<p>Un dividendo es <strong>una parte de los beneficios de una empresa que se reparte entre sus accionistas</strong>. Si tienes acciones de una compañía que paga dividendo, recibes una cantidad por cada acción que posees.</p>
+<p>No todas las empresas reparten dividendos. Cuando una empresa gana dinero, puede hacer varias cosas con él:</p>
+<ul>
+  <li><strong>Reinvertirlo</strong> en el propio negocio para crecer (nuevas fábricas, tecnología, compras de otras empresas).</li>
+  <li><strong>Reducir su deuda.</strong></li>
+  <li><strong>Recomprar sus propias acciones.</strong></li>
+  <li><strong>Repartir dividendos</strong> a sus accionistas.</li>
+</ul>
+<p>Las empresas maduras y estables, como muchas eléctricas, bancos o empresas de consumo, suelen repartir dividendos con regularidad. Las empresas en fuerte crecimiento a menudo prefieren reinvertir todo su beneficio.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>El dividendo <strong>no es dinero extra que aparece de la nada</strong>: es una parte del valor de la empresa que pasa de la caja de la compañía a tu bolsillo. Por eso, el día que se descuenta, el precio de la acción suele bajar aproximadamente en esa cantidad.</p>
+</div>
+
+<h2>Las fechas que importan</h2>
+<p>Para saber si cobrarás un dividendo hay que fijarse en varias fechas:</p>
+<ol>
+  <li><strong>Fecha de anuncio:</strong> la empresa comunica el importe del dividendo y su calendario.</li>
+  <li><strong>Último día de cotización con derecho:</strong> si tienes las acciones al cierre de ese día, cobrarás el dividendo.</li>
+  <li><strong>Fecha ex-dividendo (<em>ex-date</em>):</strong> desde ese día, quien compra la acción ya no tiene derecho a ese dividendo. El precio se ajusta a la baja.</li>
+  <li><strong>Fecha de registro:</strong> el día en que se comprueba quiénes son los accionistas con derecho a cobrar.</li>
+  <li><strong>Fecha de pago:</strong> el día en que el dinero llega a tu cuenta.</li>
+</ol>
+<p>La regla práctica: tienes que <strong>tener las acciones antes de la fecha ex-dividendo</strong>. Si las compras ese mismo día o después, no cobrarás ese pago.</p>
+
+<h3>Por qué baja el precio el día ex-dividendo</h3>
+<p>Un <strong>ejemplo ilustrativo</strong>: una acción cotiza a 20 euros y la empresa paga un dividendo de 0,50 euros. El día ex-dividendo, la acción tenderá a abrir cerca de 19,50 euros, porque la empresa tiene 0,50 euros menos en caja por acción. Por eso <strong>comprar justo antes del dividendo para «cobrarlo gratis» no funciona</strong>: lo que recibes en dividendo lo pierdes en precio, y además pagas impuestos por él.</p>
+
+<h2>Cuánto se cobra: un ejemplo con impuestos</h2>
+<p>Supón que tienes 1.000 acciones de una empresa española que paga un dividendo de 0,50 euros brutos por acción (cifras <strong>ilustrativas</strong>):</p>
+<table>
+  <thead><tr><th>Concepto</th><th>Importe</th></tr></thead>
+  <tbody>
+    <tr><td>Dividendo bruto (1.000 × 0,50 €)</td><td>500,00 €</td></tr>
+    <tr><td>Retención del 19 %</td><td>−95,00 €</td></tr>
+    <tr><td>Dividendo neto que llega a tu cuenta</td><td>405,00 €</td></tr>
+  </tbody>
+</table>
+<p>En España, los dividendos son <strong>rendimientos del capital mobiliario</strong>. Se aplica una retención del 19 % en el momento del pago y luego se integran en la base del ahorro del IRPF, cuyos tipos empiezan en el 19 % y suben por tramos para importes mayores. Es el mismo tratamiento que tienen los intereses de los depósitos, que explicamos en <a href="cuentas-remuneradas-y-depositos.html">cuentas remuneradas y depósitos</a>.</p>
+<h3>Dividendos de empresas extranjeras</h3>
+<p>Si la empresa es de otro país, normalmente ese país <strong>retiene primero</strong> una parte en origen y después se aplica la retención española. Esa doble retención se puede compensar en parte en la declaración de la renta mediante la <strong>deducción por doble imposición internacional</strong>, con ciertos límites. Para recuperar el exceso retenido en origen a veces hay que hacer trámites con el país de la empresa.</p>
+
+<h2>Rentabilidad por dividendo</h2>
+<p>La <strong>rentabilidad por dividendo</strong> indica qué porcentaje del precio de la acción se reparte en dividendos en un año. Se calcula así:</p>
+<p><strong>Rentabilidad por dividendo = dividendo anual por acción / precio de la acción</strong></p>
+<p>En el ejemplo anterior, 0,50 euros sobre un precio de 20 euros equivalen a un <strong>2,5 %</strong>.</p>
+<p>Ojo con las rentabilidades muy altas: a veces no significan que la empresa sea generosa, sino que <strong>su precio ha caído mucho</strong> porque el mercado duda de que pueda seguir pagando ese dividendo. Un dividendo nunca está garantizado: la empresa puede reducirlo o suprimirlo si sus beneficios empeoran.</p>
+
+<h2>Otras formas de dividendo</h2>
+<ul>
+  <li><strong>Dividendo a cuenta y complementario:</strong> muchas empresas reparten un pago anticipado durante el año y otro al aprobar las cuentas.</li>
+  <li><strong>Dividendo flexible o <em>scrip</em>:</strong> el accionista elige entre cobrar en efectivo o recibir acciones nuevas. Su tratamiento fiscal es distinto según la opción elegida.</li>
+  <li><strong>Prima de emisión o devolución de capital:</strong> parece un dividendo, pero fiscalmente se trata de otra forma, porque reduce el coste de tus acciones.</li>
+</ul>
+
+<h2>Dividendos y fondos</h2>
+<p>Si inviertes a través de fondos o <a href="que-es-un-etf.html">ETF</a>, los dividendos de las empresas los cobra el fondo. En los de <strong>acumulación</strong> se reinvierten dentro y no tributas hasta que vendes; en los de <strong>distribución</strong> te los pagan y tributan cada año. Reinvertir los dividendos durante años es uno de los motores del <a href="interes-compuesto.html">interés compuesto</a>: por eso los índices «con dividendos», como el <a href="que-es-el-ibex-35.html">Ibex 35 con dividendos</a>, se separan tanto del índice normal a largo plazo.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Hay que pedir el dividendo para cobrarlo?</h3>
+<p>No. Si tienes las acciones antes de la fecha ex-dividendo, la entidad donde las tienes depositadas te abona el importe neto automáticamente en la fecha de pago.</p>
+<h3>¿Es mejor una empresa que paga dividendos que una que no?</h3>
+<p>No necesariamente. Lo que importa es la rentabilidad total: dividendos más evolución del precio. Una empresa que reinvierte bien sus beneficios puede crear tanto o más valor que otra que los reparte.</p>
+<h3>¿Puede una empresa dejar de pagar dividendos?</h3>
+<p>Sí. El dividendo lo decide la empresa cada año en función de sus beneficios y de sus planes. En crisis económicas es frecuente que muchas compañías lo reduzcan o lo suspendan.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>El dividendo es la parte del beneficio que una empresa reparte entre sus accionistas.</li>
+  <li>Para cobrarlo hay que tener las acciones antes de la fecha ex-dividendo.</li>
+  <li>Ese día el precio de la acción suele bajar aproximadamente en el importe del dividendo.</li>
+  <li>En España tiene una retención del 19 % y tributa en la base del ahorro.</li>
+  <li>Una rentabilidad por dividendo muy alta puede ser una señal de alarma, no una ganga.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de compra ni de venta de ningún valor.</p>
+""")

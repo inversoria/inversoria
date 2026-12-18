@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "que-son-los-dividendos",
+   "cat": "Bolsa",
+   "title": "Qué son los dividendos y cómo se cobran: fechas e impuestos",
+   "desc": "Qué son los dividendos, por qué se reparten, qué fechas importan para cobrarlos, cómo tributan en España y qué es la rentabilidad por dividendo.",
+   "date": "2026-12-18",
+   "minutes": 6
+  },
+  {
+   "slug": "hipoteca-fija-o-variable",
+   "cat": "Hipotecas",
+   "title": "Hipoteca fija o variable: cómo elegir la que mejor te encaja",
+   "desc": "Hipoteca fija, variable o mixta: cómo funciona cada una, cuánto puede cambiar tu cuota con el Euríbor y qué preguntarte antes de elegir. Con ejemplos.",
+   "date": "2026-12-18",
+   "minutes": 7
+  },
+  {
    "slug": "cuentas-remuneradas-y-depositos",
    "cat": "Ahorro",
    "title": "Cuentas remuneradas y depósitos: cómo funcionan y diferencias",
