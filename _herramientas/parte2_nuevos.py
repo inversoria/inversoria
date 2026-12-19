@@ -1258,3 +1258,160 @@ art("que-son-los-dividendos", "Bolsa",
 </ul>
 <p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de compra ni de venta de ningún valor.</p>
 """)
+
+art("que-es-la-prima-de-riesgo", "Cómo leer el mercado",
+ "Prima de riesgo: qué es, cómo se calcula y por qué importa",
+ "Qué es la prima de riesgo, cómo se calcula frente al bono alemán, qué son los puntos básicos, por qué se mueve y cómo afecta a la economía y al bolsillo.",
+ "2026-12-19", 6, """
+<p>Durante la crisis del euro, la <strong>prima de riesgo</strong> abría los telediarios casi a diario. Hoy aparece menos en los titulares, pero sigue siendo uno de los indicadores más vigilados de la economía española. Te explicamos qué es, cómo se calcula y por qué un número aparentemente técnico puede acabar afectando a tu hipoteca o a los presupuestos del Estado.</p>
+
+<h2>Qué es la prima de riesgo</h2>
+<p>La prima de riesgo es <strong>la diferencia entre lo que paga un país por endeudarse y lo que paga otro país que se toma como referencia</strong> por considerarse muy seguro.</p>
+<p>En el caso de España, se calcula normalmente comparando la rentabilidad del <strong>bono español a 10 años</strong> con la del <strong>bono alemán al mismo plazo</strong>. Alemania se usa como referencia en la zona euro porque se considera uno de los emisores más solventes.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>La prima de riesgo mide <strong>cuánto más interés exigen los inversores para prestar dinero a España</strong> en lugar de a Alemania. Cuanto más alta, más desconfianza percibe el mercado.</p>
+</div>
+
+<h2>Cómo se calcula</h2>
+<p>El cálculo es una simple resta:</p>
+<p><strong>Prima de riesgo = rentabilidad del bono español a 10 años − rentabilidad del bono alemán a 10 años</strong></p>
+<p>El resultado se expresa en <strong>puntos básicos</strong>. Un punto básico es una centésima de punto porcentual: 100 puntos básicos equivalen a un 1 %.</p>
+<h3>Ejemplo</h3>
+<p>Con cifras <strong>ilustrativas</strong>: si el bono español a 10 años ofrece un 3,2 % y el alemán un 2,6 %, la diferencia es de 0,6 puntos porcentuales, es decir, <strong>60 puntos básicos</strong>.</p>
+<p>La prima cambia cada día con los precios de los bonos en el mercado. Si te interesa el dato actualizado, puedes consultarlo en fuentes como el Banco de España o en los datos de mercado que publican los medios económicos.</p>
+
+<h2>Por qué sube o baja</h2>
+<p>La rentabilidad que exige el mercado a un bono depende de lo seguro que se perciba el emisor. La prima de riesgo de España tiende a <strong>subir</strong> cuando:</p>
+<ul>
+  <li>Aumentan la <strong>deuda pública</strong> o el <strong>déficit</strong> y crecen las dudas sobre la capacidad de pago.</li>
+  <li>La economía se debilita frente a la de Alemania.</li>
+  <li>Hay <strong>inestabilidad política</strong> o incertidumbre sobre las reformas.</li>
+  <li>Las agencias de calificación <strong>rebajan la nota</strong> de la deuda española.</li>
+  <li>En momentos de pánico, los inversores huyen hacia los activos que consideran más seguros, como el bono alemán.</li>
+</ul>
+<p>Y tiende a <strong>bajar</strong> cuando mejora la confianza: crecimiento económico, cuentas públicas más saneadas, mejoras de calificación o el respaldo del Banco Central Europeo.</p>
+
+<h2>Un poco de historia</h2>
+<p>Antes de la crisis financiera, la prima de riesgo española era muy baja, a menudo de pocos puntos básicos: el mercado trataba la deuda española casi igual que la alemana. Con la crisis de deuda europea, se disparó y llegó a <strong>superar los 600 puntos básicos en el verano de 2012</strong>. España tenía que pagar más de seis puntos porcentuales por encima de Alemania para financiarse.</p>
+<p>La situación empezó a calmarse cuando el BCE dejó claro que haría lo necesario para sostener el euro. Desde entonces, la prima ha tenido altibajos, pero muy lejos de aquellos niveles.</p>
+
+<h2>Cómo afecta a la economía y a tu bolsillo</h2>
+<h3>Al Estado</h3>
+<p>Una prima alta significa que <strong>el Estado paga más intereses</strong> por su deuda. En un <strong>ejemplo ilustrativo</strong>, si un país tuviera que refinanciar 100.000 millones de euros pagando un punto porcentual más, serían <strong>1.000 millones de euros más al año</strong> en intereses: dinero que no se dedica a otras partidas como sanidad, educación o infraestructuras.</p>
+<h3>A las empresas y los bancos</h3>
+<p>El bono del Estado actúa como suelo para el coste de financiación de todo el país. Si el Estado paga más, las empresas y los bancos españoles también suelen tener que pagar más por endeudarse, y eso puede acabar trasladándose al crédito.</p>
+<h3>A las familias</h3>
+<p>Una prima de riesgo alta puede encarecer el crédito a particulares, como los préstamos y las nuevas hipotecas, y suele ir acompañada de un clima económico peor. Ten en cuenta que el <a href="euribor-hipoteca.html">Euríbor</a>, que marca la mayoría de hipotecas variables, depende sobre todo de los tipos del BCE y no directamente de la prima. Explicamos esa relación en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>.</p>
+<h3>A los ahorradores</h3>
+<p>Para quien compra deuda pública española, como las <a href="letras-del-tesoro.html">Letras del Tesoro</a> o los bonos, una rentabilidad más alta puede parecer atractiva, pero suele reflejar un riesgo mayor. En la <a href="renta-fija-y-renta-variable.html">renta fija</a>, más rentabilidad casi siempre significa más riesgo.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Por qué se compara con Alemania?</h3>
+<p>Porque es la mayor economía de la zona euro y su deuda se considera de las más seguras. Al compartir la misma moneda, la diferencia de rentabilidad refleja sobre todo la distinta percepción de riesgo de cada país, no el riesgo de divisa.</p>
+<h3>¿Puede la prima de riesgo ser negativa?</h3>
+<p>Sí, si un país se financia más barato que Alemania. En la zona euro es poco habitual, pero ha ocurrido de forma puntual con algunos países frente a otros.</p>
+<h3>¿Tienen prima de riesgo otros países?</h3>
+<p>Sí. Cada país puede medirse frente a una referencia. Dentro de la zona euro, es habitual ver la prima de Italia, Portugal, Grecia o Francia comparada también con el bono alemán.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>La prima de riesgo es la diferencia entre el interés del bono español a 10 años y el del alemán.</li>
+  <li>Se expresa en puntos básicos: 100 puntos básicos son un 1 %.</li>
+  <li>Sube cuando el mercado desconfía de la solvencia o la estabilidad de un país.</li>
+  <li>Una prima alta encarece la deuda del Estado y puede trasladarse a empresas y familias.</li>
+  <li>En 2012 superó los 600 puntos básicos; desde entonces se ha mantenido muy lejos de esos niveles.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos. No es una recomendación de inversión.</p>
+""")
+
+art("mercado-alcista-y-bajista", "Bolsa",
+ "Mercado alcista y bajista: qué significan y cómo reconocerlos",
+ "Qué es un mercado alcista y un mercado bajista, qué es una corrección, cuánto suelen durar, por qué cuesta tanto recuperar una caída y cómo afrontarlos.",
+ "2026-12-19", 6, """
+<p>En las noticias de bolsa se repiten dos expresiones: <strong>mercado alcista</strong> y <strong>mercado bajista</strong>. En inglés se habla de <em>bull market</em> y <em>bear market</em>, «mercado del toro» y «mercado del oso». Te explicamos qué significan, cómo se miden, en qué se diferencian de una simple corrección y qué conviene tener en cuenta como inversor.</p>
+
+<h2>Qué es un mercado alcista</h2>
+<p>Un mercado alcista es un periodo en el que <strong>los precios suben de forma sostenida</strong>. Suele asociarse a una economía que crece, empresas que ganan más dinero y un ambiente de optimismo entre los inversores.</p>
+<p>Una definición muy extendida considera que comienza un mercado alcista cuando un índice <strong>sube un 20 % o más desde su último mínimo</strong>. Durante esa etapa sigue habiendo días y semanas de caídas, pero la tendencia general es al alza.</p>
+
+<h2>Qué es un mercado bajista</h2>
+<p>Un mercado bajista es lo contrario: un periodo en el que <strong>los precios caen de forma prolongada</strong>. Se suele hablar de mercado bajista cuando un índice <strong>cae un 20 % o más desde su máximo</strong>. Normalmente va unido a pesimismo, beneficios empresariales en retroceso y, a veces, a una recesión económica.</p>
+
+<h3>De dónde vienen el toro y el oso</h3>
+<p>La explicación más repetida es visual: el toro ataca levantando los cuernos de abajo arriba, como un mercado que sube; el oso golpea con las zarpas de arriba abajo, como un mercado que cae. Es una imagen fácil de recordar, aunque su origen histórico exacto no está del todo claro.</p>
+
+<div class="box">
+  <div class="kicker">La idea clave</div>
+  <p>Alcista y bajista describen la <strong>tendencia de fondo</strong>, no lo que pasa un día concreto. Un mercado alcista tiene días malos, y un mercado bajista tiene días buenos.</p>
+</div>
+
+<h2>Corrección, mercado bajista y crac: no es lo mismo</h2>
+<table>
+  <thead><tr><th>Término</th><th>Qué significa normalmente</th></tr></thead>
+  <tbody>
+    <tr><td>Corrección</td><td>Caída de entre el 10 % y el 20 % desde un máximo</td></tr>
+    <tr><td>Mercado bajista</td><td>Caída del 20 % o más desde un máximo</td></tr>
+    <tr><td>Crac o desplome</td><td>Caída muy brusca en pocos días o sesiones</td></tr>
+    <tr><td>Rebote</td><td>Subida temporal dentro de una tendencia bajista</td></tr>
+  </tbody>
+</table>
+<p>Estas cifras son convenciones que usan medios y analistas, no reglas oficiales. Sirven para poner nombre a los movimientos, no para predecir lo que vendrá después.</p>
+
+<h2>Por qué cuesta tanto recuperar una caída</h2>
+<p>Este es uno de los conceptos más importantes y menos intuitivos. Si una inversión cae un porcentaje, para volver al punto de partida necesita subir <strong>un porcentaje mayor</strong>:</p>
+<table>
+  <thead><tr><th>Caída</th><th>Subida necesaria para recuperar</th></tr></thead>
+  <tbody>
+    <tr><td>−10 %</td><td>+11,1 %</td></tr>
+    <tr><td>−20 %</td><td>+25,0 %</td></tr>
+    <tr><td>−30 %</td><td>+42,9 %</td></tr>
+    <tr><td>−50 %</td><td>+100,0 %</td></tr>
+  </tbody>
+</table>
+<p>Un <strong>ejemplo ilustrativo</strong>: 10.000 euros que caen un 20 % se quedan en 8.000 euros. Para volver a 10.000, esos 8.000 tienen que subir un 25 %. Por eso las caídas grandes pueden tardar años en recuperarse, y por eso tiene tanto sentido la <a href="diversificacion.html">diversificación</a>: amortigua la profundidad de las caídas.</p>
+
+<h2>Algunos ejemplos históricos</h2>
+<ul>
+  <li><strong>Crisis financiera de 2008:</strong> las principales bolsas del mundo sufrieron uno de los mercados bajistas más profundos de las últimas décadas, con caídas de más del 50 % en algunos índices.</li>
+  <li><strong>Pandemia de 2020:</strong> el <a href="que-es-el-sp-500.html">S&amp;P 500</a> cayó más de un 30 % en apenas unas semanas, uno de los mercados bajistas más rápidos de su historia, y recuperó sus máximos en pocos meses.</li>
+  <li><strong>2022:</strong> la subida de tipos de interés para frenar la inflación provocó fuertes caídas tanto en bolsa como en bonos. Lo explicamos en <a href="subida-de-tipos.html">qué pasa cuando un banco central sube los tipos</a>.</li>
+</ul>
+<p>Cada episodio fue distinto en duración y profundidad. Que en el pasado los mercados se hayan recuperado no garantiza que vaya a ocurrir igual en el futuro.</p>
+
+<h2>Qué suele mover a cada tipo de mercado</h2>
+<ul>
+  <li><strong>Economía:</strong> crecimiento y empleo empujan al alza; una recesión suele traer caídas.</li>
+  <li><strong>Beneficios empresariales:</strong> a medio plazo, la bolsa tiende a seguir los beneficios de las empresas.</li>
+  <li><strong>Tipos de interés:</strong> tipos bajos suelen favorecer la bolsa; subidas fuertes la presionan.</li>
+  <li><strong>Sentimiento:</strong> el miedo y la euforia amplifican los movimientos en ambas direcciones.</li>
+</ul>
+<p>Puedes seguir estos factores cada semana en el <a href="calendario-economico.html">calendario económico</a> y en la sección <a href="../#semana">Esta semana</a> de la portada.</p>
+
+<h2>Cómo afrontarlos como inversor</h2>
+<ul>
+  <li><strong>No intentes adivinar el giro.</strong> Nadie sabe cuándo empieza ni cuándo acaba un mercado bajista. Muchas de las mejores sesiones llegan justo en medio de las peores etapas.</li>
+  <li><strong>Ten el dinero de corto plazo fuera de la bolsa.</strong> Un <a href="fondo-de-emergencia.html">fondo de emergencia</a> evita tener que vender en plena caída.</li>
+  <li><strong>Revisa tu reparto de riesgo</strong> en calma, no en medio del pánico.</li>
+  <li><strong>Desconfía de la euforia.</strong> En los mercados alcistas largos es fácil asumir más riesgo del que podrías soportar.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto dura un mercado bajista?</h3>
+<p>No hay una duración fija. Algunos han durado unas pocas semanas y otros más de un año. En general, históricamente los mercados alcistas han tendido a durar bastante más que los bajistas, aunque eso no garantiza nada sobre el futuro.</p>
+<h3>¿Un mercado bajista significa que hay recesión?</h3>
+<p>No siempre. A menudo coinciden, porque la bolsa se anticipa a la economía, pero ha habido mercados bajistas sin recesión y recesiones con caídas moderadas en bolsa.</p>
+<h3>¿Es buen momento para invertir en un mercado bajista?</h3>
+<p>Los precios son más bajos que antes, pero nadie sabe si seguirán bajando. Por eso muchas personas prefieren invertir de forma periódica, sin intentar acertar con el momento exacto.</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>Mercado alcista: subida sostenida, a menudo definida como un 20 % desde el mínimo.</li>
+  <li>Mercado bajista: caída prolongada del 20 % o más desde el máximo.</li>
+  <li>Una corrección es una caída más moderada, de entre el 10 % y el 20 %.</li>
+  <li>Recuperar una caída exige una subida mayor: tras perder un 50 %, hay que ganar un 100 %.</li>
+  <li>Nadie puede predecir los giros; diversificar y tener un colchón ayuda a atravesarlos.</li>
+</ul>
+<p class="meta">Contenido informativo. Las cifras son ejemplos ilustrativos o datos históricos aproximados. No es una recomendación de inversión.</p>
+""")

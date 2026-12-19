@@ -1,6 +1,22 @@
 {
  "articulos": [
   {
+   "slug": "mercado-alcista-y-bajista",
+   "cat": "Bolsa",
+   "title": "Mercado alcista y bajista: qué significan y cómo reconocerlos",
+   "desc": "Qué es un mercado alcista y un mercado bajista, qué es una corrección, cuánto suelen durar, por qué cuesta tanto recuperar una caída y cómo afrontarlos.",
+   "date": "2026-12-19",
+   "minutes": 6
+  },
+  {
+   "slug": "que-es-la-prima-de-riesgo",
+   "cat": "Cómo leer el mercado",
+   "title": "Prima de riesgo: qué es, cómo se calcula y por qué importa",
+   "desc": "Qué es la prima de riesgo, cómo se calcula frente al bono alemán, qué son los puntos básicos, por qué se mueve y cómo afecta a la economía y al bolsillo.",
+   "date": "2026-12-19",
+   "minutes": 6
+  },
+  {
    "slug": "que-son-los-dividendos",
    "cat": "Bolsa",
    "title": "Qué son los dividendos y cómo se cobran: fechas e impuestos",
