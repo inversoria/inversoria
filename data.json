@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,66 %",
+    "change": "+0,27 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 25.020"
+    "value": "≈ 24.956"
    },
    {
-    "change": "+0,73 %",
+    "change": "+0,59 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.355"
+    "value": "≈ 7.344"
    },
    {
-    "change": "+0,46 %",
+    "change": "+0,52 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 49.873"
+    "value": "≈ 49.831"
    },
    {
     "change": "+0,71 %",
@@ -30,39 +30,39 @@
     "value": "19.138,5"
    },
    {
-    "change": "+0,70 %",
+    "change": "+0,65 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "≈ 6.165"
+    "value": "6.160,3"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,60 %",
+    "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.663 $"
+    "value": "≈ 3.635 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−1,56 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "90,12 $"
+    "value": "≈ 88,62 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−4,20 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 45.806 $"
+    "value": "≈ 44.762 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,50 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0683"
+    "value": "≈ 1,0717"
    },
    {
     "change": "−0,37 %",
@@ -79,7 +79,7 @@
     "value": "≈ 5,40 %"
    }
   ],
-  "updatedAt": "2026-12-21T17:10:27Z"
+  "updatedAt": "2026-12-21T21:11:58Z"
  },
  "rates": {
   "items": [
@@ -127,21 +127,23 @@
    {
     "date": "2026-12-22",
     "importance": "normal",
-    "note": "Dato de noviembre; algunos calendarios lo sitúan el 23 de diciembre. Sin consenso disponible.",
+    "note": "Se espera un retroceso hasta unos 101,5 puntos, desde 103,3 en noviembre (las previsiones varían según la fuente).",
     "region": "EE. UU.",
-    "title": "Pedidos de bienes duraderos"
-   },
-   {
-    "date": "2026-12-22",
-    "importance": "normal",
-    "note": "Fecha según varios calendarios (alguno la sitúa el 29 de diciembre); sin consenso disponible.",
-    "region": "EE. UU.",
+    "time": "16:00",
     "title": "Confianza del consumidor de la Conference Board (diciembre)"
    },
    {
     "date": "2026-12-23",
+    "importance": "normal",
+    "note": "Dato de noviembre. Se espera una caída del 0,5 % mensual; sin transporte, un alza en torno al 0,4 %.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Pedidos de bienes duraderos"
+   },
+   {
+    "date": "2026-12-23",
     "importance": "alta",
-    "note": "La BEA publica la tercera estimación del PIB, el deflactor PCE de noviembre y los beneficios del 3T. Es el dato clave de la semana: según LSEG el mercado descuenta unas dos subidas más de la Fed en 2027 y una inflación firme podría elevar esa cifra (Reuters). Sin consenso disponible.",
+    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,2-3,3 % interanual; PCE general, en torno al 0,0 % mensual.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
@@ -196,9 +198,17 @@
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
+   },
+   {
+    "date": "2027-02-04",
+    "importance": "alta",
+    "note": "Primera reunión de 2027, tras la subida de diciembre que lleva la facilidad de depósito al 2,75 %.",
+    "region": "Eurozona",
+    "time": "14:15",
+    "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-21T17:10:27Z"
+  "updatedAt": "2026-12-21T21:11:58Z"
  },
  "history": {
   "series": {
@@ -480,6 +490,10 @@
      {
       "t": "2026-12-21T12:10:23Z",
       "v": 90.12
+     },
+     {
+      "t": "2026-12-21T21:11:58Z",
+      "v": 88.62
      }
     ],
     "unit": "$"
@@ -862,6 +876,10 @@
      {
       "t": "2026-12-21T12:10:23Z",
       "v": 45806
+     },
+     {
+      "t": "2026-12-21T18:49:00Z",
+      "v": 44762
      }
     ],
     "unit": "$"
@@ -1163,11 +1181,15 @@
      },
      {
       "t": "2026-12-18T21:00:00Z",
-      "v": 49644.76
+      "v": 49574.63
      },
      {
       "t": "2026-12-21T17:10:27Z",
       "v": 49873
+     },
+     {
+      "t": "2026-12-21T21:00:00Z",
+      "v": 49830.8
      }
     ],
     "unit": ""
@@ -1358,6 +1380,10 @@
      {
       "t": "2026-12-21T12:10:23Z",
       "v": 1.0683
+     },
+     {
+      "t": "2026-12-21T15:00:00Z",
+      "v": 1.0717
      }
     ],
     "unit": ""
@@ -1748,6 +1774,10 @@
      {
       "t": "2026-12-21T12:10:23Z",
       "v": 3663
+     },
+     {
+      "t": "2026-12-21T21:11:58Z",
+      "v": 3635.23
      }
     ],
     "unit": "$"
@@ -2419,11 +2449,15 @@
      },
      {
       "t": "2026-12-18T21:00:00Z",
-      "v": 24855.15
+      "v": 24888.18
      },
      {
       "t": "2026-12-21T17:10:27Z",
       "v": 25020
+     },
+     {
+      "t": "2026-12-21T21:00:00Z",
+      "v": 24956.03
      }
     ],
     "unit": ""
@@ -2721,11 +2755,15 @@
      },
      {
       "t": "2026-12-18T21:00:00Z",
-      "v": 7301.48
+      "v": 7301.33
      },
      {
       "t": "2026-12-21T17:10:27Z",
       "v": 7355
+     },
+     {
+      "t": "2026-12-21T21:00:00Z",
+      "v": 7344.23
      }
     ],
     "unit": ""
@@ -2861,9 +2899,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-21T17:10:27Z"
+  "updatedAt": "2026-12-21T21:11:58Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T21:11:58Z",
+   "sentiment": "bajista",
+   "source": "Invezz / FinanceFeeds",
+   "summary": "Strategy invirtió 68,3 millones de dólares entre el 14 y el 20 de diciembre, mientras los ETF de bitcoin al contado en EE. UU. registraron salidas netas de 902,4 millones en la semana hasta el día 18.",
+   "title": "El bitcoin baja un 3 % hasta unos 45.100 $ pese a la compra de 1.500 BTC de Strategy",
+   "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
+   "id": "n20261221-bitcoin-45100-strategy-1500"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T21:11:58Z",
+   "sentiment": "bajista",
+   "source": "Kitco",
+   "summary": "La perspectiva de más subidas de la Fed pesa sobre el metal, que pierde más de un 15 % en 2026 y va camino de su peor año desde 2013.",
+   "title": "El oro cae un 0,6 % hasta 3.635 $ con el bono a 10 años por encima del 5 %",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-falls-hawkish-fed-rate-outlook-ahead-us-inflation-data",
+   "id": "n20261221-oro-3635-bono-10-anos-5"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T21:11:58Z",
+   "sentiment": "bajista",
+   "source": "The Rio Times",
+   "summary": "El crudo borra la subida inicial, que siguió a los ataques a dos buques en el estrecho de Ormuz; es un precio tomado durante la sesión, no el cierre oficial.",
+   "title": "El Brent se gira a la baja y pierde los 90 $: cae un 1,6 % hasta 88,62 $",
+   "url": "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-21-2026/",
+   "id": "n20261221-brent-8862-pierde-90"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-21T21:00:00Z",
+   "sentiment": "alcista",
+   "source": "Business Upturn",
+   "summary": "El Dow Jones avanza un 0,52 % hasta 49.831 puntos y el Nasdaq un 0,27 % hasta 24.956, según datos preliminares de cierre, en el arranque de una semana corta por Navidad y a la espera del PCE del miércoles.",
+   "title": "Wall Street suma su cuarta subida seguida: el S&P 500 gana un 0,59 % hasta 7.344 puntos",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-to-close-out-mondays-session/",
+   "id": "n20261221-wall-street-cierre-cuarta-alza"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -2887,6 +2969,17 @@
    "id": "n20261221-ibex-cierre-19138-banca"
   },
   {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T16:35:00Z",
+   "sentiment": "alcista",
+   "source": "The Edge",
+   "summary": "El índice alemán termina en 25.786,97 puntos y el Euro Stoxx 50 sube un 0,65 %; el FTSE MIB italiano gana un 1,13 %.",
+   "title": "El DAX lidera las alzas en Europa con un 1,26 % y el Euro Stoxx 50 cierra en 6.160 puntos",
+   "url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/",
+   "id": "n20261221-dax-cierre-25787-eurostoxx"
+  },
+  {
    "category": "activos",
    "importance": "normal",
    "publishedAt": "2026-12-21T16:30:00Z",
@@ -2907,6 +3000,17 @@
    "title": "La Cámara de EE. UU. vota hoy los controles a la exportación de chips de IA; caen Lam Research y KLA",
    "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
    "id": "n20261221-camara-vota-chips-equipos-caen"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T15:00:00Z",
+   "sentiment": "mixto",
+   "source": "FXStreet",
+   "summary": "El índice dólar retrocede desde el máximo de 21 meses que marcó la semana pasada en 106,65, aunque las expectativas de nuevas subidas de la Fed limitan la recuperación del euro.",
+   "title": "El euro sube un 0,5 % hasta 1,0717 dólares y se aleja de mínimos de 21 meses",
+   "url": "https://www.fxstreet.com/news/euro-edges-higher-but-hawkish-fed-outlook-clouds-recovery-us-pce-data-in-focus-202612211500",
+   "id": "n20261221-euro-10717-dolar-cede"
   },
   {
    "category": "macro",
@@ -3012,10 +3116,10 @@
    "importance": "normal",
    "publishedAt": "2026-12-18T21:00:00Z",
    "sentiment": "alcista",
-   "source": "Business Upturn / Yahoo Finance",
-   "summary": "Pese a la caída de Micron tras sus previsiones, el S&P 500 cierra en 7.301,48 puntos, el Nasdaq en 24.855,15 y el Dow Jones en 49.644,76 (+1,37 %) en una jornada de vencimiento récord de derivados; los tres índices acaban la semana en positivo y recortan las pérdidas de diciembre.",
-   "title": "Wall Street encadena tres días de subidas: el Nasdaq gana un 1,78 % y el S&P 500 un 1,46 %",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/",
+   "source": "Yahoo Finance",
+   "summary": "Pese a la caída de Micron tras sus previsiones, el S&P 500 cierra en 7.301,33 puntos, el Nasdaq en 24.888,18 y el Dow Jones en 49.574,63 (+1,23 %) en una jornada de vencimiento récord de derivados; los tres índices acaban la semana en positivo y recortan las pérdidas de diciembre.",
+   "title": "Wall Street encadena tres días de subidas: el Nasdaq gana un 1,92 % y el S&P 500 un 1,46 %",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html",
    "id": "n20261218-wall-street-cierre-tercer-dia-alzas"
   },
   {
@@ -4447,72 +4551,6 @@
    "title": "El bitcoin cae por debajo de 47.000 $ y el índice de miedo y codicia se hunde hasta 5",
    "url": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
    "id": "n20261211-bitcoin-miedo-extremo"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T11:30:00Z",
-   "sentiment": "bajista",
-   "source": "Demócrata / Bloomberg",
-   "summary": "Las bolsas europeas sufren con más intensidad que el Ibex la venta por las dudas sobre la financiación de la IA y la subida de tipos de la Fed; Bloomberg señala que los inversores rotan hacia la deuda pública.",
-   "title": "El Euro Stoxx 50 cae casi un 2 % a media sesión; el DAX cede un 2,08 % y Milán un 2,19 %",
-   "url": "https://www.democrata.es/economia/el-ibex-35-cae-un-1-34-y-pierde-los-19-000-puntos-entre-las-dudas-sobre-la-ia/",
-   "id": "n20261211-eurostoxx-media-sesion-196"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T11:15:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía Euronext)",
-   "summary": "Según Reuters, el crudo acumula su segunda semana de descensos tras la votación de la Cámara de EE. UU. para frenar la guerra con Irán y la salida de Netanyahu; el WTI baja hasta unos 77,6 $. Los analistas advierten de que el mercado descuenta una paz que aún no es real.",
-   "title": "El Brent amplía la caída al 5,4 %, hasta 85,28 $, y se encamina a perder un 7 % en la semana",
-   "url": "https://live.euronext.com/en/financial-news/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster",
-   "id": "n20261211-brent-8528-semana-7"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T11:10:27Z",
-   "sentiment": "bajista",
-   "source": "Trading and Investment News",
-   "summary": "Tras el desplome del jueves, los contratos del Dow pierden unos 224 puntos por los temores a la financiación de la IA y a nuevas subidas de la Fed.",
-   "title": "Los futuros de Wall Street amplían las pérdidas: el Nasdaq 100 cae un 1,27 % y el S&P 500 un 0,84 %",
-   "url": "https://www.tradingandinvestmentnews.co.uk/us-futures-selloff-ai-funding-fed/",
-   "id": "n20261211-futuros-nasdaq-127"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T11:00:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance / USA Today",
-   "summary": "El metal recupera terreno tras la caída provocada por la subida de tipos de la Fed; Fortune lo situaba en 3.722 $ a primera hora de Wall Street.",
-   "title": "El oro sube un 1,7 %, hasta 3.728 $ la onza, aprovechando la debilidad del dólar",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-rises-110906513.html",
-   "id": "n20261211-oro-sube-17-3728"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T10:14:00Z",
-   "sentiment": "bajista",
-   "source": "PRNoticias / Benzinga",
-   "summary": "El selectivo cedía un 2,15 % hacia las 10:00, con mínimo intradía en 18.810,1 puntos; a las 11:14 recortaba pérdidas hasta el −1,59 % (18.937,5) por la crisis tecnológica y las dudas sobre la financiación de la IA.",
-   "title": "El Ibex 35 llega a perder un 2,15 % y toca los 18.810 puntos antes de moderar la caída",
-   "url": "https://prnoticias.com/2026/12/11/el-ibex-35-se-aleja-de-los-19-000-puntos-ante-la-crisis-tecnologica/",
-   "id": "n20261211-ibex-minimo-18810-modera"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T10:10:23Z",
-   "sentiment": "mixto",
-   "source": "FXEmpire",
-   "summary": "El billete verde amplía su racha alcista por las apuestas de nuevas subidas de la Fed; el EUR/USD se estabiliza en torno a 1,0774, con soporte en 1,0759.",
-   "title": "El índice dólar supera los 105,43 y roza los 105,6, con el euro cerca de mínimos de un año",
-   "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-clears-105-43-as-eur-usd-gbp-usd-sit-near-one-year-lows-1651500",
-   "id": "n20261211-dolar-105-6-euro-minimos-anuales"
   }
  ]
 }
