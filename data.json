@@ -23,46 +23,46 @@
     "value": "49.644,8"
    },
    {
-    "change": "+0,88 %",
+    "change": "+0,62 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.003,5"
+    "value": "19.121,0"
    },
    {
-    "change": "+1,21 %",
+    "change": "+0,67 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.124,8"
+    "value": "6.161,6"
    },
    {
-    "change": "−0,70 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.669 $"
+    "value": "≈ 3.663 $"
    },
    {
-    "change": "+0,60 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "brent",
     "name": "Brent",
-    "value": "90,52 $"
+    "value": "90,12 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.835 $"
+    "value": "≈ 45.806 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0742"
+    "value": "≈ 1,0683"
    },
    {
     "change": "−0,37 %",
@@ -79,7 +79,7 @@
     "value": "5,37 %"
    }
   ],
-  "updatedAt": "2026-12-21T08:10:20Z"
+  "updatedAt": "2026-12-21T12:10:23Z"
  },
  "rates": {
   "items": [
@@ -490,6 +490,10 @@
      {
       "t": "2026-12-21T08:10:20Z",
       "v": 90.52
+     },
+     {
+      "t": "2026-12-21T12:10:23Z",
+      "v": 90.12
      }
     ],
     "unit": "$"
@@ -868,6 +872,10 @@
      {
       "t": "2026-12-18T17:10:22Z",
       "v": 44835
+     },
+     {
+      "t": "2026-12-21T12:10:23Z",
+      "v": 45806
      }
     ],
     "unit": "$"
@@ -1356,6 +1364,10 @@
      {
       "t": "2026-12-18T17:10:22Z",
       "v": 1.0742
+     },
+     {
+      "t": "2026-12-21T12:10:23Z",
+      "v": 1.0683
      }
     ],
     "unit": ""
@@ -1742,6 +1754,10 @@
      {
       "t": "2026-12-18T17:10:22Z",
       "v": 3669
+     },
+     {
+      "t": "2026-12-21T12:10:23Z",
+      "v": 3663
      }
     ],
     "unit": "$"
@@ -2132,6 +2148,10 @@
      {
       "t": "2026-12-18T16:35:00Z",
       "v": 19003.5
+     },
+     {
+      "t": "2026-12-21T12:10:23Z",
+      "v": 19121
      }
     ],
     "unit": ""
@@ -2835,9 +2855,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-21T08:10:20Z"
+  "updatedAt": "2026-12-21T12:10:23Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T12:10:23Z",
+   "sentiment": "mixto",
+   "source": "Bolsamanía",
+   "summary": "El crudo recorta parte del avance de primera hora tras ganar un 6 % la semana pasada, el euro baja hacia 1,068 dólares y el bitcoin se mantiene por encima de 45.000 $.",
+   "title": "El oro cede a 3.663 $ y el Brent modera a 90,12 $; el bitcoin ronda los 45.800 $",
+   "url": "https://www.bolsamania.com/noticias/mercados/wall-street-lunes-21-diciembre-2026-compras-lideradas-tecnologicas-restricciones-chips--24487809.html",
+   "id": "n20261221-oro-3663-brent-9012"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T11:30:00Z",
+   "sentiment": "alcista",
+   "source": "Bolsamanía",
+   "summary": "Las bolsas europeas prolongan el rebote del viernes en una sesión de bajo volumen previa a Navidad, con el mercado pendiente del PCE estadounidense del miércoles.",
+   "title": "El Euro Stoxx 50 sube un 0,67 % hasta 6.161 puntos",
+   "url": "https://www.bolsamania.com/",
+   "id": "n20261221-eurostoxx-sube-6161"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T11:00:00Z",
+   "sentiment": "alcista",
+   "source": "Forbes España",
+   "summary": "El selectivo sube un 0,62 % hasta 19.121 puntos en el arranque de una semana corta por Navidad y con poca liquidez; ArcelorMittal lidera las alzas con cerca de un 5 %, mientras Logista y Enagás se desploman.",
+   "title": "El Ibex 35 reconquista los 19.100 puntos a media sesión (+0,62 %)",
+   "url": "https://forbes.es/ultima-hora/1094052/el-ibex-35-reconquista-los-19-100-puntos-a-media-sesion-062-pese-a-caidas-de-logista-y-enagas/",
+   "id": "n20261221-ibex-media-sesion-19121"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-21T10:30:00Z",
+   "sentiment": "bajista",
+   "source": "Benzinga España",
+   "summary": "Enagás cae por la propuesta de la CNMC sobre la retribución del gas para 2027, que recorta ingresos por mejoras de productividad; Logista pierde parte de su prima especulativa por la incertidumbre sobre la compra de Imperial Brands por Altria y Japan Tobacco.",
+   "title": "Enagás y Logista se desploman más de un 7 % en el Ibex",
+   "url": "https://es.benzinga.com/news/spain/indices/ibex-35-sube-desplome-enagas-logista-211226",
+   "id": "n20261221-enagas-logista-desploman"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-21T10:00:00Z",
+   "sentiment": "mixto",
+   "source": "Investing.com",
+   "summary": "El paquete daría al Congreso control sobre las exportaciones de chips avanzados, exigiría seguimiento de los chips y limitaría la venta de equipos de fabricación a China por países aliados, lo que podría afectar a ASML; la Cámara lo examina hoy. Pese a ello, los futuros del Nasdaq y del S&P 500 suben.",
+   "title": "El Senado de EE. UU. aprueba por unanimidad endurecer la exportación de chips de IA a China",
+   "url": "https://es.investing.com/news/economy-news/el-senado-aprueba-controles-de-exportacion-de-chips-de-ia-openai-detiene-un-modelo-3971159",
+   "id": "n20261221-senado-controles-chips-ia"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4432,61 +4507,6 @@
    "title": "El Brent se desploma hasta un 4,8 % y toca mínimos desde agosto por la esperanza de desescalada con Irán",
    "url": "https://www.pressdigital.es/articulo/economia/2026-12-11/6128236-petroleo-desploma-5-toca-minimos-desde-agosto-ante-esperanza-desescalada-oriente-proximo",
    "id": "n20261211-brent-minimo-agosto-iran"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T09:00:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters vía Investing.com",
-   "summary": "El índice paneuropeo baja hasta 637,56 puntos por las grietas en la financiación de la infraestructura de IA y la política restrictiva de la Fed; los fabricantes de chips, ya castigados por la advertencia de ASML sobre China, soportan el grueso de las ventas. Milán y Fráncfort lideran las caídas.",
-   "title": "El Stoxx 600 cae un 1,6 % y se encamina a su primera semana negativa en tres",
-   "url": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-caen-a-minimos-de-2-semanas-por-el-desplome-de-la-ia-3962088",
-   "id": "n20261211-stoxx600-cae-16-chips"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T08:10:25Z",
-   "sentiment": "bajista",
-   "source": "Investing.com España",
-   "summary": "Investing.com anticipa una apertura débil del Ibex 35 (cerró el jueves en 19.242,7 puntos) con los futuros del Nasdaq 100 cediendo cerca de un 1 % en Asia y Nvidia en mínimos fuera de hora; los futuros del DAX llegaron a caer en torno a un 1,4 %.",
-   "title": "Las bolsas europeas apuntan a otra apertura en rojo por la Fed, la IA y el desplome del Nikkei",
-   "url": "https://es.investing.com/news/stock-market-news/bolsas-globales-hoy-triple-lastre-por-fed-ia-y-nikkei-como-operar-3962062",
-   "id": "n20261211-ibex-preapertura-debil-triple-lastre"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T08:05:00Z",
-   "sentiment": "bajista",
-   "source": "Valencia Plaza / Estrategias de Inversión",
-   "summary": "El selectivo cede entre un 1,5 % y un 1,6 % en la apertura, hasta unos 18.940-18.950 puntos, arrastrado por el desplome de Wall Street, las dudas sobre la financiación de la IA y el hundimiento del petróleo.",
-   "title": "El Ibex 35 abre con caídas de en torno al 1,6 % y pierde los 19.000 puntos",
-   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/al-ibex-35-le-dan-fuerte-en-la-apertura-tras-la-escabechina-en-wall-street-y-dice-adios-al-19000",
-   "id": "n20261211-ibex-abre-pierde-19000"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T07:22:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "Los futuros del Dow Jones ceden un 0,35 %, hacia 49.010 puntos, y los del S&P 500 un 0,45 % en el horario europeo, por la perspectiva de tipos de la Fed y el temor a la sostenibilidad de la IA.",
-   "title": "Los futuros de Wall Street siguen a la baja tras el peor día del Dow desde noviembre",
-   "url": "https://www.fxstreet.com/news/dow-jones-futures-fall-as-fed-rate-outlook-ai-sustainability-fears-trigger-tech-selloff-202612110722",
-   "id": "n20261211-futuros-dow-49010"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T07:10:30Z",
-   "sentiment": "neutral",
-   "source": "TLDR Daily News / FinanceFeeds",
-   "summary": "Oracle publica su 2T fiscal 2027 el 14 de diciembre tras el cierre, con un consenso de BPA muy disperso (1,56–1,93 $) e ingresos de 21.300–21.800 M$; el mercado vigilará el capex y los contratos de nube para IA.",
-   "title": "Oracle presenta resultados el lunes y las opciones descuentan un movimiento del 15 %, el mayor desde 2011",
-   "url": "https://tldrdailynews.com/news/business/business/oracle-earnings-set-for-dec-14-amid-record-options-volatility-rh1bnzzphz",
-   "id": "n20261211-oracle-opciones-15"
   }
  ]
 }
