@@ -2,39 +2,39 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,78 %",
+    "change": "+0,66 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.855,2"
+    "value": "≈ 25.020"
    },
    {
-    "change": "+1,46 %",
+    "change": "+0,73 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.301,5"
+    "value": "≈ 7.355"
    },
    {
-    "change": "+1,37 %",
+    "change": "+0,46 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.644,8"
+    "value": "≈ 49.873"
    },
    {
-    "change": "+0,62 %",
+    "change": "+0,71 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.121,0"
+    "value": "19.138,5"
    },
    {
-    "change": "+0,67 %",
+    "change": "+0,70 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.161,6"
+    "value": "≈ 6.165"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,37 %"
+    "value": "≈ 5,40 %"
    }
   ],
-  "updatedAt": "2026-12-21T12:10:23Z"
+  "updatedAt": "2026-12-21T17:10:27Z"
  },
  "rates": {
   "items": [
@@ -124,20 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-21",
-    "importance": "normal",
-    "note": "Dato adelantado de la Comisión Europea; sin consenso disponible.",
-    "region": "Eurozona",
-    "title": "Confianza del consumidor (preliminar de diciembre)"
-   },
-   {
-    "date": "2026-12-21",
-    "importance": "normal",
-    "note": "Primera comparecencia del economista jefe tras la subida de tipos del 17 de diciembre.",
-    "region": "Eurozona",
-    "title": "Intervención de Philip Lane (BCE)"
-   },
    {
     "date": "2026-12-22",
     "importance": "normal",
@@ -212,7 +198,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-21T08:10:20Z"
+  "updatedAt": "2026-12-21T17:10:27Z"
  },
  "history": {
   "series": {
@@ -1178,6 +1164,10 @@
      {
       "t": "2026-12-18T21:00:00Z",
       "v": 49644.76
+     },
+     {
+      "t": "2026-12-21T17:10:27Z",
+      "v": 49873
      }
     ],
     "unit": ""
@@ -2152,6 +2142,10 @@
      {
       "t": "2026-12-21T12:10:23Z",
       "v": 19121
+     },
+     {
+      "t": "2026-12-21T16:35:00Z",
+      "v": 19138.5
      }
     ],
     "unit": ""
@@ -2426,6 +2420,10 @@
      {
       "t": "2026-12-18T21:00:00Z",
       "v": 24855.15
+     },
+     {
+      "t": "2026-12-21T17:10:27Z",
+      "v": 25020
      }
     ],
     "unit": ""
@@ -2724,6 +2722,10 @@
      {
       "t": "2026-12-18T21:00:00Z",
       "v": 7301.48
+     },
+     {
+      "t": "2026-12-21T17:10:27Z",
+      "v": 7355
      }
     ],
     "unit": ""
@@ -2850,14 +2852,73 @@
      {
       "t": "2026-12-18T15:00:00Z",
       "v": 5.368
+     },
+     {
+      "t": "2026-12-21T17:10:27Z",
+      "v": 5.4
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-21T12:10:23Z"
+  "updatedAt": "2026-12-21T17:10:27Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T17:00:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión / CNBC",
+   "summary": "Alphabet sube cerca de un 4,7 % tras lanzar su modelo Gemini Helium y ampliar un contrato de nube con el Ejército de EE. UU.; el Dow ronda los 49.870 puntos y el Nasdaq los 25.020. Anthropic cae con fuerza en su estreno en el Nasdaq 100.",
+   "title": "Wall Street sube a media sesión: el S&P 500 gana un 0,7 % impulsado por Alphabet",
+   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "id": "n20261221-wall-street-alphabet-gemini-helium"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T16:40:00Z",
+   "sentiment": "alcista",
+   "source": "EFE (vía Infobae)",
+   "summary": "La banca y el tono positivo de Wall Street impulsan al selectivo, que recupera un nivel perdido hace once días; Logista se hunde un 9,21 % y Enagás un 7 % al cierre.",
+   "title": "El Ibex 35 cierra con una subida del 0,71 % y recupera los 19.100 puntos (19.138,5)",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-bolsa-sube-el-071-y-recupera-los-19100-puntos-por-la-banca-y-wall-street/",
+   "id": "n20261221-ibex-cierre-19138-banca"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T16:30:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "El rendimiento a largo plazo repunta en la sesión, con el bono a 5 años en el 4,84 % y el de 10 años cerca del 5 %, a la espera del deflactor PCE del miércoles.",
+   "title": "La rentabilidad del bono estadounidense a 30 años sube al 5,40 %",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+   "id": "n20261221-bono-30-anos-540"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T16:00:00Z",
+   "sentiment": "bajista",
+   "source": "Investing.com / Infobae",
+   "summary": "Tras la aprobación unánime del Senado, la Cámara vota un paquete de tres leyes (entre ellas la CHIP Security Act y la AI Overwatch Act) tras el caso de chips de Nvidia llegados a China; los fabricantes de equipos para chips bajan cerca de un 3 %.",
+   "title": "La Cámara de EE. UU. vota hoy los controles a la exportación de chips de IA; caen Lam Research y KLA",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
+   "id": "n20261221-camara-vota-chips-equipos-caen"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T15:00:00Z",
+   "sentiment": "alcista",
+   "source": "Bolsamanía / FXStreet",
+   "summary": "El dato preliminar de la Comisión Europea sube ocho décimas desde −16,9, cuando el consenso esperaba un retroceso a −17, aunque sigue muy por debajo de su media a largo plazo.",
+   "title": "La confianza del consumidor de la eurozona mejora a −16,1 en diciembre, mejor de lo esperado",
+   "url": "https://www.bolsamania.com/noticias/economia/confianza-consumidor-eurozona-mejora-diciembre-mas-esperado--24489569.html",
+   "id": "n20261221-confianza-consumidor-eurozona-161"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4452,61 +4513,6 @@
    "title": "El índice dólar supera los 105,43 y roza los 105,6, con el euro cerca de mínimos de un año",
    "url": "https://www.fxempire.com/forecasts/article/us-dollar-price-forecast-dxy-clears-105-43-as-eur-usd-gbp-usd-sit-near-one-year-lows-1651500",
    "id": "n20261211-dolar-105-6-euro-minimos-anuales"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T10:08:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía Euronext) / MLQ",
-   "summary": "Según Reuters, el índice paneuropeo cayó un 2 % hasta 634,46 puntos, con energía y banca a la cabeza de las ventas; a media mañana el DAX tocó 24.949,83 y el Euro Stoxx 50 llegó a perder un 2,45 %, a la espera de la subida del BCE de la próxima semana.",
-   "title": "El Stoxx 600 se encamina a perder más de un 3 % en la semana; el DAX llegó a ceder un 2,56 %",
-   "url": "https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff",
-   "id": "n20261211-stoxx600-semana-perdida-3"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T09:52:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet",
-   "summary": "El metal encadena una recuperación intradía tras perder casi un 4 % el jueves, ayudado por la pausa del dólar. FXStreet advierte de que el sesgo a corto plazo sigue siendo bajista tras romper la tendencia alcista de finales de noviembre.",
-   "title": "El oro rebota desde los 3.635 $ y recupera los 3.700 $ en la sesión europea",
-   "url": "https://www.fxstreet.com/news/gold-price-forecast-xau-usd-finds-support-at-3-635-area-to-return-above-3-700-202612110952",
-   "id": "n20261211-oro-recupera-3700"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T09:33:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía KFGO)",
-   "summary": "El índice paneuropeo baja hasta 634,46 puntos (−2 %) y se encamina a una pérdida semanal superior al 3 %. El FTSE 100 cede un 1,8 % tras el estancamiento del PIB británico en octubre.",
-   "title": "El Stoxx 600 cae un 2 % y marca su mayor caída intradía desde marzo; energía y banca lideran las ventas",
-   "url": "https://kfgo.com/2026/12/11/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh/",
-   "id": "n20261211-stoxx600-cae-2-minimo-dos-semanas"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T09:30:00Z",
-   "sentiment": "bajista",
-   "source": "Bloomberg / Reuters",
-   "summary": "Los temores sobre la financiación de la inteligencia artificial y la perspectiva de una Fed más dura hunden a Europa, con bancos y petroleras a la cabeza de las caídas. El mercado descuenta en torno a un 97 % de probabilidad de que el BCE suba tipos el 17 de diciembre.",
-   "title": "Las bolsas europeas sufren su mayor caída en tres semanas por el miedo a la IA; bancos y energía, los más castigados",
-   "url": "https://bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
-   "id": "n20261211-europa-peor-caida-tres-semanas-bancos"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T09:10:32Z",
-   "sentiment": "bajista",
-   "source": "Press Digital / Reuters",
-   "summary": "El crudo llega a 85,83 $ tras la votación de la Cámara de Representantes de EE. UU. (213-208) para frenar la guerra con Irán sin autorización del Congreso y la salida de Netanyahu; también pesan la Fed restrictiva, el dólar fuerte y la previsión de exceso de oferta en 2027. El Senado es la verdadera prueba.",
-   "title": "El Brent se desploma hasta un 4,8 % y toca mínimos desde agosto por la esperanza de desescalada con Irán",
-   "url": "https://www.pressdigital.es/articulo/economia/2026-12-11/6128236-petroleo-desploma-5-toca-minimos-desde-agosto-ante-esperanza-desescalada-oriente-proximo",
-   "id": "n20261211-brent-minimo-agosto-iran"
   }
  ]
 }
