@@ -44,11 +44,11 @@
     "value": "≈ 3.669 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,60 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 89 $"
+    "value": "90,52 $"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,37 %"
    }
   ],
-  "updatedAt": "2026-12-18T21:10:23Z"
+  "updatedAt": "2026-12-21T08:10:20Z"
  },
  "rates": {
   "items": [
@@ -125,6 +125,20 @@
  "agenda": {
   "items": [
    {
+    "date": "2026-12-21",
+    "importance": "normal",
+    "note": "Dato adelantado de la Comisión Europea; sin consenso disponible.",
+    "region": "Eurozona",
+    "title": "Confianza del consumidor (preliminar de diciembre)"
+   },
+   {
+    "date": "2026-12-21",
+    "importance": "normal",
+    "note": "Primera comparecencia del economista jefe tras la subida de tipos del 17 de diciembre.",
+    "region": "Eurozona",
+    "title": "Intervención de Philip Lane (BCE)"
+   },
+   {
     "date": "2026-12-22",
     "importance": "normal",
     "note": "Dato de noviembre; algunos calendarios lo sitúan el 23 de diciembre. Sin consenso disponible.",
@@ -141,7 +155,7 @@
    {
     "date": "2026-12-23",
     "importance": "alta",
-    "note": "La BEA publica la tercera estimación del PIB, el deflactor PCE de noviembre y los beneficios empresariales del tercer trimestre; sin consenso disponible.",
+    "note": "La BEA publica la tercera estimación del PIB, el deflactor PCE de noviembre y los beneficios del 3T. Es el dato clave de la semana: según LSEG el mercado descuenta unas dos subidas más de la Fed en 2027 y una inflación firme podría elevar esa cifra (Reuters). Sin consenso disponible.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
@@ -162,11 +176,25 @@
     "title": "Nochebuena: sesiones reducidas"
    },
    {
+    "date": "2026-12-24",
+    "importance": "normal",
+    "note": "Primer dato de inflación tras la subida del Banco de Japón al 1,50 %; sin consenso disponible.",
+    "region": "Japón",
+    "title": "IPC de Tokio (diciembre)"
+   },
+   {
     "date": "2026-12-25",
     "importance": "normal",
     "note": "Cerradas las bolsas de EE. UU. y Europa.",
     "region": "Global",
     "title": "Navidad: mercados cerrados"
+   },
+   {
+    "date": "2026-12-30",
+    "importance": "alta",
+    "note": "Detalle del debate tras la subida de 25 pb al 4,00–4,25 % y pistas sobre el ritmo de nuevas subidas en 2027.",
+    "region": "EE. UU.",
+    "title": "Actas de la reunión de la Fed del 9 de diciembre"
    },
    {
     "date": "2027-01-01",
@@ -184,7 +212,7 @@
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
    }
   ],
-  "updatedAt": "2026-12-18T17:10:22Z"
+  "updatedAt": "2026-12-21T08:10:20Z"
  },
  "history": {
   "series": {
@@ -458,6 +486,10 @@
      {
       "t": "2026-12-18T12:10:34Z",
       "v": 89
+     },
+     {
+      "t": "2026-12-21T08:10:20Z",
+      "v": 90.52
      }
     ],
     "unit": "$"
@@ -2803,9 +2835,42 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-18T21:10:23Z"
+  "updatedAt": "2026-12-21T08:10:20Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "sentiment": "mixto",
+   "source": "Bloomberg (vía Swissinfo)",
+   "summary": "El crudo avanza con moderación en el arranque del lunes; el yen sigue débil, cerca de 161,8 por dólar, el día en que entra en vigor la subida de tipos del Banco de Japón al 1,50 %.",
+   "title": "El Brent sube un 0,6 % hasta 90,52 $ por los ataques al transporte marítimo en el Golfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-track-us-peers-higher,-oil-advances:-markets-wrap/92575480",
+   "id": "n20261221-brent-9052-golfo"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "sentiment": "alcista",
+   "source": "Bloomberg (vía Swissinfo)",
+   "summary": "Asia sigue el rebote de Wall Street del viernes: el Nikkei y el Topix suben en torno a un 1,5 % y el Kospi cerca de un 2 %, mientras el dólar cede frente a todas las divisas del G10.",
+   "title": "Las bolsas asiáticas arrancan la semana con subidas: el MSCI Asia-Pacífico gana un 1,6 %",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-track-us-peers-higher,-oil-advances:-markets-wrap/92575480",
+   "id": "n20261221-bolsas-asia-suben-msci-16"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-18T22:00:00Z",
+   "sentiment": "neutral",
+   "source": "Reuters (vía Kitco)",
+   "summary": "El deflactor PCE, el PIB del 3T y la confianza del consumidor marcarán una semana con cierre anticipado el jueves y mercados cerrados el viernes; según LSEG, el mercado descuenta unas dos subidas más de la Fed en 2027.",
+   "title": "Semana corta por Navidad con el PCE del miércoles como gran cita para la Fed",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+   "id": "n20261221-semana-navidad-pce-clave"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4422,39 +4487,6 @@
    "title": "Oracle presenta resultados el lunes y las opciones descuentan un movimiento del 15 %, el mayor desde 2011",
    "url": "https://tldrdailynews.com/news/business/business/oracle-earnings-set-for-dec-14-amid-record-options-volatility-rh1bnzzphz",
    "id": "n20261211-oracle-opciones-15"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T07:00:00Z",
-   "sentiment": "bajista",
-   "source": "ONS / TMGM / MLQ.ai",
-   "summary": "Los servicios caen un 0,1 % y la manufactura un 0,4 % (se esperaba −0,1 %), compensados por la construcción y la producción; en el trimestre hasta octubre el PIB crece un 0,6 %. La libra sigue presionada, cerca de mínimos de 20 meses frente al dólar, a una semana del Banco de Inglaterra.",
-   "title": "La economía británica se estanca en octubre: el PIB mensual queda en el 0,0 %, por debajo del +0,1 % previsto",
-   "url": "https://mlq.ai/news/uk-economy-flatlines-in-october-as-services-dip-offsets-construction-and-production-gains/",
-   "id": "n20261211-pib-reino-unido-octubre-estancado"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T07:00:00Z",
-   "sentiment": "bajista",
-   "source": "Saxo Bank",
-   "summary": "Saxo habla de un «desplome del sentimiento de riesgo global» tras la sesión del jueves, con el índice del miedo saltando desde 20,73; los futuros de EE. UU. apenas se mueven antes de la apertura.",
-   "title": "El VIX cerró el jueves en 26,23 y casi el 95 % del S&P 500 terminó en rojo, según Saxo",
-   "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---nosedive-in-global-risk-sentiment-continues---11-december-2026-11122026",
-   "id": "n20261211-vix-2623-saxo"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T06:30:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance / The Library / Business Upturn",
-   "summary": "El índice japonés se deja unos 2.249 puntos en la sesión, arrastrado por los fabricantes de chips y materiales ante las dudas sobre la financiación de la IA y la expectativa de más subidas de la Fed. Business Upturn da un cierre algo distinto (57.732,30, −3,48 %).",
-   "title": "El Nikkei cierra con una caída del 3,8 %, hasta 57.564,61 puntos, y pierde un 4 % en la semana",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/why-did-japans-stock-market-073442580.html",
-   "id": "n20261211-nikkei-cierre-38-57564"
   }
  ]
 }
