@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−1,20 %",
+    "change": "−1,1 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.716,32"
+    "value": "≈ 24.740"
    },
    {
-    "change": "−0,54 %",
+    "change": "−0,4 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.309,27"
+    "value": "≈ 7.320"
    },
    {
-    "change": "+0,01 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.801,53"
+    "value": "≈ 49.800"
    },
    {
     "change": "+0,84 %",
@@ -37,39 +37,39 @@
     "value": "6.173,03"
    },
    {
-    "change": "−0,44 %",
+    "change": "−0,49 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.610 $"
+    "value": "≈ 3.608 $"
    },
    {
-    "change": "+2,9 %",
+    "change": "+3,63 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 93,22 $"
+    "value": "93,90 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 45.350 $"
+    "value": "≈ 45.309 $"
    },
    {
-    "change": "+0,03 %",
+    "change": "+0,05 %",
     "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0706"
+    "value": "1,0702"
    },
    {
-    "change": "+0,12 %",
-    "dir": "up",
+    "change": "−0,02 %",
+    "dir": "down",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 106,28"
+    "value": "106,11"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,41 %"
    }
   ],
-  "updatedAt": "2026-12-22T17:11:40Z"
+  "updatedAt": "2026-12-22T21:11:19Z"
  },
  "rates": {
   "items": [
@@ -124,14 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-22",
-    "importance": "normal",
-    "note": "Reapertura de 13.000 millones de dólares; la subasta de noviembre se adjudicó al 5,459 %. Prueba de la demanda de deuda a largo plazo con el bono a 10 años en torno al 5 %.",
-    "region": "EE. UU.",
-    "time": "19:00",
-    "title": "Subasta de bonos del Tesoro a 20 años"
-   },
    {
     "date": "2026-12-23",
     "importance": "alta",
@@ -253,7 +245,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-22T17:11:40Z"
+  "updatedAt": "2026-12-22T21:11:19Z"
  },
  "history": {
   "series": {
@@ -551,6 +543,10 @@
      {
       "t": "2026-12-22T17:11:40Z",
       "v": 93.22
+     },
+     {
+      "t": "2026-12-22T19:30:00Z",
+      "v": 93.9
      }
     ],
     "unit": "$"
@@ -949,6 +945,10 @@
      {
       "t": "2026-12-22T16:11:00Z",
       "v": 45350
+     },
+     {
+      "t": "2026-12-22T16:23:00Z",
+      "v": 45309
      }
     ],
     "unit": "$"
@@ -3020,9 +3020,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-22T17:11:40Z"
+  "updatedAt": "2026-12-22T21:11:19Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T21:11:19Z",
+   "sentiment": "neutral",
+   "source": "Reuters (vía Devdiscourse)",
+   "summary": "El índice dólar baja un 0,02 % hasta 106,11 puntos, en una jornada de poco volumen y con el desplome de la confianza del consumidor de EE. UU. de fondo.",
+   "title": "El dólar cede ligeramente a la espera del PCE: el euro sube a 1,0702",
+   "url": "https://www.devdiscourse.com/article/international/4024722-forex-dollar-slips-ahead-of-pce-inflation-data",
+   "id": "n20261222-dolar-cede-antes-pce"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T21:11:19Z",
+   "sentiment": "bajista",
+   "source": "AP (vía Newser)",
+   "summary": "El Dow Jones baja menos de un 0,1 %. Los fabricantes de chips arrastran a los índices tras la aprobación de la ley que limita sus ventas a China, aunque la mayoría de los valores del S&P 500 termina al alza.",
+   "title": "Wall Street rompe su racha de cuatro subidas: el Nasdaq cede un 1,1 % y el S&P 500, un 0,4 %",
+   "url": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak.html",
+   "id": "n20261222-wall-street-cierre-rompe-racha"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T19:30:00Z",
+   "sentiment": "alcista",
+   "source": "EFE (vía Infobae)",
+   "summary": "El contrato de febrero sube desde los 90,61 $ del lunes por los ataques de los hutíes a infraestructuras energéticas de Arabia Saudí y a buques en el estrecho de Ormuz.",
+   "title": "El Brent cierra con un alza del 3,63 %, en 93,90 $ por barril",
+   "url": "https://www.infobae.com/america/agencias/2026/12/22/el-brent-sube-un-363-hasta-9390-dolares-tras-nueva-escalada-en-oriente-medio/",
+   "id": "n20261222-brent-cierre-9390"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T18:00:00Z",
+   "sentiment": "neutral",
+   "source": "The Company Chronicle",
+   "summary": "La demanda alcanza unos 36.400 millones de dólares, 2,8 veces lo ofrecido. El tipo queda algo por debajo del 5,459 % de la subasta de noviembre.",
+   "title": "El Tesoro de EE. UU. coloca 13.000 millones en bonos a 20 años al 5,44 %",
+   "url": "https://thecompanychronicle.com/story/twenty-year-treasury-auction-5-44-percent-december-22-2026",
+   "id": "n20261222-subasta-20-anos-544"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T17:45:53Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "La agencia cita fallos de supervisión de la dirección y posibles infracciones de los controles a la exportación, que siguen bajo investigación. La perspectiva es negativa y la acción cierra con una caída del 4,6 %.",
+   "title": "S&P rebaja la calificación de Nvidia a AA- y avisa de que podría recortarla más",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "id": "n20261222-sp-rebaja-rating-nvidia"
+  },
   {
    "category": "activos",
    "importance": "alta",
@@ -4611,67 +4666,12 @@
    "category": "activos",
    "importance": "normal",
    "publishedAt": "2026-12-12T11:37:42Z",
-   "sentiment": "bajista",
-   "source": "crypto.news / CryptoTicker",
-   "summary": "La criptomoneda cotiza entre 47.400 y 47.700 $ tras perder cerca de un 7,5 % en siete días y caer brevemente por debajo de 46.000 $ el viernes; los analistas vigilan el soporte de 40.800 $.",
-   "title": "El bitcoin se estabiliza en torno a 47.500 $ el sábado, pero encadena nueve semanas de pérdidas",
-   "url": "https://crypto.news/bitcoin-price-weekly-analysis-37500-support",
-   "id": "n20261212-bitcoin-47600-nueve-semanas"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-12T11:37:42Z",
    "sentiment": "mixto",
    "source": "Stocktwits",
    "summary": "La caída del petróleo y las dudas sobre la IA impulsan los bonos (−10 pb en el 10 y el 30 años, hasta el 4,90 % y el 5,27 %), mientras el índice dólar cierra la semana en 105,5 puntos.",
    "title": "Balance semanal: el bono a 30 años de EE. UU. baja al 5,27 % y el dólar sube un 0,6 %",
    "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2",
    "id": "n20261212-bonos-dolar-balance-semanal"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T21:10:31Z",
-   "sentiment": "mixto",
-   "source": "JBizNews",
-   "summary": "El S&P 500 cierra en 7.066,17 puntos (+0,28 %) y el Nasdaq sube más de un 1 % con Broadcom ganando cerca de un 9 %, mientras el Dow cede ligeramente. En la semana, el Dow pierde un 3,48 %, el S&P 500 un 3,16 % y el Nasdaq un 2,48 %.",
-   "title": "Wall Street cierra con rebote del Nasdaq por los chips, pero los tres índices pierden más de un 2 % en la semana",
-   "url": "https://jbiznews.com/nasdaq-rebounds-as-chip-stocks-rally-but-dow-slips/",
-   "id": "n20261211-wall-street-cierre-semana-perdidas"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T21:00:00Z",
-   "sentiment": "mixto",
-   "source": "The Company Chronicle / Reuters",
-   "summary": "La caída del petróleo hunde a Exxon (−5,3 %) y Chevron (−5,5 %) y frena al Dow; el Nasdaq cierra en 23.587,96 puntos gracias a los chips, con Broadcom subiendo un 8,72 % hasta 350,80 $.",
-   "title": "El Dow cierra en 48.993,88 puntos (−0,31 %) lastrado por Exxon y Chevron, mientras el Nasdaq sube un 1,09 %",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-   "id": "n20261211-dow-cierre-48993-petroleras"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-11T19:30:00Z",
-   "sentiment": "bajista",
-   "source": "Nation Thailand / Reuters",
-   "summary": "El crudo liquida el viernes en su nivel más bajo desde agosto después de que la Cámara de Representantes votara (213-208) limitar la implicación militar de EE. UU. en la guerra con Irán y por el cambio de liderazgo en Israel, que reducen la prima de riesgo.",
-   "title": "El Brent cierra en 84,77 $ tras caer un 6 %, su cierre más bajo desde agosto",
-   "url": "https://www.nationthailand.com/news/world/40074539",
-   "id": "n20261211-brent-cierre-8477-minimo-agosto"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T19:17:00Z",
-   "sentiment": "mixto",
-   "source": "The Company Chronicle",
-   "summary": "A las 14:17 h de Nueva York el S&P 500 cotizaba en torno a 7.093 puntos (+0,65 %), lejos del +1,1 % de media mañana; Broadcom (+8,8 %, unos 351 $) es el principal apoyo y las aerolíneas se disparan con la caída del crudo.",
-   "title": "Wall Street modera el rebote por la tarde: el S&P 500 sube un 0,65 % y el Nasdaq un 1,2 %, con el Dow plano",
-   "url": "https://thecompanychronicle.com/story/chip-index-airlines-oil-afternoon-fade-december-11-2026",
-   "id": "n20261211-sp500-modera-rebote-1417"
   }
  ]
 }
