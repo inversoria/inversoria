@@ -2,32 +2,32 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,27 %",
+    "change": "+0,52 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.956"
+    "value": "25.017,28"
    },
    {
-    "change": "+0,59 %",
+    "change": "+0,66 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.344"
+    "value": "7.349,16"
    },
    {
-    "change": "+0,52 %",
+    "change": "+0,45 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 49.831"
+    "value": "49.799,83"
    },
    {
-    "change": "+0,71 %",
+    "change": "+0,85 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.138,5"
+    "value": "19.300,5"
    },
    {
     "change": "+0,65 %",
@@ -37,49 +37,49 @@
     "value": "6.160,3"
    },
    {
-    "change": "−0,60 %",
+    "change": "−0,37 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.635 $"
+    "value": "≈ 3.604 $"
    },
    {
-    "change": "−1,56 %",
+    "change": "−0,50 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 88,62 $"
+    "value": "≈ 90,20 $"
    },
    {
-    "change": "−4,20 %",
+    "change": "−2,40 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 44.762 $"
+    "value": "≈ 44.771 $"
    },
    {
-    "change": "+0,50 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0717"
+    "value": "≈ 1,0690"
    },
    {
-    "change": "−0,37 %",
-    "dir": "down",
+    "change": "+0,12 %",
+    "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 105,90"
+    "value": "≈ 106,28"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "≈ 5,40 %"
+    "value": "5,41 %"
    }
   ],
-  "updatedAt": "2026-12-21T21:11:58Z"
+  "updatedAt": "2026-12-22T08:10:21Z"
  },
  "rates": {
   "items": [
@@ -127,10 +127,25 @@
    {
     "date": "2026-12-22",
     "importance": "normal",
-    "note": "Se espera un retroceso hasta unos 101,5 puntos, desde 103,3 en noviembre (las previsiones varían según la fuente).",
+    "note": "Se espera un retroceso hasta unos 101,6 puntos, desde 103,3 en noviembre.",
     "region": "EE. UU.",
     "time": "16:00",
     "title": "Confianza del consumidor de la Conference Board (diciembre)"
+   },
+   {
+    "date": "2026-12-22",
+    "importance": "normal",
+    "note": "Prueba de la demanda de deuda a largo plazo con el bono a 10 años en el 5 %.",
+    "region": "EE. UU.",
+    "title": "Subasta de bonos del Tesoro a 20 años"
+   },
+   {
+    "date": "2026-12-23",
+    "importance": "alta",
+    "note": "El avance fue del 0,6 % trimestral y el 2,7 % interanual. Publica el INE.",
+    "region": "España",
+    "time": "09:00",
+    "title": "PIB del tercer trimestre (dato definitivo)"
    },
    {
     "date": "2026-12-23",
@@ -159,7 +174,15 @@
    {
     "date": "2026-12-24",
     "importance": "normal",
-    "note": "Wall Street cierra a las 19:00 (hora de Madrid) y la Bolsa española opera media sesión.",
+    "note": "Dato anterior: 181.000, mínimo en más de 57 años, distorsionado por ciberataques. Algún calendario lo adelanta al miércoles 23.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Peticiones semanales de subsidio por desempleo"
+   },
+   {
+    "date": "2026-12-24",
+    "importance": "normal",
+    "note": "Wall Street cierra a las 19:00 (hora de Madrid) y la Bolsa española, a las 14:00.",
     "region": "Global",
     "title": "Nochebuena: sesiones reducidas"
    },
@@ -178,11 +201,40 @@
     "title": "Navidad: mercados cerrados"
    },
    {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "Pekín limitará la exportación de determinados robots avanzados y sus componentes.",
+    "region": "China",
+    "title": "Entran en vigor los controles a la exportación de robots avanzados"
+   },
+   {
+    "date": "2026-12-30",
+    "importance": "alta",
+    "note": "Primera estimación del INE para el cierre de 2026; sin consenso disponible.",
+    "region": "España",
+    "time": "09:00",
+    "title": "IPC adelantado de diciembre"
+   },
+   {
     "date": "2026-12-30",
     "importance": "alta",
     "note": "Detalle del debate tras la subida de 25 pb al 4,00–4,25 % y pistas sobre el ritmo de nuevas subidas en 2027.",
     "region": "EE. UU.",
     "title": "Actas de la reunión de la Fed del 9 de diciembre"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; fecha estimada y sin consenso disponible.",
+    "region": "China",
+    "title": "PMI manufacturero oficial (diciembre)"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Los mercados de BME cierran a las 14:00.",
+    "region": "España",
+    "title": "Nochevieja: media sesión en la Bolsa española"
    },
    {
     "date": "2027-01-01",
@@ -208,7 +260,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-21T21:11:58Z"
+  "updatedAt": "2026-12-22T08:10:21Z"
  },
  "history": {
   "series": {
@@ -494,6 +546,10 @@
      {
       "t": "2026-12-21T21:11:58Z",
       "v": 88.62
+     },
+     {
+      "t": "2026-12-22T08:10:21Z",
+      "v": 90.2
      }
     ],
     "unit": "$"
@@ -880,6 +936,10 @@
      {
       "t": "2026-12-21T18:49:00Z",
       "v": 44762
+     },
+     {
+      "t": "2026-12-22T06:45:00Z",
+      "v": 44771
      }
     ],
     "unit": "$"
@@ -1189,7 +1249,7 @@
      },
      {
       "t": "2026-12-21T21:00:00Z",
-      "v": 49830.8
+      "v": 49799.83
      }
     ],
     "unit": ""
@@ -1384,6 +1444,10 @@
      {
       "t": "2026-12-21T15:00:00Z",
       "v": 1.0717
+     },
+     {
+      "t": "2026-12-22T08:10:21Z",
+      "v": 1.069
      }
     ],
     "unit": ""
@@ -1778,6 +1842,10 @@
      {
       "t": "2026-12-21T21:11:58Z",
       "v": 3635.23
+     },
+     {
+      "t": "2026-12-22T05:45:00Z",
+      "v": 3603.55
      }
     ],
     "unit": "$"
@@ -2176,6 +2244,10 @@
      {
       "t": "2026-12-21T16:35:00Z",
       "v": 19138.5
+     },
+     {
+      "t": "2026-12-22T08:10:21Z",
+      "v": 19300.5
      }
     ],
     "unit": ""
@@ -2457,7 +2529,7 @@
      },
      {
       "t": "2026-12-21T21:00:00Z",
-      "v": 24956.03
+      "v": 25017.28
      }
     ],
     "unit": ""
@@ -2763,7 +2835,7 @@
      },
      {
       "t": "2026-12-21T21:00:00Z",
-      "v": 7344.23
+      "v": 7349.16
      }
     ],
     "unit": ""
@@ -2894,14 +2966,106 @@
      {
       "t": "2026-12-21T17:10:27Z",
       "v": 5.4
+     },
+     {
+      "t": "2026-12-21T21:00:00Z",
+      "v": 5.41
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-21T21:11:58Z"
+  "updatedAt": "2026-12-22T08:10:21Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T08:10:21Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "Santander sube un 1,34 %, BBVA un 1,13 % y Logista rebota un 1,33 % tras el desplome del lunes. El selectivo cerró la víspera en 19.138,5 puntos.",
+   "title": "El Ibex 35 abre con una subida del 0,85 % y alcanza los 19.300 puntos",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-se-asoma-a-los-19300-puntos-de-la-mano-n-980949",
+   "id": "n20261222-ibex-abre-19300"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T08:10:21Z",
+   "sentiment": "bajista",
+   "source": "Infobae",
+   "summary": "Pekín critica la aplicación extraterritorial de la nueva ley; el lunes ya prometió «medidas contundentes» si entra en vigor.",
+   "title": "China acusa a EE. UU. de «coaccionar» a terceros países con sus controles de chips",
+   "url": "https://www.infobae.com/america/agencias/2026/12/22/china-acusa-a-ee-uu-de-querer-coaccionar-a-terceros-paises-con-sus-controles-de-chips/",
+   "id": "n20261222-china-acusa-coaccion-chips"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T08:10:21Z",
+   "sentiment": "mixto",
+   "source": "AP (vía Audacy)",
+   "summary": "El barril cede un 0,5 % tras recuperar el lunes los 90 $. Los ataques a buques en el estrecho de Ormuz compensan el temor a un excedente de crudo en 2027.",
+   "title": "El Brent cotiza en torno a 90,20 $ con el foco en Ormuz y en el exceso de oferta",
+   "url": "https://www.audacy.com/kdawn/news/business/stock-markets-ai-earnings-oil-chips-c6868dc9f41bfd4c81ebe09fdf5faa8b",
+   "id": "n20261222-brent-9020-ormuz"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T07:00:00Z",
+   "sentiment": "bajista",
+   "source": "Investing.com",
+   "summary": "La primera estimación era del 0,7 %, que también era lo previsto. El crecimiento interanual queda en el 1,8 %, frente al 1,9 % esperado, y la renta real disponible por habitante no crece.",
+   "title": "El PIB británico del tercer trimestre se revisa a la baja hasta el 0,6 %",
+   "url": "https://www.investing.com/news/economy-news/uk-q3-gdp-growth-revised-down-to-06-misses-forecast-as-living-standards-stall-5099583",
+   "id": "n20261222-pib-reino-unido-06"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T06:45:00Z",
+   "sentiment": "bajista",
+   "source": "FinanceFeeds",
+   "summary": "Cede en torno a un 2,4 % en 24 horas, hasta 44.771 $, y el índice de miedo y codicia marca 12 puntos, en zona de miedo extremo.",
+   "title": "El bitcoin baja de los 45.000 $ con nuevas salidas de los ETF",
+   "url": "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+   "id": "n20261222-bitcoin-44771-salidas-etf"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T06:10:14Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Yahoo Finance)",
+   "summary": "El MSCI Asia-Pacífico sin Japón baja cerca de un 1,3 % y el Nikkei un 0,4 %, con SK Hynix entre los más castigados, en una sesión de poco volumen antes de Navidad.",
+   "title": "Las bolsas asiáticas caen por el veto a los chips: Corea y Taiwán ceden en torno a un 2 %",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asian-shares-weaken-us-chip-061014542.html",
+   "id": "n20261222-asia-cae-chips-kospi"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T05:45:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía MarketScreener)",
+   "summary": "El metal cotiza después en 3.603,55 $ por onza, presionado por las apuestas de nuevas subidas de la Fed y a la espera del PCE del miércoles.",
+   "title": "El oro toca 3.593,89 $, su nivel más bajo desde el 2 de diciembre",
+   "url": "https://www.marketscreener.com/news/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh-ce7850d3dc8cff21",
+   "id": "n20261222-oro-3594-minimo-tres-semanas"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-21T21:55:59Z",
+   "sentiment": "bajista",
+   "source": "Yahoo News",
+   "summary": "El paquete da al Congreso poder sobre las exportaciones de chips avanzados, obliga a rastrearlos y presiona a los países aliados para limitar la venta de equipos a China. La Casa Blanca no ha aclarado si Trump la firmará.",
+   "title": "La Cámara de EE. UU. aprueba por 331-0 los controles a los chips de IA y envía la ley a Trump",
+   "url": "https://www.yahoo.com/news/politics/articles/us-house-votes-tighten-ai-215559680.html",
+   "id": "n20261221-camara-aprueba-chips-331-0"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -2940,10 +3104,10 @@
    "importance": "alta",
    "publishedAt": "2026-12-21T21:00:00Z",
    "sentiment": "alcista",
-   "source": "Business Upturn",
-   "summary": "El Dow Jones avanza un 0,52 % hasta 49.831 puntos y el Nasdaq un 0,27 % hasta 24.956, según datos preliminares de cierre, en el arranque de una semana corta por Navidad y a la espera del PCE del miércoles.",
-   "title": "Wall Street suma su cuarta subida seguida: el S&P 500 gana un 0,59 % hasta 7.344 puntos",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-to-close-out-mondays-session/",
+   "source": "CEO Economy",
+   "summary": "El Dow Jones avanza un 0,45 % hasta 49.799,83 puntos y el Nasdaq un 0,52 % hasta 25.017,28 al cierre definitivo, en el arranque de una semana corta por Navidad y a la espera del PCE del miércoles.",
+   "title": "Wall Street suma su cuarta subida seguida: el S&P 500 gana un 0,66 % hasta 7.349 puntos",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
    "id": "n20261221-wall-street-cierre-cuarta-alza"
   },
   {
@@ -4463,94 +4627,6 @@
    "title": "Wall Street abre estable tras el desplome del jueves: el S&P 500 cede un 0,1 % y el Nasdaq sube un 0,2 %",
    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html",
    "id": "n20261211-wall-street-abre-estable"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T14:15:00Z",
-   "sentiment": "mixto",
-   "source": "Yahoo Finance / Benzinga / Invezz",
-   "summary": "Nvidia, que cayó un 5,5 % el jueves, se mueve sin dirección clara en la apertura (las fuentes discrepan entre leves subidas y bajadas) y sigue en una marcada tendencia bajista.",
-   "title": "Los fabricantes de chips intentan rebotar: Micron sube cerca de un 3 % y Broadcom un 2,6 %",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-stabilizes-as-chip-sector-attempts-rebound-141557916.html",
-   "id": "n20261211-chips-rebotan-micron-broadcom"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T14:10:33Z",
-   "sentiment": "bajista",
-   "source": "CoinDesk / Trading Economics",
-   "summary": "El crudo marca mínimos desde agosto; Trading Economics sitúa el Brent en 85,48 $ (−5,21 %). El oro se mantiene cerca de 3.700 $ y el bitcoin cotiza por debajo de 47.000 $.",
-   "title": "El Brent se hunde un 5,6 % hasta 85,15 $ y el WTI cae a 77,24 $ por la esperanza de fin de la guerra con Irán",
-   "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
-   "id": "n20261211-brent-8515-fin-guerra-iran"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T14:10:33Z",
-   "sentiment": "alcista",
-   "source": "FX Broker Trust / CoinDesk",
-   "summary": "Tras el desplome de más del 3 % del Nasdaq el jueves, los futuros estadounidenses se dan la vuelta durante la sesión europea y suben liderados por las tecnológicas, aunque los analistas califican el rebote de frágil.",
-   "title": "Los futuros de Wall Street borran las pérdidas y pasan a terreno positivo, con la tecnología al frente",
-   "url": "https://www.fxbrokertrust.com/insights/european-session-wrap-oil-slumps-over-5-us-futures-rebound",
-   "id": "n20261211-futuros-eeuu-giran-positivo"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T12:20:00Z",
-   "sentiment": "bajista",
-   "source": "Bolsamanía / Demócrata",
-   "summary": "Tras tocar un mínimo de 18.810 puntos a primera hora, el selectivo modera las pérdidas a las 13:20; Repsol (−4,6 %), Solaria y Unicaja lideraban las caídas a media sesión, mientras Cellnex, IAG, Colonial, Telefónica y Redeia subían.",
-   "title": "El Ibex 35 recorta caídas y recupera los 19.000 puntos: cede un 0,95 %, hasta 19.060,3",
-   "url": "https://www.bolsamania.com/noticias/mercados/economiabolsa--el-ibex-35-lucha-por-retomar-los-19000-puntos-en-la-media-sesion--13-ante-las-dudas-sobre-la-ia--24447614.html",
-   "id": "n20261211-ibex-recorta-19060"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T12:10:21Z",
-   "sentiment": "mixto",
-   "source": "Yahoo Finance / MLQ.ai",
-   "summary": "Tras cerrar el jueves el S&P 500 en 7.046,57 (−2,91 %) y el Nasdaq en 23.334,34 (−3,03 %), los futuros oscilan entre leves caídas y ligeras subidas según la fuente; Nvidia se acerca a la mitad de su máximo de octubre.",
-   "title": "Los futuros de Wall Street se estabilizan tras el desplome del jueves, con señales dispares",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-   "id": "n20261211-futuros-wall-street-planos"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T12:10:21Z",
-   "sentiment": "bajista",
-   "source": "The Objective / El Boletín",
-   "summary": "El selectivo modera las pérdidas tras haber caído más de un 2 % a primera hora, con Repsol, Solaria y la banca entre los más castigados por las dudas sobre la IA y la Fed. Se encamina a cerrar en negativo la segunda semana de diciembre.",
-   "title": "El Ibex 35 lucha por recuperar los 19.000 puntos: cede un 1,34 % a media sesión, hasta 18.984,6",
-   "url": "https://theobjective.com/economia/2026-12-11/ibex-35-puntos-dudas-ia/",
-   "id": "n20261211-ibex-media-sesion-18984"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T12:10:21Z",
-   "sentiment": "mixto",
-   "source": "NPR (vía APR) / Yahoo News",
-   "summary": "La medida, aprobada por la Cámara, mantiene la financiación hasta el 19 de marzo de 2027; si no se aprueba y firma antes de medianoche, el cierre comenzaría el 12 de diciembre.",
-   "title": "El Senado de EE. UU. vota hoy la prórroga presupuestaria para evitar el tercer cierre del Gobierno de 2026",
-   "url": "https://www.apr.org/politics-government/2026-12-11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
-   "id": "n20261211-senado-vota-financiacion"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T12:10:21Z",
-   "sentiment": "bajista",
-   "source": "Cryptotimes / Gate / Bitcoinist",
-   "summary": "La criptomoneda cotiza entre 46.650 y 47.260 $ según la fuente, con salidas netas de unos 180 millones en 24 horas; la zona de 47.800–48.000 $ pasa a ser resistencia.",
-   "title": "El bitcoin cae por debajo de 47.000 $ y el índice de miedo y codicia se hunde hasta 5",
-   "url": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/",
-   "id": "n20261211-bitcoin-miedo-extremo"
   }
  ]
 }
