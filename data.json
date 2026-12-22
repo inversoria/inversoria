@@ -2,67 +2,67 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,52 %",
-    "dir": "up",
+    "change": "−1,20 %",
+    "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.017,28"
+    "value": "24.716,32"
    },
    {
-    "change": "+0,66 %",
-    "dir": "up",
+    "change": "−0,54 %",
+    "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.349,16"
+    "value": "7.309,27"
    },
    {
-    "change": "+0,45 %",
+    "change": "+0,01 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.799,83"
+    "value": "49.801,53"
    },
    {
-    "change": "+0,75 %",
+    "change": "+0,84 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.282,4"
+    "value": "19.300,1"
    },
    {
-    "change": "+0,46 %",
+    "change": "+0,21 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.188,65"
+    "value": "6.173,03"
    },
    {
-    "change": "−0,75 %",
+    "change": "−0,44 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.591 $"
+    "value": "≈ 3.610 $"
    },
    {
-    "change": "+1,13 %",
+    "change": "+2,9 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "≈ 91,63 $"
+    "value": "≈ 93,22 $"
    },
    {
-    "change": "+0,50 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 45.592 $"
+    "value": "≈ 45.350 $"
    },
    {
-    "change": "−0,07 %",
-    "dir": "down",
+    "change": "+0,03 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0698"
+    "value": "≈ 1,0706"
    },
    {
     "change": "+0,12 %",
@@ -79,7 +79,7 @@
     "value": "5,41 %"
    }
   ],
-  "updatedAt": "2026-12-22T12:10:30Z"
+  "updatedAt": "2026-12-22T17:11:40Z"
  },
  "rates": {
   "items": [
@@ -127,16 +127,9 @@
    {
     "date": "2026-12-22",
     "importance": "normal",
-    "note": "Se espera un retroceso hasta unos 101,6 puntos, desde 103,3 en noviembre.",
+    "note": "Reapertura de 13.000 millones de dólares; la subasta de noviembre se adjudicó al 5,459 %. Prueba de la demanda de deuda a largo plazo con el bono a 10 años en torno al 5 %.",
     "region": "EE. UU.",
-    "time": "16:00",
-    "title": "Confianza del consumidor de la Conference Board (diciembre)"
-   },
-   {
-    "date": "2026-12-22",
-    "importance": "normal",
-    "note": "Reapertura de 13.000 millones de dólares con cupón del 5,375 %. Prueba de la demanda de deuda a largo plazo con el bono a 10 años en el 5 %.",
-    "region": "EE. UU.",
+    "time": "19:00",
     "title": "Subasta de bonos del Tesoro a 20 años"
    },
    {
@@ -260,7 +253,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-22T12:10:30Z"
+  "updatedAt": "2026-12-22T17:11:40Z"
  },
  "history": {
   "series": {
@@ -554,6 +547,10 @@
      {
       "t": "2026-12-22T09:46:00Z",
       "v": 91.63
+     },
+     {
+      "t": "2026-12-22T17:11:40Z",
+      "v": 93.22
      }
     ],
     "unit": "$"
@@ -948,6 +945,10 @@
      {
       "t": "2026-12-22T12:10:30Z",
       "v": 45592
+     },
+     {
+      "t": "2026-12-22T16:11:00Z",
+      "v": 45350
      }
     ],
     "unit": "$"
@@ -1258,6 +1259,10 @@
      {
       "t": "2026-12-21T21:00:00Z",
       "v": 49799.83
+     },
+     {
+      "t": "2026-12-22T17:11:40Z",
+      "v": 49801.53
      }
     ],
     "unit": ""
@@ -1460,6 +1465,10 @@
      {
       "t": "2026-12-22T12:10:30Z",
       "v": 1.0698
+     },
+     {
+      "t": "2026-12-22T17:11:40Z",
+      "v": 1.0706
      }
     ],
     "unit": ""
@@ -1862,6 +1871,10 @@
      {
       "t": "2026-12-22T12:10:30Z",
       "v": 3590.81
+     },
+     {
+      "t": "2026-12-22T14:57:00Z",
+      "v": 3609.66
      }
     ],
     "unit": "$"
@@ -2268,6 +2281,10 @@
      {
       "t": "2026-12-22T11:06:00Z",
       "v": 19282.4
+     },
+     {
+      "t": "2026-12-22T16:35:00Z",
+      "v": 19300.1
      }
     ],
     "unit": ""
@@ -2550,6 +2567,10 @@
      {
       "t": "2026-12-21T21:00:00Z",
       "v": 25017.28
+     },
+     {
+      "t": "2026-12-22T17:11:40Z",
+      "v": 24716.32
      }
     ],
     "unit": ""
@@ -2856,6 +2877,10 @@
      {
       "t": "2026-12-21T21:00:00Z",
       "v": 7349.16
+     },
+     {
+      "t": "2026-12-22T17:11:40Z",
+      "v": 7309.27
      }
     ],
     "unit": ""
@@ -2995,9 +3020,75 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-22T12:10:30Z"
+  "updatedAt": "2026-12-22T17:11:40Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T17:10:21Z",
+   "sentiment": "alcista",
+   "source": "Unbiased Headlines",
+   "summary": "El barril cotiza en torno a 93,22 $, en máximos de casi tres semanas. Los hutíes reivindican nuevos ataques contra instalaciones saudíes e Irán habla de cuatro petroleros en llamas cerca de Ormuz.",
+   "title": "El Brent sube casi un 3 % y supera los 93 $ por los ataques a la energía saudí y a petroleros",
+   "url": "https://unbiasedheadlines.com/article/brent-rises-near-3-to-93-as-houthis-claim-new-saudi-strikes-and-iran-says-four",
+   "id": "n20261222-brent-93-huties-arabia"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T17:10:21Z",
+   "sentiment": "bajista",
+   "source": "Benzinga / IBTimes",
+   "summary": "En la primera parte de la sesión el S&P 500 cede un 0,54 % hasta 7.309 puntos y el Dow Jones queda plano. AMD llega a perder cerca de un 8 %, Intel un 6 % y Nvidia casi un 4 %.",
+   "title": "El Nasdaq cae un 1,2 % por la ley de chips y Wall Street frena su racha de cuatro subidas",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/64373794/nasdaq-down-300-points-paychex-shares-gain-after-upbeat-earnings",
+   "id": "n20261222-wall-street-nasdaq-cae-12-chips"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T17:10:21Z",
+   "sentiment": "alcista",
+   "source": "dpa-AFX (vía Ariva)",
+   "summary": "El Euro Stoxx 50 gana un 0,21 % hasta 6.173 puntos y el Stoxx 600 un 0,53 %, en máximos de varias semanas para el índice alemán, que roza su nivel más alto desde mediados de noviembre.",
+   "title": "El DAX sube un 0,59 % hasta 25.940 puntos y encadena cuatro sesiones al alza",
+   "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-12249759",
+   "id": "n20261222-dax-cierre-25940-eurostoxx"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-22T17:10:21Z",
+   "sentiment": "alcista",
+   "source": "Benzinga",
+   "summary": "Gana 1,30 $ por acción en el trimestre, frente a los 1,27 $ esperados, aunque los ingresos quedan ligeramente por debajo de lo previsto.",
+   "title": "Paychex sube en bolsa tras superar las previsiones de beneficio y mejorar su perspectiva",
+   "url": "https://benzinga.com/markets/earnings/26/12/64376486/paychex-raises-profit-outlook-as-hr-outsourcing-business-booms",
+   "id": "n20261222-paychex-supera-previsiones"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-22T16:35:00Z",
+   "sentiment": "alcista",
+   "source": "Bolsamanía",
+   "summary": "Rovi, Logista y Telefónica lideran los avances, en una jornada en la que la bolsa española esquiva la caída de los valores de chips.",
+   "title": "El Ibex 35 cierra con un alza del 0,84 % en 19.300,1 puntos, su cuarta subida seguida",
+   "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-084-hasta-1930010-puntos--24495685.html",
+   "id": "n20261222-ibex-cierre-19300-cuarta-subida"
+  },
+  {
+   "category": "macro",
+   "importance": "alerta",
+   "publishedAt": "2026-12-22T15:00:00Z",
+   "sentiment": "bajista",
+   "source": "Quartz / AOL",
+   "summary": "El índice de la Conference Board pierde 10,2 puntos desde los 102,4 revisados de noviembre, cuando se esperaban unos 102. Las expectativas bajan a 73,8, por debajo del nivel de 80 que la entidad asocia a riesgo de recesión.",
+   "title": "La confianza del consumidor de EE. UU. se desploma a 92,2 puntos, su mayor caída mensual desde 2020",
+   "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
+   "id": "n20261222-confianza-consumidor-eeuu-922"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4581,72 +4672,6 @@
    "title": "Wall Street modera el rebote por la tarde: el S&P 500 sube un 0,65 % y el Nasdaq un 1,2 %, con el Dow plano",
    "url": "https://thecompanychronicle.com/story/chip-index-airlines-oil-afternoon-fade-december-11-2026",
    "id": "n20261211-sp500-modera-rebote-1417"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T19:17:00Z",
-   "sentiment": "alcista",
-   "source": "The Company Chronicle",
-   "summary": "El rendimiento del Treasury a 10 años baja desde el 4,93 % con la caída del petróleo, un alivio para el coste de financiación tras el desplome bursátil del jueves.",
-   "title": "La rentabilidad del bono a 10 años de EE. UU. cede hasta el entorno del 4,90 %",
-   "url": "https://thecompanychronicle.com/story/chip-index-airlines-oil-afternoon-fade-december-11-2026",
-   "id": "n20261211-bono-10-anos-490"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T19:10:29Z",
-   "sentiment": "mixto",
-   "source": "AP / CNBC",
-   "summary": "Según AP, Broadcom es el valor que más impulsa al S&P 500 tras sus resultados y se encamina a subir un 9 % en la semana; United Airlines, Carnival y Royal Caribbean avanzan gracias a la caída de casi un 6 % del WTI, hasta unos 77 $, mientras Exxon y Chevron ceden más de un 5 %.",
-   "title": "Aerolíneas y cruceros suben con el abaratamiento del combustible; Broadcom llega a ganar un 8,8 %",
-   "url": "https://www.whec.com/ap-top-news/wall-street-halts-a-global-sell-off-after-oil-prices-ease-and-ai-stocks-stabilize-at-least-for-now/",
-   "id": "n20261211-aerolineas-cruceros-broadcom-88"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T18:10:21Z",
-   "sentiment": "neutral",
-   "source": "NPR / CBS News / The Hill",
-   "summary": "La prórroga financia la Administración hasta el 19 de marzo, sin fondos ni límites para la guerra con Irán; falta la votación final, que sin consentimiento unánime se iría al sábado y provocaría una breve falta de financiación.",
-   "title": "El Senado de EE. UU. supera el voto de procedimiento (85-14) para evitar el cierre del Gobierno",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-   "id": "n20261211-senado-supera-voto-85-14"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T17:33:00Z",
-   "sentiment": "bajista",
-   "source": "AD HOC NEWS",
-   "summary": "El índice de referencia de la eurozona pierde 45,53 puntos en la sesión del viernes tras haber llegado a caer cerca de un 1,5 % por la mañana.",
-   "title": "El Euro Stoxx 50 cierra en 6.075,43 puntos (−0,74 %) por los temores sobre la IA",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-0-74-prozent-lower-as-ai-fears-persist/70666389",
-   "id": "n20261211-eurostoxx50-cierre-6075"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T17:10:25Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance / AP",
-   "summary": "El Dow Jones y el S&P 500 avanzan un 0,3 % a media sesión, apoyados en el abaratamiento del petróleo, mientras las energéticas (Exxon y Chevron, en torno a −5 %) y Dell (−7 %) siguen a la baja.",
-   "title": "Wall Street frena la venta global: el Nasdaq sube un 0,6 % y Broadcom se dispara un 7,3 %",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-   "id": "n20261211-wall-street-rebote-broadcom"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-11T16:53:00Z",
-   "sentiment": "alcista",
-   "source": "The Korea Times / Yahoo Finance",
-   "summary": "A las 11:53 h de Nueva York, el Dow gana 237,82 puntos (+0,48 %), hasta 49.386,41, y el S&P 500 un 0,74 %, hasta 7.098,37; Broadcom y Micron suben más de un 6 %, mientras Exxon y Chevron caen más de un 5 % por el desplome del crudo.",
-   "title": "Wall Street amplía el rebote: el Nasdaq sube un 1,1 % y el índice de chips se dispara un 3,5 %",
-   "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery",
-   "id": "n20261211-nasdaq-sube-11-chips-35"
   }
  ]
 }
