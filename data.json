@@ -2,32 +2,32 @@
  "quotes": {
   "items": [
    {
-    "change": "−1,1 %",
+    "change": "−1,08 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.740"
+    "value": "24.745,98"
    },
    {
-    "change": "−0,4 %",
+    "change": "−0,42 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.320"
+    "value": "7.318,07"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,04 %",
+    "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 49.800"
+    "value": "49.781,23"
    },
    {
-    "change": "+0,84 %",
+    "change": "+0,74 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.300,1"
+    "value": "19.442,3"
    },
    {
     "change": "+0,21 %",
@@ -37,32 +37,32 @@
     "value": "6.173,03"
    },
    {
-    "change": "−0,49 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.608 $"
+    "value": "3.599,36 $"
    },
    {
-    "change": "+3,63 %",
-    "dir": "up",
+    "change": "−0,5 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "93,90 $"
+    "value": "93,42 $"
+   },
+   {
+    "change": "+5,7 %",
+    "dir": "up",
+    "key": "btc",
+    "name": "Bitcoin",
+    "value": "≈ 47.273 $"
    },
    {
     "change": "",
     "dir": "flat",
-    "key": "btc",
-    "name": "Bitcoin",
-    "value": "≈ 45.309 $"
-   },
-   {
-    "change": "+0,05 %",
-    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0702"
+    "value": "≈ 1,0675"
    },
    {
     "change": "−0,02 %",
@@ -79,7 +79,7 @@
     "value": "5,41 %"
    }
   ],
-  "updatedAt": "2026-12-22T21:11:19Z"
+  "updatedAt": "2026-12-23T08:10:28Z"
  },
  "rates": {
   "items": [
@@ -126,14 +126,6 @@
   "items": [
    {
     "date": "2026-12-23",
-    "importance": "alta",
-    "note": "El avance fue del 0,6 % trimestral y el 2,7 % interanual. Publica el INE.",
-    "region": "España",
-    "time": "09:00",
-    "title": "PIB del tercer trimestre (dato definitivo)"
-   },
-   {
-    "date": "2026-12-23",
     "importance": "normal",
     "note": "Dato de noviembre. Se espera una caída del 0,5 % mensual; sin transporte, un alza en torno al 0,4 %.",
     "region": "EE. UU.",
@@ -143,7 +135,7 @@
    {
     "date": "2026-12-23",
     "importance": "alta",
-    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,2-3,3 % interanual; PCE general, en torno al 0,0 % mensual.",
+    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,2-3,3 % interanual (3,3 % en octubre); PCE general: plano en el mes y 3,7 % interanual (3,8 % en octubre).",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
@@ -186,6 +178,22 @@
     "title": "Navidad: mercados cerrados"
    },
    {
+    "date": "2026-12-28",
+    "importance": "normal",
+    "note": "Publica la Oficina del Censo; fecha según Econoday y sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Balanza comercial de bienes (avance)"
+   },
+   {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "15:00",
+    "title": "Precios de la vivienda S&P Case-Shiller (octubre)"
+   },
+   {
     "date": "2026-12-29",
     "importance": "normal",
     "note": "Pekín limitará la exportación de determinados robots avanzados y sus componentes.",
@@ -202,10 +210,35 @@
    },
    {
     "date": "2026-12-30",
+    "importance": "normal",
+    "note": "Publica el INE; sin consenso disponible.",
+    "region": "España",
+    "time": "09:00",
+    "title": "Comercio minorista (noviembre)"
+   },
+   {
+    "date": "2026-12-30",
     "importance": "alta",
     "note": "Detalle del debate tras la subida de 25 pb al 4,00–4,25 % y pistas sobre el ritmo de nuevas subidas en 2027.",
     "region": "EE. UU.",
+    "time": "20:00",
     "title": "Actas de la reunión de la Fed del 9 de diciembre"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Último dato semanal de empleo del año; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Peticiones semanales de subsidio por desempleo"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Sin consenso disponible; algún calendario lo sitúa el día 30.",
+    "region": "EE. UU.",
+    "time": "15:45",
+    "title": "PMI de Chicago (diciembre)"
    },
    {
     "date": "2026-12-31",
@@ -245,7 +278,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-22T21:11:19Z"
+  "updatedAt": "2026-12-23T08:10:28Z"
  },
  "history": {
   "series": {
@@ -547,6 +580,10 @@
      {
       "t": "2026-12-22T19:30:00Z",
       "v": 93.9
+     },
+     {
+      "t": "2026-12-23T01:50:00Z",
+      "v": 93.42
      }
     ],
     "unit": "$"
@@ -949,6 +986,10 @@
      {
       "t": "2026-12-22T16:23:00Z",
       "v": 45309
+     },
+     {
+      "t": "2026-12-23T07:07:00Z",
+      "v": 47273
      }
     ],
     "unit": "$"
@@ -1263,6 +1304,10 @@
      {
       "t": "2026-12-22T17:11:40Z",
       "v": 49801.53
+     },
+     {
+      "t": "2026-12-22T21:00:00Z",
+      "v": 49781.23
      }
     ],
     "unit": ""
@@ -1469,6 +1514,10 @@
      {
       "t": "2026-12-22T17:11:40Z",
       "v": 1.0706
+     },
+     {
+      "t": "2026-12-23T06:49:00Z",
+      "v": 1.0675
      }
     ],
     "unit": ""
@@ -1875,6 +1924,10 @@
      {
       "t": "2026-12-22T14:57:00Z",
       "v": 3609.66
+     },
+     {
+      "t": "2026-12-23T03:42:00Z",
+      "v": 3599.36
      }
     ],
     "unit": "$"
@@ -2285,6 +2338,10 @@
      {
       "t": "2026-12-22T16:35:00Z",
       "v": 19300.1
+     },
+     {
+      "t": "2026-12-23T08:00:00Z",
+      "v": 19442.3
      }
     ],
     "unit": ""
@@ -2571,6 +2628,10 @@
      {
       "t": "2026-12-22T17:11:40Z",
       "v": 24716.32
+     },
+     {
+      "t": "2026-12-22T21:00:00Z",
+      "v": 24745.98
      }
     ],
     "unit": ""
@@ -2881,6 +2942,10 @@
      {
       "t": "2026-12-22T17:11:40Z",
       "v": 7309.27
+     },
+     {
+      "t": "2026-12-22T21:00:00Z",
+      "v": 7318.07
      }
     ],
     "unit": ""
@@ -3020,9 +3085,108 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-22T21:11:19Z"
+  "updatedAt": "2026-12-23T08:10:28Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T08:10:28Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Los del S&P 500 bajan un 0,42 %. El martes el índice cerró en 7.318,07 puntos y el Nasdaq en 24.745,98, con un desplome del 4,57 % en el sector de los semiconductores.",
+   "title": "Los futuros de Wall Street caen antes del PCE: el Nasdaq 100 cede más de un 1 %",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "id": "n20261223-futuros-eeuu-caen-pce"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T08:10:28Z",
+   "sentiment": "mixto",
+   "source": "CNBC",
+   "summary": "El presidente dice que está estudiando el texto, aprobado sin votos en contra en el Congreso. La norma restringe la venta de chips avanzados a China y da al Congreso más control sobre las licencias.",
+   "title": "Trump no aclara si firmará la ley que limita la exportación de chips de IA: «Ya veremos»",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "id": "n20261223-trump-ley-chips-veremos"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T08:10:28Z",
+   "sentiment": "mixto",
+   "source": "Korea JoongAng Daily",
+   "summary": "El índice coreano termina en 5.223,44 puntos tras las dudas de Trump sobre la ley de chips, con Samsung al alza. El japonés baja hasta unos 60.196 puntos.",
+   "title": "Asia cierra dividida: el Kospi sube un 0,97 % y el Nikkei cae un 1,3 %",
+   "url": "https://www.koreajoongangdaily.com/business/kospi-closes-higher-despite-us-chip-curbs/13037857",
+   "id": "n20261223-asia-kospi-sube-nikkei-cae"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T08:00:00Z",
+   "sentiment": "alcista",
+   "source": "El Español",
+   "summary": "El avance de octubre era del 0,6 %. El crecimiento interanual se mantiene en el 2,7 %, y la revisión se atribuye a una menor desaceleración del consumo y la inversión.",
+   "title": "El INE eleva una décima el PIB español del tercer trimestre, hasta el 0,7 %",
+   "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
+   "id": "n20261223-pib-espana-07"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T08:00:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "El selectivo marca 19.442,3 puntos en la apertura, con BBVA, Santander e IAG al frente, y busca su quinta subida seguida a la espera del PCE y el PIB de EE. UU.",
+   "title": "El Ibex 35 abre con un alza del 0,74 % y supera los 19.400 puntos",
+   "url": "https://estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-se-impulsa-por-encima-de-los-19400-n-981333",
+   "id": "n20261223-ibex-abre-19442"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T07:07:00Z",
+   "sentiment": "alcista",
+   "source": "FinanceFeeds",
+   "summary": "Sube un 5,7 % en 24 horas, hasta unos 47.273 $, apoyado en parte por el cierre de posiciones bajistas. Los ETF al contado de EE. UU. perdieron 216,6 millones de dólares el lunes.",
+   "title": "El bitcoin recupera los 47.000 $ pese a las salidas de los ETF",
+   "url": "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/",
+   "id": "n20261223-bitcoin-recupera-47000"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T06:49:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "El dólar gana terreno antes del PCE: el encarecimiento de la energía eleva los rendimientos de los bonos y las apuestas por más subidas de la Fed.",
+   "title": "El euro baja hacia 1,0675 $, cerca de mínimos de 21 meses",
+   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-gathers-strength-as-pce-inflation-data-takes-centre-stage-202612230649",
+   "id": "n20261223-euro-10675-dolar-maximos"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T03:42:00Z",
+   "sentiment": "neutral",
+   "source": "Samaa",
+   "summary": "El metal cotiza en 3.599,36 $ por onza, casi sin cambios, a la espera del dato de inflación PCE de EE. UU.",
+   "title": "El oro se estabiliza en torno a 3.600 $ tras marcar mínimos desde finales de noviembre",
+   "url": "https://www.samaa.tv/2087362751-gold-prices-steady-23-dec-2026",
+   "id": "n20261223-oro-estable-3599"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T01:50:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Business Recorder)",
+   "summary": "El crudo se modera después de tocar el martes máximos de casi tres semanas por los ataques a la energía saudí y a petroleros en Ormuz.",
+   "title": "El Brent cede un 0,5 % hasta 93,42 $ tras descartar Trump un ataque inmediato a Irán",
+   "url": "https://www.brecorder.com/news/40454929/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan",
+   "id": "n20261223-brent-cede-9342-trump-iran"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4573,105 +4737,6 @@
    "title": "El oro cae un 1,53 %, hasta 3.680 $, presionado por el dólar y los bancos centrales",
    "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html",
    "id": "n20261214-oro-cae-153-3680"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T10:00:00Z",
-   "sentiment": "bajista",
-   "source": "Univest / Analytics Insight",
-   "summary": "La criptomoneda baja alrededor de un 1,83 % en 24 horas tras la subida de tipos de la Fed y las liquidaciones; el indicador de sentimiento se hunde en «miedo extremo».",
-   "title": "El bitcoin cede un 1,8 %, hasta unos 47.500 $, con el índice de miedo y codicia en 6",
-   "url": "https://univest.in/blogs/bitcoin-price-today-14-december-2026-btc-holds-above-47000-fed-hike-liquidations-can-crypto-recover",
-   "id": "n20261214-bitcoin-47500-miedo-extremo-6"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T09:42:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "El EUR/USD cotiza cerca de 1,0785, apenas por encima del mínimo reciente de 1,0754; el mercado da por hecha una subida del BCE al 2,75 % el jueves y la CME FedWatch eleva al 82,7 % la probabilidad de otra subida de la Fed en enero.",
-   "title": "El euro se sostiene en torno a 1,078 dólares, cerca de mínimos de 20 meses, con la subida del BCE descontada",
-   "url": "https://www.fxstreet.com/news/euro-approaches-20-month-lows-near-10750-with-a-ecb-rate-hike-priced-in-202612140942",
-   "id": "n20261214-euro-1078-minimos-bce"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T08:15:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión",
-   "summary": "En la apertura, el Euro Stoxx 50 sube un 0,23 %, hasta 6.089,45 puntos, y el DAX un 0,47 %, hasta 25.388; el FTSE 100 y el CAC 40 avanzan apenas un 0,05 % y un 0,02 % en la semana del BCE.",
-   "title": "Las bolsas europeas rebotan con timidez: el Euro Stoxx 50 roza los 6.100 puntos",
-   "url": "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/informes/bolsas-europeas-apertura-de-los-mercados-hoy-14-n-978253",
-   "id": "n20261214-eurostoxx-rebota-6089-dax"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-14T08:10:23Z",
-   "sentiment": "mixto",
-   "source": "Earnings Whispers / Morningstar",
-   "summary": "El consenso espera un BPA ajustado de 1,88 $ e ingresos de 21.310 M$ (+33 %); el mercado vigilará el capex, que el trimestre pasado superó al flujo de caja operativo, y la financiación de sus centros de datos de IA.",
-   "title": "Oracle presenta hoy resultados con la acción un 42 % por debajo de su último informe",
-   "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
-   "id": "n20261214-oracle-resultados-hoy-consenso"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T08:10:23Z",
-   "sentiment": "neutral",
-   "source": "Newsquawk / MarketScreener",
-   "summary": "Los futuros del Euro Stoxx 50 están sin cambios tras la caída del 0,7 % del viernes y los del DAX suben un 0,1 % (Newsquawk). MarketScreener da casi por segura la subida del BCE del jueves y destaca la rueda de prensa de Lagarde.",
-   "title": "Europa apunta a una apertura plana en la semana del BCE, el Banco de Inglaterra y el Banco de Japón",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---14th-december-2026",
-   "id": "n20261214-europa-apertura-plana-semana-bce"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T08:10:23Z",
-   "sentiment": "neutral",
-   "source": "investingLive",
-   "summary": "El crudo se mantiene estable en Asia: Irán y EE. UU. dan versiones contradictorias sobre petroleros alcanzados cerca del estrecho de Ormuz, sin confirmación independiente.",
-   "title": "El Brent recupera parte de la caída del viernes, hasta unos 85,70 $, pese a versiones enfrentadas sobre minas en Ormuz",
-   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-   "id": "n20261214-brent-estable-minas-ormuz"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T08:10:23Z",
-   "sentiment": "alcista",
-   "source": "investingLive / Business Recorder",
-   "summary": "El índice de confianza de los grandes fabricantes japoneses sube a +27, su nivel más alto desde 1991, y el Nikkei avanza hasta la zona de 58.800 puntos; el Kospi gana cerca de un 2 % con SK Hynix. El dólar se mantiene en torno a 161,40 yenes, cerca de niveles que ya provocaron advertencias de Tokio.",
-   "title": "El Nikkei sube un 2 % gracias a un Tankan en máximos desde 1991 y al rebote de los chips",
-   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-   "id": "n20261214-nikkei-tankan-maximo-1991"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T08:10:23Z",
-   "sentiment": "bajista",
-   "source": "investingLive",
-   "summary": "La subida de las rentabilidades de los bonos pesa sobre el metal ante las reuniones del Banco de Inglaterra, el BCE y el Banco de Japón, todas con sesgo de endurecimiento.",
-   "title": "El oro cae un 0,8 %, hasta cerca de 3.700 $, en una semana de bancos centrales restrictivos",
-   "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-   "id": "n20261214-oro-cae-3700-bancos-centrales"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-12T11:37:42Z",
-   "sentiment": "mixto",
-   "source": "Stocktwits",
-   "summary": "La caída del petróleo y las dudas sobre la IA impulsan los bonos (−10 pb en el 10 y el 30 años, hasta el 4,90 % y el 5,27 %), mientras el índice dólar cierra la semana en 105,5 puntos.",
-   "title": "Balance semanal: el bono a 30 años de EE. UU. baja al 5,27 % y el dólar sube un 0,6 %",
-   "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-oil-slide-and-ai-jitters-fuel-us-bond-rally-dollar-extends-longest-streak-since-2024/cN5pyUpR9z2",
-   "id": "n20261212-bonos-dolar-balance-semanal"
   }
  ]
 }
