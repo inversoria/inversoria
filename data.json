@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,2 %",
+    "change": "+1,14 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.795"
+    "value": "≈ 25.029"
    },
    {
-    "change": "0,0 %",
-    "dir": "flat",
+    "change": "+0,82 %",
+    "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.318"
+    "value": "≈ 7.378"
    },
    {
-    "change": "+0,1 %",
+    "change": "+0,65 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.850"
+    "value": "≈ 50.106"
    },
    {
     "change": "+0,85 %",
@@ -44,11 +44,11 @@
     "value": "3.593,63 $"
    },
    {
-    "change": "−2,58 %",
+    "change": "−3,46 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "91,48 $"
+    "value": "90,65 $"
    },
    {
     "change": "",
@@ -65,11 +65,11 @@
     "value": "1,0678"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,23 %",
+    "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,36"
+    "value": "106,37"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-23T17:10:33Z"
+  "updatedAt": "2026-12-23T21:10:32Z"
  },
  "rates": {
   "items": [
@@ -146,20 +146,20 @@
     "title": "Navidad: mercados cerrados"
    },
    {
+    "date": "2026-12-25",
+    "importance": "normal",
+    "note": "Vencen contratos por entre unos 9.600 y 12.200 millones de dólares, según la fuente, con poca liquidez por el festivo.",
+    "region": "Global",
+    "time": "09:00",
+    "title": "Gran vencimiento de opciones de bitcoin en Deribit"
+   },
+   {
     "date": "2026-12-28",
     "importance": "normal",
     "note": "Publica la Oficina del Censo; fecha según Econoday y sin consenso disponible.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Balanza comercial de bienes (avance)"
-   },
-   {
-    "date": "2026-12-29",
-    "importance": "normal",
-    "note": "Sin consenso disponible.",
-    "region": "EE. UU.",
-    "time": "15:00",
-    "title": "Precios de la vivienda S&P Case-Shiller (octubre)"
    },
    {
     "date": "2026-12-29",
@@ -174,6 +174,14 @@
     "note": "La subasta anterior, del 25 de noviembre, se cerró al 4,708 %.",
     "region": "EE. UU.",
     "title": "Subasta de bonos del Tesoro a 7 años"
+   },
+   {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "15:00",
+    "title": "Precios de la vivienda S&P Case-Shiller (octubre)"
    },
    {
     "date": "2026-12-30",
@@ -202,6 +210,20 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
+    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; fecha estimada y sin consenso disponible.",
+    "region": "China",
+    "title": "PMI manufacturero oficial (diciembre)"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Los mercados de BME cierran a las 14:00.",
+    "region": "España",
+    "title": "Nochevieja: media sesión en la Bolsa española"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
     "note": "Último dato semanal de empleo del año. Dato anterior: 181.000, sin cambios; sin consenso disponible.",
     "region": "EE. UU.",
     "time": "14:30",
@@ -214,20 +236,6 @@
     "region": "EE. UU.",
     "time": "15:45",
     "title": "PMI de Chicago (diciembre)"
-   },
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; fecha estimada y sin consenso disponible.",
-    "region": "China",
-    "title": "PMI manufacturero oficial (diciembre)"
-   },
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Los mercados de BME cierran a las 14:00.",
-    "region": "España",
-    "title": "Nochevieja: media sesión en la Bolsa española"
    },
    {
     "date": "2027-01-01",
@@ -253,7 +261,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-23T17:10:33Z"
+  "updatedAt": "2026-12-23T21:10:32Z"
  },
  "history": {
   "series": {
@@ -567,6 +575,10 @@
      {
       "t": "2026-12-23T17:10:33Z",
       "v": 91.48
+     },
+     {
+      "t": "2026-12-23T19:30:00Z",
+      "v": 90.65
      }
     ],
     "unit": "$"
@@ -1303,6 +1315,10 @@
      {
       "t": "2026-12-23T15:30:00Z",
       "v": 49850
+     },
+     {
+      "t": "2026-12-23T21:00:00Z",
+      "v": 50106.04
      }
     ],
     "unit": ""
@@ -2651,6 +2667,10 @@
      {
       "t": "2026-12-22T21:00:00Z",
       "v": 24745.98
+     },
+     {
+      "t": "2026-12-23T21:00:00Z",
+      "v": 25028.96
      }
     ],
     "unit": ""
@@ -2965,6 +2985,10 @@
      {
       "t": "2026-12-22T21:00:00Z",
       "v": 7318.07
+     },
+     {
+      "t": "2026-12-23T21:00:00Z",
+      "v": 7378.43
      }
     ],
     "unit": ""
@@ -3112,9 +3136,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-23T17:10:33Z"
+  "updatedAt": "2026-12-23T21:10:32Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T21:10:32Z",
+   "sentiment": "mixto",
+   "source": "Yahoo Finance",
+   "summary": "Los contratos vencen el viernes en Deribit, con poca liquidez por el festivo. Los ETF al contado de EE. UU. perdieron 293,9 millones de dólares entre el lunes y el martes.",
+   "title": "El bitcoin afronta en Navidad un vencimiento de opciones de unos 9.600 millones de dólares",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-9-6-billion-143300205.html",
+   "id": "n20261223-bitcoin-vencimiento-opciones"
+  },
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T21:10:32Z",
+   "sentiment": "neutral",
+   "source": "ActionForex",
+   "summary": "La herramienta FedWatch de CME marca lo mismo que antes del dato para la reunión del 26-27 de enero. La inflación subyacente del 3,4 % coincidió con lo esperado.",
+   "title": "El PCE no mueve las apuestas: el mercado mantiene en torno al 85 % la probabilidad de que la Fed suba tipos en enero",
+   "url": "https://www.actionforex.com/action-insight/market-overview/665096-markets-shrug-off-us-pce-and-canada-gdp-as-fed-hike-and-boc-hold-bets-stand-firm/",
+   "id": "n20261223-fedwatch-85-tras-pce"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T21:01:00Z",
+   "sentiment": "alcista",
+   "source": "Yahoo Finance",
+   "summary": "El S&P 500 avanza en torno a un 0,8 %, hasta unos 7.378 puntos, y el Dow Jones un 0,6 %, pese al repunte de la inflación PCE. Este jueves la sesión termina a las 19:00 (hora de Madrid).",
+   "title": "Wall Street sube con el rebote tecnológico: el Nasdaq gana un 1,1 % y el Dow supera los 50.000 puntos",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "id": "n20261223-wall-street-cierre-rebote"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T19:30:00Z",
+   "sentiment": "bajista",
+   "source": "Global Eye 24",
+   "summary": "El West Texas baja un 3,62 %, hasta 81,29 $. Pesan las palabras de Trump, que descarta una acción inmediata contra Irán, y la subida inesperada de los inventarios de crudo de EE. UU.",
+   "title": "El Brent cierra con una caída del 3,46 %, en 90,65 $ por barril",
+   "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746",
+   "id": "n20261223-brent-cierre-9065"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4720,50 +4788,6 @@
    "title": "El ZEW alemán se desploma a 24,0 en diciembre, muy por debajo de lo esperado",
    "url": "https://www.fxstreet.com/news/germany-zew-survey-economic-sentiment-deteriorates-to-240-in-december-202612151002",
    "id": "n20261215-zew-alemania-24-minimo-junio"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "bajista",
-   "source": "investingLive / Investing.com",
-   "summary": "Los fabricantes de chips lideran las caídas en Asia: SK Hynix pierde en torno a un 5 % y Samsung cerca de un 3 % por las dudas sobre el gasto en IA, los precios de la memoria y las expectativas de nuevas subidas de la Fed. El Nikkei cerró con una caída del 0,62 %.",
-   "title": "El Kospi se desploma más de un 4 % y pierde los 5.000 puntos por las dudas sobre la IA; el Nikkei cede un 0,62 %",
-   "url": "https://investinglive.com/stock-market-update/kospi-slides-more-than-4-below-5-000-as-chip-stocks-lead-asian-markets-lower/",
-   "id": "n20261215-kospi-cae-4-chips-asia"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "mixto",
-   "source": "FXStreet",
-   "summary": "El metal se recupera durante la sesión asiática gracias al descenso de la rentabilidad de los bonos, después de haber caído a primera hora por la fortaleza del dólar y las apuestas por más subidas de la Fed antes del IPP estadounidense.",
-   "title": "El oro rebota hasta los 3.700 $ en Asia tras caer cerca de 3.650 $",
-   "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
-   "id": "n20261215-oro-vuelve-3700-rentabilidades"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "neutral",
-   "source": "Investing.com",
-   "summary": "El consenso espera que el índice de precios de producción baje un 0,2 % mensual (anterior +0,3 %) y que la subyacente suba un 0,2 %; además, Bowman comparece ante el Senado y John Williams habla por la tarde, en sus primeras intervenciones tras la subida de tipos.",
-   "title": "Hoy, IPP de noviembre en EE. UU. y comparecencias de Williams y Bowman (Fed)",
-   "url": "https://in.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5756986",
-   "id": "n20261215-ipp-williams-bowman-hoy"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "mixto",
-   "source": "Stocktwits / TheStreet",
-   "summary": "Las acciones subían en torno a un 3 % fuera de hora, muy por debajo del 15 % que descontaban las opciones. Oracle mantiene una inversión de 90.000-95.000 M$ en el ejercicio 2027, eleva su previsión de BPA ajustado a más de 8,10 $ y asegura que tiene financiación hasta 2030; su director financiero advierte de presión en los márgenes a corto plazo.",
-   "title": "Oracle modera su subida tras el cierre por el elevado gasto de capital: 31.000 M$ en el trimestre y flujo de caja libre de −24.400 M$",
-   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
-   "id": "n20261215-oracle-capex-flujo-caja-negativo"
   }
  ]
 }
