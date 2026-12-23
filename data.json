@@ -23,63 +23,63 @@
     "value": "49.781,23"
    },
    {
-    "change": "+0,74 %",
+    "change": "+0,91 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.442,3"
+    "value": "19.475,8"
    },
    {
-    "change": "+0,21 %",
+    "change": "+1,02 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.173,03"
+    "value": "6.236,06"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,1 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.599,36 $"
+    "value": "≈ 3.604 $"
    },
    {
-    "change": "−0,5 %",
+    "change": "−3,0 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "93,42 $"
-   },
-   {
-    "change": "+5,7 %",
-    "dir": "up",
-    "key": "btc",
-    "name": "Bitcoin",
-    "value": "≈ 47.273 $"
+    "value": "91,09 $"
    },
    {
     "change": "",
     "dir": "flat",
-    "key": "eurusd",
-    "name": "EUR/USD",
-    "value": "≈ 1,0675"
+    "key": "btc",
+    "name": "Bitcoin",
+    "value": "≈ 47.238 $"
    },
    {
-    "change": "−0,02 %",
+    "change": "−0,26 %",
     "dir": "down",
+    "key": "eurusd",
+    "name": "EUR/USD",
+    "value": "1,0672"
+   },
+   {
+    "change": "+0,15 %",
+    "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,11"
+    "value": "106,27"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,41 %"
+    "value": "5,417 %"
    }
   ],
-  "updatedAt": "2026-12-23T08:10:28Z"
+  "updatedAt": "2026-12-23T12:11:39Z"
  },
  "rates": {
   "items": [
@@ -91,7 +91,7 @@
    {
     "meter": 85,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado descuenta en torno a un 85 % de probabilidad de otra subida de 25 pb el 27 de enero (CME FedWatch, 22 dic.; otras lecturas del día dan un 83 %), frente al ≈ 80 % del 17 dic. El bono a 10 años ronda el 5 % a la espera del PCE del miércoles.",
+    "note": "El mercado descuenta en torno a un 85 % de probabilidad de otra subida de 25 pb el 27 de enero (CME FedWatch, 23 dic.), sin cambios frente al martes y por encima del ≈ 80 % del 17 dic. Pendiente del PCE de noviembre, que se publica el 23 dic. a las 14:30.",
     "value": "≈ 85 %"
    },
    {
@@ -116,11 +116,11 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "3,351 % el 19 nov. (Rankia); el 26 nov. registra su mayor bajada en más de dos semanas, pero noviembre cerrará por encima del 3,3 % y las hipotecas variables seguirán encareciéndose.",
-    "value": "≈ 3,35 %"
+    "note": "Dato del 23 dic. (euribor.com.es): sube 0,016 puntos desde el 3,352 % del día anterior. Coincide con la entrada en vigor de la subida del BCE al 2,75 %.",
+    "value": "3,368 %"
    }
   ],
-  "updatedAt": "2026-12-22T12:10:30Z"
+  "updatedAt": "2026-12-23T12:11:39Z"
  },
  "agenda": {
   "items": [
@@ -135,7 +135,7 @@
    {
     "date": "2026-12-23",
     "importance": "alta",
-    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,2-3,3 % interanual (3,3 % en octubre); PCE general: plano en el mes y 3,7 % interanual (3,8 % en octubre).",
+    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,3-3,4 % interanual (3,3 % en octubre); PCE general: plano en el mes y 3,7 % interanual (3,8 % en octubre).",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
@@ -278,7 +278,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-23T08:10:28Z"
+  "updatedAt": "2026-12-23T12:11:39Z"
  },
  "history": {
   "series": {
@@ -584,6 +584,10 @@
      {
       "t": "2026-12-23T01:50:00Z",
       "v": 93.42
+     },
+     {
+      "t": "2026-12-23T12:11:39Z",
+      "v": 91.09
      }
     ],
     "unit": "$"
@@ -990,6 +994,10 @@
      {
       "t": "2026-12-23T07:07:00Z",
       "v": 47273
+     },
+     {
+      "t": "2026-12-23T09:02:00Z",
+      "v": 47238
      }
     ],
     "unit": "$"
@@ -1518,6 +1526,10 @@
      {
       "t": "2026-12-23T06:49:00Z",
       "v": 1.0675
+     },
+     {
+      "t": "2026-12-23T12:11:39Z",
+      "v": 1.0672
      }
     ],
     "unit": ""
@@ -1928,6 +1940,10 @@
      {
       "t": "2026-12-23T03:42:00Z",
       "v": 3599.36
+     },
+     {
+      "t": "2026-12-23T12:11:39Z",
+      "v": 3604
      }
     ],
     "unit": "$"
@@ -2342,6 +2358,10 @@
      {
       "t": "2026-12-23T08:00:00Z",
       "v": 19442.3
+     },
+     {
+      "t": "2026-12-23T12:11:39Z",
+      "v": 19475.8
      }
     ],
     "unit": ""
@@ -3080,14 +3100,106 @@
      {
       "t": "2026-12-21T21:00:00Z",
       "v": 5.41
+     },
+     {
+      "t": "2026-12-23T12:11:39Z",
+      "v": 5.417
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-23T08:10:28Z"
+  "updatedAt": "2026-12-23T12:11:39Z"
  },
  "news": [
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T12:11:39Z",
+   "sentiment": "bajista",
+   "source": "Euribor.com.es",
+   "summary": "El índice hipotecario avanza 0,016 puntos en tasa diaria. La facilidad de depósito del BCE pasa hoy al 2,75 %.",
+   "title": "El euríbor sube al 3,368 % el día en que entra en vigor el alza del BCE",
+   "url": "https://euribor.com.es/2026/12/23/el-euribor-23-diciembre",
+   "id": "n20261223-euribor-3368"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T12:11:39Z",
+   "sentiment": "alcista",
+   "source": "Capital / Benzinga España",
+   "summary": "El selectivo marca 19.475,8 puntos y va camino de su quinta subida seguida, impulsado por la banca; Repsol cae con el petróleo.",
+   "title": "El Ibex 35 sube un 0,91 % a media sesión y roza los 19.500 puntos",
+   "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-0-91-a-media-sesion-y-roza-los-19-500-puntos/244373",
+   "id": "n20261223-ibex-media-sesion-19475"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T12:11:39Z",
+   "sentiment": "alcista",
+   "source": "GuruFocus (cita a The New York Times)",
+   "summary": "Lo publica The New York Times: sería cerca de un tercio de las ventas previstas de Nvidia. Las acciones de ambas suben antes de la apertura.",
+   "title": "SpaceX prevé comprar unos 250.000 millones de dólares en chips de Nvidia en 2027",
+   "url": "https://www.gurufocus.com/news/9268863/spacex-spcx-eyes-250b-nvidia-chip-buy-in-2027",
+   "id": "n20261223-spacex-nvidia-250000"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T12:11:39Z",
+   "sentiment": "bajista",
+   "source": "RTTNews",
+   "summary": "La caída se amplía después de que Trump dijera que no hay planes inmediatos de atacar Irán. También pesan la firmeza del dólar y un aumento inesperado de los inventarios de crudo en EE. UU.",
+   "title": "El Brent cae cerca de un 3 % hasta 91,09 $ y rompe una racha de cinco subidas",
+   "url": "https://www.rttnews.com/story.aspx?Id=3725191",
+   "id": "n20261223-brent-9109-rompe-racha"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T11:19:15Z",
+   "sentiment": "alcista",
+   "source": "finanzen.at / Reuters",
+   "summary": "La bajada del petróleo y el avance de la banca y la defensa apoyan a las bolsas europeas antes del PCE. El Stoxx 600 subía un 0,57 % en los primeros compases.",
+   "title": "El Euro Stoxx 50 gana un 1 % a mediodía, hasta 6.236 puntos",
+   "url": "https://www.finanzen.at/nachrichten/aktien/freundlicher-handel-in-europa-euro-stoxx-50-am-mittwochmittag-mit-gruenem-vorzeichen-1036851538",
+   "id": "n20261223-eurostoxx-sube-1-mediodia"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T10:27:00Z",
+   "sentiment": "neutral",
+   "source": "GazeWire",
+   "summary": "A las 11:27 (hora de Madrid) los del Dow suben un 0,32 %, los del S&P 500 un 0,12 % y los del Nasdaq 100 un 0,04 %. El PCE y el PIB de EE. UU. se publican a las 14:30.",
+   "title": "Los futuros de Wall Street se giran ligeramente al alza antes del PCE",
+   "url": "https://gazewire.com/economy/futures-steady-before-pce-print-palantir-anthropic-nvidia-in-focus",
+   "id": "n20261223-futuros-eeuu-giran-alza"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T09:25:12Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Investing.com) / Forbes",
+   "summary": "Reuters, que cita a varias fuentes, dice que Pekín baraja restricciones amplias e incluso un veto total, sin que conste una decisión tomada. Trump advierte de que la ley podría causar «una guerra comercial a gran escala».",
+   "title": "China estudia vetar la exportación de tierras raras si Trump firma la ley de chips",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+   "id": "n20261223-china-tierras-raras-veto"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T09:02:00Z",
+   "sentiment": "mixto",
+   "source": "UkrMedia",
+   "summary": "Llegó a tocar 49.270 $ antes de moderarse, a la espera de los datos de inflación y PIB de EE. UU.",
+   "title": "El bitcoin supera por momentos los 49.000 $ y retrocede a unos 47.200 $",
+   "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
+   "id": "n20261223-bitcoin-49000-retrocede"
+  },
   {
    "category": "mercados",
    "importance": "alta",
@@ -4649,94 +4761,6 @@
    "title": "El Ibex 35 cierra con una leve caída del 0,13 %, hasta 19.018,4 puntos, y defiende los 19.000 antes del BCE",
    "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-consolida-los-19000-puntos-bajo-la-n-978539",
    "id": "n20261214-ibex-cierre-19018-cautela"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-14T16:00:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "A media sesión el S&P 500 avanza un 0,63 % (7.110,70) y el Nasdaq un 1,03 % (23.830,94), mientras el Dow sube un 0,19 %; Micron gana un 5,2 % y Broadcom un 2,8 % tras la dura semana anterior.",
-   "title": "Wall Street rebota con la IA: el Nasdaq sube un 1 % y Oracle gana un 5,5 % antes de sus resultados",
-   "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-oracle-nvidia-lead-ai-trade-resurgence-210423219.html",
-   "id": "n20261214-wall-street-rebote-ia-oracle"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T15:10:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "El EUR/USD borra la subida de la sesión asiática y se sitúa cerca de mínimos de 20 meses; la subida del BCE del jueves ya está descontada y la probabilidad del 82,7 % de otra subida de la Fed en enero sostiene al dólar.",
-   "title": "El euro cae hacia 1,0750 dólares con el dólar en máximos de 21 meses antes de la reunión del BCE",
-   "url": "https://www.fxstreet.es/news/el-euro-comienza-la-semana-bajo-presion-mientras-se-avecina-la-reunion-del-bce-202612141510",
-   "id": "n20261214-euro-1075-dolar-maximos-21-meses"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T15:07:00Z",
-   "sentiment": "bajista",
-   "source": "The Company Chronicle",
-   "summary": "La criptomoneda cotiza en torno a 46.900 $ (≈ 46.921 $ a las 15:07 UTC), con una caída cercana al 2,3 % en 24 horas según Coinbase y el índice de miedo y codicia en 6, «miedo extremo».",
-   "title": "El bitcoin pierde los 47.000 $ y Strategy compra otros 500 bitcoins",
-   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
-   "id": "n20261214-bitcoin-47000-strategy-500"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T14:00:00Z",
-   "sentiment": "mixto",
-   "source": "CNBC",
-   "summary": "Tras caer hasta 3.680 $ por la mañana, la onza cotiza en 3.709,59 $ a las 9:00 de Nueva York según CNBC, aún un 0,75 % por debajo del cierre previo; Reuters atribuye la presión a las expectativas de nuevas subidas de la Fed.",
-   "title": "El oro recorta pérdidas y vuelve a la zona de 3.700 $",
-   "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-14-2026/",
-   "id": "n20261214-oro-recupera-3709"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T13:00:00Z",
-   "sentiment": "alcista",
-   "source": "FinScans",
-   "summary": "El WTI avanza a 78,33 $; el CENTCOM niega que las rutas estén minadas y los temores de exceso de oferta en 2027 limitan el rebote tras la caída del 6 % del viernes.",
-   "title": "El Brent sube un 1,45 %, hasta 86 $, después de que Irán afirme que otros tres petroleros han chocado con minas en Ormuz",
-   "url": "https://finscans.com/news/2026/12/14/oil-prices-rally-as-iran-claims-three-more-tankers-hit",
-   "id": "n20261214-brent-86-minas-ormuz-centcom"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T11:40:00Z",
-   "sentiment": "neutral",
-   "source": "Press Digital / Demócrata",
-   "summary": "Tras abrir con una subida del 0,2 % hasta 19.083 puntos, el selectivo se mueve en torno a 19.039 puntos a mediodía, prácticamente sin cambios (−0,03 %), a la espera de la subida de tipos que el mercado descuenta para el jueves.",
-   "title": "El Ibex 35 se mantiene plano a media sesión y defiende los 19.000 puntos antes del BCE",
-   "url": "https://www.pressdigital.es/articulo/economia/2026-12-14/6130984-ibex-35-mantiene-cambios-media-sesion-defiende-19000-puntos",
-   "id": "n20261214-ibex-plano-media-sesion-19039"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T11:30:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión / TradingKey",
-   "summary": "Los futuros del Dow suben un 0,45 % (49.211) y los del S&P 500 un 0,40 % (7.094) tras una semana en la que el Dow cayó un 3,5 %. Oracle, que publica tras el cierre, avanza un 2,8 % en preapertura aunque acumula una caída de más del 60 % desde sus máximos de junio.",
-   "title": "Los futuros de Wall Street suben tras la dura semana y Oracle gana casi un 3 % antes de sus resultados",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-eeuu/dow-jones-sp-500-y-nasdaq-se-dan-una-tregua-tras-n-978427",
-   "id": "n20261214-futuros-eeuu-suben-oracle-28"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T11:00:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "La onza cotiza en 3.680,69 $ a las 6:00 (hora de Nueva York), frente al cierre previo de 3.737,72 $, en una semana con BCE, Banco de Inglaterra y Banco de Japón con sesgo de subidas.",
-   "title": "El oro cae un 1,53 %, hasta 3.680 $, presionado por el dólar y los bancos centrales",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-gold-falls-111000549.html",
-   "id": "n20261214-oro-cae-153-3680"
   }
  ]
 }
