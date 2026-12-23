@@ -2,84 +2,84 @@
  "quotes": {
   "items": [
    {
-    "change": "−1,08 %",
-    "dir": "down",
+    "change": "+0,2 %",
+    "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.745,98"
+    "value": "≈ 24.795"
    },
    {
-    "change": "−0,42 %",
-    "dir": "down",
+    "change": "0,0 %",
+    "dir": "flat",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.318,07"
-   },
-   {
-    "change": "−0,04 %",
-    "dir": "down",
-    "key": "dow",
-    "name": "Dow Jones",
-    "value": "49.781,23"
-   },
-   {
-    "change": "+0,91 %",
-    "dir": "up",
-    "key": "ibex",
-    "name": "Ibex 35",
-    "value": "19.475,8"
-   },
-   {
-    "change": "+1,02 %",
-    "dir": "up",
-    "key": "eurostoxx",
-    "name": "Euro Stoxx 50",
-    "value": "6.236,06"
+    "value": "≈ 7.318"
    },
    {
     "change": "+0,1 %",
     "dir": "up",
-    "key": "gold",
-    "name": "Oro (oz)",
-    "value": "≈ 3.604 $"
+    "key": "dow",
+    "name": "Dow Jones",
+    "value": "49.850"
    },
    {
-    "change": "−3,0 %",
+    "change": "+0,85 %",
+    "dir": "up",
+    "key": "ibex",
+    "name": "Ibex 35",
+    "value": "19.464,3"
+   },
+   {
+    "change": "+1,11 %",
+    "dir": "up",
+    "key": "eurostoxx",
+    "name": "Euro Stoxx 50",
+    "value": "6.241,59"
+   },
+   {
+    "change": "−0,14 %",
+    "dir": "down",
+    "key": "gold",
+    "name": "Oro (oz)",
+    "value": "3.593,63 $"
+   },
+   {
+    "change": "−2,58 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "91,09 $"
+    "value": "91,48 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 47.238 $"
+    "value": "≈ 46.829 $"
    },
    {
-    "change": "−0,26 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0672"
+    "value": "1,0678"
    },
    {
-    "change": "+0,15 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,27"
+    "value": "106,36"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,417 %"
+    "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-23T12:11:39Z"
+  "updatedAt": "2026-12-23T17:10:33Z"
  },
  "rates": {
   "items": [
@@ -91,7 +91,7 @@
    {
     "meter": 85,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado descuenta en torno a un 85 % de probabilidad de otra subida de 25 pb el 27 de enero (CME FedWatch, 23 dic.), sin cambios frente al martes y por encima del ≈ 80 % del 17 dic. Pendiente del PCE de noviembre, que se publica el 23 dic. a las 14:30.",
+    "note": "El mercado descuenta en torno a un 85 % de probabilidad de otra subida de 25 pb el 27 de enero (CME FedWatch, 23 dic.) tras el PCE de noviembre: 3,8 % interanual el general y 3,4 % el subyacente. Para marzo, la opción más probable es un alza acumulada de 50 pb (≈ 61 %).",
     "value": "≈ 85 %"
    },
    {
@@ -120,42 +120,10 @@
     "value": "3,368 %"
    }
   ],
-  "updatedAt": "2026-12-23T12:11:39Z"
+  "updatedAt": "2026-12-23T17:10:33Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-23",
-    "importance": "normal",
-    "note": "Dato de noviembre. Se espera una caída del 0,5 % mensual; sin transporte, un alza en torno al 0,4 %.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Pedidos de bienes duraderos"
-   },
-   {
-    "date": "2026-12-23",
-    "importance": "alta",
-    "note": "Dato clave de la semana. PIB del 3T: se espera un 4,3 % anualizado, sin cambios. PCE subyacente de noviembre: +0,2 % mensual (0,3 % en octubre) y 3,3-3,4 % interanual (3,3 % en octubre); PCE general: plano en el mes y 3,7 % interanual (3,8 % en octubre).",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "PIB del tercer trimestre (tercera estimación) y deflactor PCE de noviembre"
-   },
-   {
-    "date": "2026-12-23",
-    "importance": "normal",
-    "note": "Publica la Oficina del Censo; sin consenso disponible.",
-    "region": "EE. UU.",
-    "time": "16:00",
-    "title": "Ventas de viviendas nuevas (noviembre)"
-   },
-   {
-    "date": "2026-12-24",
-    "importance": "normal",
-    "note": "Dato anterior: 181.000, mínimo en más de 57 años, distorsionado por ciberataques. Algún calendario lo adelanta al miércoles 23.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Peticiones semanales de subsidio por desempleo"
-   },
    {
     "date": "2026-12-24",
     "importance": "normal",
@@ -201,6 +169,13 @@
     "title": "Entran en vigor los controles a la exportación de robots avanzados"
    },
    {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "La subasta anterior, del 25 de noviembre, se cerró al 4,708 %.",
+    "region": "EE. UU.",
+    "title": "Subasta de bonos del Tesoro a 7 años"
+   },
+   {
     "date": "2026-12-30",
     "importance": "alta",
     "note": "Primera estimación del INE para el cierre de 2026; sin consenso disponible.",
@@ -227,7 +202,7 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Último dato semanal de empleo del año; sin consenso disponible.",
+    "note": "Último dato semanal de empleo del año. Dato anterior: 181.000, sin cambios; sin consenso disponible.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Peticiones semanales de subsidio por desempleo"
@@ -278,7 +253,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-23T12:11:39Z"
+  "updatedAt": "2026-12-23T17:10:33Z"
  },
  "history": {
   "series": {
@@ -588,6 +563,10 @@
      {
       "t": "2026-12-23T12:11:39Z",
       "v": 91.09
+     },
+     {
+      "t": "2026-12-23T17:10:33Z",
+      "v": 91.48
      }
     ],
     "unit": "$"
@@ -998,6 +977,10 @@
      {
       "t": "2026-12-23T09:02:00Z",
       "v": 47238
+     },
+     {
+      "t": "2026-12-23T17:10:33Z",
+      "v": 46829
      }
     ],
     "unit": "$"
@@ -1316,6 +1299,10 @@
      {
       "t": "2026-12-22T21:00:00Z",
       "v": 49781.23
+     },
+     {
+      "t": "2026-12-23T15:30:00Z",
+      "v": 49850
      }
     ],
     "unit": ""
@@ -1530,6 +1517,10 @@
      {
       "t": "2026-12-23T12:11:39Z",
       "v": 1.0672
+     },
+     {
+      "t": "2026-12-23T13:41:00Z",
+      "v": 1.0678
      }
     ],
     "unit": ""
@@ -1944,6 +1935,10 @@
      {
       "t": "2026-12-23T12:11:39Z",
       "v": 3604
+     },
+     {
+      "t": "2026-12-23T13:38:00Z",
+      "v": 3593.63
      }
     ],
     "unit": "$"
@@ -2362,6 +2357,10 @@
      {
       "t": "2026-12-23T12:11:39Z",
       "v": 19475.8
+     },
+     {
+      "t": "2026-12-23T16:35:00Z",
+      "v": 19464.3
      }
     ],
     "unit": ""
@@ -3104,14 +3103,117 @@
      {
       "t": "2026-12-23T12:11:39Z",
       "v": 5.417
+     },
+     {
+      "t": "2026-12-23T17:10:33Z",
+      "v": 5.42
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-23T12:11:39Z"
+  "updatedAt": "2026-12-23T17:10:33Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T17:10:33Z",
+   "sentiment": "bajista",
+   "source": "BOE Report",
+   "summary": "La EIA los sitúa en 423,3 millones, cuando se esperaba un descenso de 764.000. El Brent cede en torno a un 2,6 %, hasta unos 91,5 $.",
+   "title": "Los inventarios de crudo de EE. UU. suben por sorpresa en 828.000 barriles",
+   "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
+   "id": "n20261223-eia-inventarios-828000"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T17:10:33Z",
+   "sentiment": "alcista",
+   "source": "finanzen.at",
+   "summary": "El índice de la eurozona acaba en 6.241,59 puntos. La caída del petróleo, tras descartar Trump nuevos planes de ataque contra Irán, apoya a las bolsas.",
+   "title": "El DAX sube un 1,4 % hasta 26.306 puntos y el Euro Stoxx 50 gana un 1,11 %",
+   "url": "https://finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036",
+   "id": "n20261223-dax-26306-eurostoxx-6241"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T17:10:33Z",
+   "sentiment": "bajista",
+   "source": "Bitcoin Magazine",
+   "summary": "Pasa de unos 47.308 $ antes de la publicación a 46.829 $ y devuelve parte de la subida del martes.",
+   "title": "El bitcoin baja de los 47.000 $ tras el dato de inflación PCE",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+   "id": "n20261223-bitcoin-46800-pce"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T16:35:00Z",
+   "sentiment": "alcista",
+   "source": "elEconomista",
+   "summary": "El selectivo termina en torno a 19.464 puntos, con Grifols entre los valores más alcistas, tras rozar los 19.500 durante la sesión.",
+   "title": "El Ibex 35 cierra con un alza del 0,85 % y encadena su quinta subida seguida",
+   "url": "https://eleconomista.es/flash/20261223",
+   "id": "n20261223-ibex-cierre-quinta-subida"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T15:32:00Z",
+   "sentiment": "alcista",
+   "source": "Invezz",
+   "summary": "La acción ronda los 150,66 $ en la primera hora de sesión. Jefferies la nombra su valor preferido, con precio objetivo de 165 $.",
+   "title": "Anthropic rebota más de un 9 % en bolsa tras dos días de fuertes caídas",
+   "url": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
+   "id": "n20261223-anthropic-rebota-9"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-23T15:30:00Z",
+   "sentiment": "neutral",
+   "source": "The Washington Post",
+   "summary": "A las 16:30 (hora de Madrid) el Dow Jones sube 69 puntos, un 0,1 %, el Nasdaq avanza un 0,2 % y el S&P 500 apenas varía.",
+   "title": "Wall Street cotiza casi plano tras el PCE en su última sesión completa de la semana",
+   "url": "https://www.washingtonpost.com/business/2026/12/23/stock-markets-ai-earnings-oil-chips/20a25220-fe92-11f1-80de-af242cb53285_story.html",
+   "id": "n20261223-wall-street-plano-pce"
+  },
+  {
+   "category": "macro",
+   "importance": "alerta",
+   "publishedAt": "2026-12-23T15:00:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Investing.com)",
+   "summary": "Caen un 11,1 % en noviembre, cuando se esperaban unas 650.000 en tasa anual. El dato de octubre se revisa a la baja, de 701.000 a 632.000.",
+   "title": "Las ventas de viviendas nuevas en EE. UU. se hunden a 562.000, mínimo desde septiembre de 2022",
+   "url": "https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
+   "id": "n20261223-ventas-viviendas-562000"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T13:30:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "El índice general supera el 3,7 % previsto. El PIB del tercer trimestre se confirma en un 4,3 % anualizado, sin cambios.",
+   "title": "La inflación PCE de EE. UU. se queda en el 3,8 % y la subyacente sube al 3,4 %, máximo desde 2023",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+   "id": "n20261223-pce-noviembre-38"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-23T13:30:00Z",
+   "sentiment": "mixto",
+   "source": "uCapital",
+   "summary": "Es el primer descenso tras cinco meses de subidas; se esperaba una caída de entre el 0,6 % y el 0,7 %. Las peticiones semanales de paro repiten en 181.000, por debajo de las 190.000 previstas.",
+   "title": "Los pedidos de bienes duraderos caen un 1,6 % en EE. UU., más del doble de lo previsto",
+   "url": "https://ucapital.com/en/news/macro/us-durable-goods-orders-fall-november-gdp-6b2bdd8f422ffeeb5cdc1018",
+   "id": "n20261223-bienes-duraderos-16"
+  },
   {
    "category": "bancos",
    "importance": "normal",
@@ -4632,17 +4734,6 @@
   },
   {
    "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "bajista",
-   "source": "Crypto Times (CoinGecko)",
-   "summary": "La criptomoneda llegó a tocar unos 43.780 $ en la mañana del martes, con 276 millones de dólares en liquidaciones de posiciones apalancadas; acumula una caída de más del 30 % en un mes y está un 65 % por debajo de su máximo de octubre de 2025.",
-   "title": "El bitcoin se hunde un 6 % y cae hacia 44.300 $, con el índice de miedo y codicia en 5",
-   "url": "https://www.cryptotimes.io/2026/12/15/bitcoin-price-today-btc-slides-toward-44300-amid-extreme-fear-and-bearish-territory/",
-   "id": "n20261215-bitcoin-44300-miedo-extremo"
-  },
-  {
-   "category": "activos",
    "importance": "normal",
    "publishedAt": "2026-12-15T08:10:30Z",
    "sentiment": "mixto",
@@ -4651,17 +4742,6 @@
    "title": "El oro rebota hasta los 3.700 $ en Asia tras caer cerca de 3.650 $",
    "url": "https://www.fxstreet.com/news/gold-advances-to-3-700-as-sliding-bond-yields-counter-fed-hike-bets-and-bullish-usd-202612150426",
    "id": "n20261215-oro-vuelve-3700-rentabilidades"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "bajista",
-   "source": "FXStreet (ING)",
-   "summary": "Las ventas minoristas subieron un 0,5 % interanual, por debajo del 0,8 % previsto, lastradas por un desplome del 20,5 % en las ventas de coches; la producción industrial también defraudó. El yuan se debilita ante las apuestas por más estímulos en 2027.",
-   "title": "China decepciona: las ventas minoristas solo crecen un 0,5 % en noviembre y la inversión en activos fijos cae un 8,9 %",
-   "url": "https://www.fxstreet.com/analysis/chinese-data-comes-in-soft-amid-auto-sector-weakness-202612150749",
-   "id": "n20261215-china-ventas-minoristas-05"
   },
   {
    "category": "macro",
@@ -4675,28 +4755,6 @@
    "id": "n20261215-ipp-williams-bowman-hoy"
   },
   {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "bajista",
-   "source": "FXStreet (Danske Bank)",
-   "summary": "El EUR/USD cae por debajo de 1,0750 con el dólar al alza frente a todas las divisas del G10, según Danske Bank. El mercado ya descuenta una subida del BCE al 2,75 % el jueves, y Rabobank cree que sobrevalora las subidas de 2027.",
-   "title": "El euro pierde los 1,0750 dólares a dos días de la reunión del BCE",
-   "url": "https://fxstreet.com/news/euro-falls-below-10750-against-us-dollar-danske-bank-202612150717",
-   "id": "n20261215-euro-bajo-1075-danske"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T08:10:30Z",
-   "sentiment": "mixto",
-   "source": "Investing.com",
-   "summary": "El índice dólar marca su nivel más alto desde marzo de 2025, sostenido por la expectativa de más subidas de la Fed, y las divisas asiáticas se debilitan en la antesala de una semana repleta de bancos centrales.",
-   "title": "El dólar toca un nuevo máximo de 21 meses y el yen cae hacia 162 pese a la esperada subida del Banco de Japón",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-yuan-falls-on-soft-data-dollar-hits-21mth-high-5086371",
-   "id": "n20261215-dolar-maximo-21-meses-yen-162"
-  },
-  {
    "category": "empresas",
    "importance": "alta",
    "publishedAt": "2026-12-15T08:10:30Z",
@@ -4706,61 +4764,6 @@
    "title": "Oracle modera su subida tras el cierre por el elevado gasto de capital: 31.000 M$ en el trimestre y flujo de caja libre de −24.400 M$",
    "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
    "id": "n20261215-oracle-capex-flujo-caja-negativo"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T07:00:00Z",
-   "sentiment": "mixto",
-   "source": "ONS / InvestingCube",
-   "summary": "La tasa de desempleo de los tres meses hasta octubre sube una décima y las vacantes bajan a unas 704.000; los derivados descuentan cerca de un 86 % de probabilidad de una subida de tipos el jueves.",
-   "title": "El paro del Reino Unido sube al 4,7 % y los salarios se moderan al 3,4 % antes del Banco de Inglaterra",
-   "url": "https://wisevoter.com/world/uk/2026/12/15/uk-unemployment-rises-to-4-7-percent",
-   "id": "n20261215-reino-unido-paro-47"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T21:10:27Z",
-   "sentiment": "bajista",
-   "source": "Eurasia Business News",
-   "summary": "La onza al contado cotiza en 3.673,65 $ al final de la sesión, cerca de mínimos del día, mientras el índice dólar sube en torno a un 0,5 % y el bono a 30 años de EE. UU. baja unos 5 pb, hasta ≈5,23 %.",
-   "title": "El oro cae un 1,5 %, hasta 3.673 $, con el dólar al alza",
-   "url": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/",
-   "id": "n20261214-oro-cae-15-3673-dolar"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-14T21:10:27Z",
-   "sentiment": "alcista",
-   "source": "PR Newswire (Oracle)",
-   "summary": "Oracle factura 22.100 M$ en su 2T fiscal 2027, casi 1.000 M$ por encima de su guía y del consenso (≈21.300 M$), con ingresos de nube de 14.300 M$; mantiene la previsión de más de 90.000 M$ en ingresos y un BPA ajustado superior a 8,10 $ para el año. Aún no hay datos fiables de la reacción de la acción fuera de hora.",
-   "title": "Oracle supera previsiones: ingresos de 22.100 M$ (+38 %) y la nube crece un 80 %",
-   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
-   "id": "n20261214-oracle-resultados-2t-supera"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-14T21:00:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "El Dow Jones cede 494,33 puntos (−1,01 %) hasta 48.499,55, el S&P 500 cae un 1,15 % a 6.984,58 y el Nasdaq un 1,18 % a 23.308,75, lastrados por los chips y la banca tras un arranque alcista. Las dudas sobre la financiación de la IA pesaron antes de los resultados de Oracle.",
-   "title": "Wall Street da la vuelta y cierra con caídas superiores al 1 %: el S&P 500 pierde los 7.000 puntos",
-   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "id": "n20261214-wall-street-cierre-sp500-bajo-7000"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-14T16:40:00Z",
-   "sentiment": "neutral",
-   "source": "Estrategias de Inversión",
-   "summary": "El selectivo español termina el lunes en terreno ligeramente negativo en una sesión marcada por la cautela ante las decisiones de los bancos centrales de esta semana y el vencimiento trimestral de derivados.",
-   "title": "El Ibex 35 cierra con una leve caída del 0,13 %, hasta 19.018,4 puntos, y defiende los 19.000 antes del BCE",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-consolida-los-19000-puntos-bajo-la-n-978539",
-   "id": "n20261214-ibex-cierre-19018-cautela"
   }
  ]
 }
