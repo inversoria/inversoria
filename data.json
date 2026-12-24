@@ -2,32 +2,32 @@
  "quotes": {
   "items": [
    {
-    "change": "+1,14 %",
+    "change": "+0,78 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.028,96"
+    "value": "25.224,55"
    },
    {
-    "change": "+0,82 %",
+    "change": "+0,64 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.378,44"
+    "value": "7.425,46"
    },
    {
-    "change": "+0,65 %",
+    "change": "+0,8 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.106,46"
+    "value": "50.518"
    },
    {
-    "change": "+0,26 %",
+    "change": "+0,35 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.514,4"
+    "value": "19.532,3"
    },
    {
     "change": "+1,11 %",
@@ -37,11 +37,11 @@
     "value": "6.241,59"
    },
    {
-    "change": "+0,84 %",
+    "change": "≈ +1 %",
     "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.647,41 $"
+    "value": "3.660,53 $"
    },
    {
     "change": "−0,04 %",
@@ -58,28 +58,28 @@
     "value": "≈ 48.056 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,26 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0687"
+    "value": "1,0702"
    },
    {
-    "change": "−0,10 %",
+    "change": "−0,21 %",
     "dir": "down",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,25"
+    "value": "106,13"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,41 %"
+    "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-24T12:10:22Z"
+  "updatedAt": "2026-12-24T17:10:25Z"
  },
  "rates": {
   "items": [
@@ -91,7 +91,7 @@
    {
     "meter": 86,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado descuenta en torno a un 86 % de probabilidad de otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, 23 dic.), tras el PCE de noviembre: 3,8 % interanual el general y 3,4 % el subyacente.",
+    "note": "El mercado descuenta un 86,1 % de probabilidad de otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, frente al 83,0 % anterior (CME FedWatch, según Reuters, 24 dic.). El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
     "value": "≈ 86 %"
    },
    {
@@ -120,7 +120,7 @@
     "value": "3,369 %"
    }
   ],
-  "updatedAt": "2026-12-24T12:10:22Z"
+  "updatedAt": "2026-12-24T17:10:25Z"
  },
  "agenda": {
   "items": [
@@ -1365,6 +1365,10 @@
      {
       "t": "2026-12-23T21:00:00Z",
       "v": 50106.46
+     },
+     {
+      "t": "2026-12-24T16:04:00Z",
+      "v": 50518
      }
     ],
     "unit": ""
@@ -1587,6 +1591,10 @@
      {
       "t": "2026-12-24T08:10:29Z",
       "v": 1.0687
+     },
+     {
+      "t": "2026-12-24T14:40:00Z",
+      "v": 1.0702
      }
     ],
     "unit": ""
@@ -2013,6 +2021,10 @@
      {
       "t": "2026-12-24T11:00:00Z",
       "v": 3647.41
+     },
+     {
+      "t": "2026-12-24T17:10:25Z",
+      "v": 3660.53
      }
     ],
     "unit": "$"
@@ -2443,6 +2455,10 @@
      {
       "t": "2026-12-24T09:00:00Z",
       "v": 19514.4
+     },
+     {
+      "t": "2026-12-24T13:00:00Z",
+      "v": 19532.3
      }
     ],
     "unit": ""
@@ -2737,6 +2753,10 @@
      {
       "t": "2026-12-23T21:00:00Z",
       "v": 25028.96
+     },
+     {
+      "t": "2026-12-24T17:10:25Z",
+      "v": 25224.55
      }
     ],
     "unit": ""
@@ -3055,6 +3075,10 @@
      {
       "t": "2026-12-23T21:00:00Z",
       "v": 7378.44
+     },
+     {
+      "t": "2026-12-24T17:10:25Z",
+      "v": 7425.46
      }
     ],
     "unit": ""
@@ -3201,14 +3225,73 @@
      {
       "t": "2026-12-24T08:28:00Z",
       "v": 5.412
+     },
+     {
+      "t": "2026-12-24T17:10:25Z",
+      "v": 5.424
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-24T12:10:22Z"
+  "updatedAt": "2026-12-24T17:10:25Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T17:10:25Z",
+   "sentiment": "alcista",
+   "source": "Devdiscourse",
+   "summary": "Termina en 658,29 puntos, su nivel más alto desde el 16 de noviembre. Imperial Brands sube en torno a un 5 % tras inclinarse su consejo por aceptar la oferta de Altria y Japan Tobacco.",
+   "title": "El Stoxx 600 cierra en máximos de cinco semanas, con un alza del 0,19 %",
+   "url": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally",
+   "id": "n20261224-stoxx600-cierre-65829"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T17:10:25Z",
+   "sentiment": "alcista",
+   "source": "TokenPost",
+   "summary": "El metal al contado llega a 3.660,53 $, apoyado en un dólar más débil, aunque la expectativa de más subidas de tipos de la Fed mantiene la cautela.",
+   "title": "El oro sube más de un 1 % en el día y alcanza 3.660 $ por onza",
+   "url": "https://www.tokenpost.com/news/investing/81717",
+   "id": "n20261224-oro-supera-3660"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T16:04:00Z",
+   "sentiment": "alcista",
+   "source": "Yahoo Finance",
+   "summary": "El Dow avanza en torno a un 0,8 %, hasta 50.518 puntos, y el S&P 500 y el Nasdaq suben entre un 0,6 % y un 0,8 %, apoyados en las grandes tecnológicas y la tregua con China. Son datos previos al cierre, a las 19:00 (hora de Madrid).",
+   "title": "Wall Street sube en la sesión corta de Nochebuena: el Dow gana más de 400 puntos",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424166.html",
+   "id": "n20261224-wall-street-dow-400"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T14:40:00Z",
+   "sentiment": "mixto",
+   "source": "Reuters (vía Yahoo Finance)",
+   "summary": "El índice dólar baja a 106,13 puntos y acumula cerca de un 8 % en 2026. El euro sube un 0,26 %, hasta 1,0702 $, aunque pierde en torno a un 8,9 % en el año.",
+   "title": "El dólar cede un 0,21 %, pero va camino de su mejor año desde 2022",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-eyes-best-since-2022-144006552.html",
+   "id": "n20261224-dolar-mejor-ano-2022"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T13:00:00Z",
+   "sentiment": "alcista",
+   "source": "The Objective",
+   "summary": "Sabadell (+1,61 %), Grifols (+1,24 %) y Santander (+1 %) lideran una sesión que acabó a las 14:00. La Bolsa española no abre el viernes y vuelve el lunes 28.",
+   "title": "El Ibex 35 cierra con un alza del 0,35 %, en 19.532 puntos, y suma seis subidas seguidas",
+   "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/",
+   "id": "n20261224-ibex-cierre-19532"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4803,61 +4886,6 @@
    "title": "El Brent ronda los 84 $ tras tocar mínimos de cuatro meses: el mercado desmonta la prima geopolítica",
    "url": "https://www.euribor.com.es/2026/12/16/precio-petroleo-hoy-16-diciembre-2026",
    "id": "n20261216-brent-pierde-prima-riesgo-84"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T09:48:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "El EUR/USD va camino de su octava semana de caídas, la racha más larga en más de tres años. El índice dólar marca máximos de 21 meses en la sesión europea.",
-   "title": "El euro cae a 1,0712 dólares, mínimo de 21 meses, tras los PMI; el índice dólar toca 106,35",
-   "url": "https://www.fxstreet.com/news/euro-dives-to-fresh-21-month-lows-following-soft-eurozone-flash-pmi-data-202612160948",
-   "id": "n20261216-euro-1071-minimo-21-meses"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T09:35:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters vía Investing.com",
-   "summary": "Las bolsas europeas suman su quinta sesión de caídas, con defensa entre los sectores más débiles, antes de la reunión del BCE del jueves.",
-   "title": "El Stoxx 600 baja un 0,55 % a 631,20 puntos, mínimo de tres semanas, por los PMI y el BCE",
-   "url": "https://www.investing.com/news/economy-news/european-shares-at-threeweek-low-as-business-activity-data-rate-outlook-weigh-5089384",
-   "id": "n20261216-stoxx600-minimo-tres-semanas"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T09:00:00Z",
-   "sentiment": "bajista",
-   "source": "HCOB / S&P Global vía FXStreet",
-   "summary": "Los servicios bajan a 50,9 (previsto 51,5) y las manufacturas a 52,1 (previsto 52,9); Francia se contrae por tercer mes. S&P Global señala que el menor crecimiento y la inflación más moderada templarán las expectativas de nuevas subidas del BCE.",
-   "title": "El PMI compuesto de la eurozona cae a 51,3 en diciembre, mínimo de seis meses y por debajo del 52,0 previsto",
-   "url": "https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903",
-   "id": "n20261216-pmi-eurozona-513-minimo-seis-meses"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T08:30:00Z",
-   "sentiment": "bajista",
-   "source": "HCOB / S&P Global vía TMGM",
-   "summary": "La actividad privada alemana se frena con fuerza en diciembre frente al 55,9 de noviembre, con un retroceso marcado de las manufacturas. El dato presiona al euro a las puertas del BCE.",
-   "title": "El PMI compuesto alemán se desploma a 53,1, muy por debajo del 55,3 esperado",
-   "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-declines-against-canadian-dollar-after-weaker-pmi-data-from-eurozone-germany-202612160918",
-   "id": "n20261216-pmi-alemania-531-decepciona"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T08:10:35Z",
-   "sentiment": "neutral",
-   "source": "Calendarios económicos (Heygotrade / Quantumvest)",
-   "summary": "Se esperan unas ventas minoristas planas (0,0 % mensual, tras +0,2 %) a las 14:30, junto con la producción industrial y los PMI de EE. UU., la eurozona y el Reino Unido. Mañana deciden el BCE y el Banco de Inglaterra.",
-   "title": "Hoy, ventas minoristas de noviembre en EE. UU. y PMI preliminares de diciembre, a las puertas del BCE",
-   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/",
-   "id": "n20261216-hoy-ventas-minoristas-pmi"
   }
  ]
 }
