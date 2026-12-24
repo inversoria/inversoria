@@ -6,28 +6,28 @@
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 25.029"
+    "value": "25.028,96"
    },
    {
     "change": "+0,82 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.378"
+    "value": "7.378,44"
    },
    {
     "change": "+0,65 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 50.106"
+    "value": "50.106,46"
    },
    {
-    "change": "+0,85 %",
+    "change": "+0,23 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.464,3"
+    "value": "19.509,4"
    },
    {
     "change": "+1,11 %",
@@ -37,39 +37,39 @@
     "value": "6.241,59"
    },
    {
-    "change": "−0,14 %",
-    "dir": "down",
+    "change": "+0,40 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.593,63 $"
+    "value": "3.638,03 $"
    },
    {
-    "change": "−3,46 %",
+    "change": "−0,50 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "90,65 $"
+    "value": "90,20 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 46.829 $"
+    "value": "≈ 47.142 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0678"
+    "value": "1,0687"
    },
    {
-    "change": "+0,23 %",
-    "dir": "up",
+    "change": "−0,10 %",
+    "dir": "down",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,37"
+    "value": "106,25"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-23T21:10:32Z"
+  "updatedAt": "2026-12-24T08:10:29Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 85,
+    "meter": 86,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado descuenta en torno a un 85 % de probabilidad de otra subida de 25 pb el 27 de enero (CME FedWatch, 23 dic.) tras el PCE de noviembre: 3,8 % interanual el general y 3,4 % el subyacente. Para marzo, la opción más probable es un alza acumulada de 50 pb (≈ 61 %).",
-    "value": "≈ 85 %"
+    "note": "El mercado descuenta en torno a un 86 % de probabilidad de otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, 23 dic.), tras el PCE de noviembre: 3,8 % interanual el general y 3,4 % el subyacente.",
+    "value": "≈ 86 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -120,14 +120,14 @@
     "value": "3,368 %"
    }
   ],
-  "updatedAt": "2026-12-23T17:10:33Z"
+  "updatedAt": "2026-12-24T08:10:29Z"
  },
  "agenda": {
   "items": [
    {
     "date": "2026-12-24",
     "importance": "normal",
-    "note": "Wall Street cierra a las 19:00 (hora de Madrid) y la Bolsa española, a las 14:00.",
+    "note": "Wall Street cierra a las 19:00 (hora de Madrid) y la Bolsa española, a las 14:00. Londres, París y Ámsterdam operan media sesión; Fráncfort y Milán no abren.",
     "region": "Global",
     "title": "Nochebuena: sesiones reducidas"
    },
@@ -156,7 +156,7 @@
    {
     "date": "2026-12-28",
     "importance": "normal",
-    "note": "Publica la Oficina del Censo; fecha según Econoday y sin consenso disponible.",
+    "note": "Previsión de CIBC: déficit de 155.000 millones de dólares, frente a los 149.700 millones anteriores.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Balanza comercial de bienes (avance)"
@@ -210,7 +210,7 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; fecha estimada y sin consenso disponible.",
+    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; sin consenso disponible. También se publica el PMI no manufacturero.",
     "region": "China",
     "title": "PMI manufacturero oficial (diciembre)"
    },
@@ -232,7 +232,7 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Sin consenso disponible; algún calendario lo sitúa el día 30.",
+    "note": "Dato anterior: 57,4; sin consenso disponible. Algún calendario lo sitúa el día 30.",
     "region": "EE. UU.",
     "time": "15:45",
     "title": "PMI de Chicago (diciembre)"
@@ -243,6 +243,35 @@
     "note": "Cerradas las bolsas de EE. UU. y Europa.",
     "region": "Global",
     "title": "Año Nuevo: mercados cerrados"
+   },
+   {
+    "date": "2027-01-05",
+    "importance": "normal",
+    "note": "Fecha según el calendario de la Oficina de Estadísticas Laborales; sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "Vacantes de empleo JOLTS"
+   },
+   {
+    "date": "2027-01-08",
+    "importance": "alta",
+    "note": "Primer gran dato de 2027 antes de la reunión de la Fed de enero; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "14:30",
+    "title": "Informe de empleo de diciembre"
+   },
+   {
+    "date": "2027-01-13",
+    "importance": "alta",
+    "note": "Último dato de IPC antes de la reunión de la Fed del 26-27 de enero; sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "IPC de diciembre"
+   },
+   {
+    "date": "2027-01-15",
+    "importance": "normal",
+    "note": "Altria y Japan Tobacco deben presentar oferta o retirarse; el plazo anterior vencía el 24 de diciembre. Afecta a Logista.",
+    "region": "Reino Unido",
+    "title": "Plazo para la oferta en firme por Imperial Brands"
    },
    {
     "date": "2027-01-27",
@@ -261,7 +290,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-23T21:10:32Z"
+  "updatedAt": "2026-12-24T08:10:29Z"
  },
  "history": {
   "series": {
@@ -579,6 +608,10 @@
      {
       "t": "2026-12-23T19:30:00Z",
       "v": 90.65
+     },
+     {
+      "t": "2026-12-24T08:10:29Z",
+      "v": 90.2
      }
     ],
     "unit": "$"
@@ -993,6 +1026,10 @@
      {
       "t": "2026-12-23T17:10:33Z",
       "v": 46829
+     },
+     {
+      "t": "2026-12-24T08:10:29Z",
+      "v": 47142
      }
     ],
     "unit": "$"
@@ -1318,7 +1355,7 @@
      },
      {
       "t": "2026-12-23T21:00:00Z",
-      "v": 50106.04
+      "v": 50106.46
      }
     ],
     "unit": ""
@@ -1537,6 +1574,10 @@
      {
       "t": "2026-12-23T13:41:00Z",
       "v": 1.0678
+     },
+     {
+      "t": "2026-12-24T08:10:29Z",
+      "v": 1.0687
      }
     ],
     "unit": ""
@@ -1955,6 +1996,10 @@
      {
       "t": "2026-12-23T13:38:00Z",
       "v": 3593.63
+     },
+     {
+      "t": "2026-12-24T04:43:00Z",
+      "v": 3638.03
      }
     ],
     "unit": "$"
@@ -2377,6 +2422,10 @@
      {
       "t": "2026-12-23T16:35:00Z",
       "v": 19464.3
+     },
+     {
+      "t": "2026-12-24T08:00:00Z",
+      "v": 19509.4
      }
     ],
     "unit": ""
@@ -2988,7 +3037,7 @@
      },
      {
       "t": "2026-12-23T21:00:00Z",
-      "v": 7378.43
+      "v": 7378.44
      }
     ],
     "unit": ""
@@ -3136,9 +3185,108 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-23T21:10:32Z"
+  "updatedAt": "2026-12-24T08:10:29Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T08:10:29Z",
+   "sentiment": "alcista",
+   "source": "Global Banking & Finance",
+   "summary": "El consorcio subió el miércoles su propuesta «final» a 40 libras por acción. El plazo para una oferta en firme pasa al 15 de enero; Imperial controla en torno al 50 % de la española Logista.",
+   "title": "Imperial Brands se inclina por aceptar la oferta de 30.060 millones de libras de Altria y Japan Tobacco",
+   "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
+   "id": "n20261224-imperial-altria-japan-tobacco"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T08:10:29Z",
+   "sentiment": "neutral",
+   "source": "The Sunday Guardian",
+   "summary": "En las últimas 24 horas se ha movido entre unos 45.500 y 49.483 $. El viernes a las 9:00 (hora de Madrid) vencen contratos por unos 9.000-10.000 millones de dólares.",
+   "title": "El bitcoin se mantiene en torno a 47.100 $ en la víspera del gran vencimiento de opciones",
+   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-24-2026-btc-trades-at-47142-4378-lakh-will-bitcoin-surge-higher-or-face-another-price-correction-check-latest-cryptocurrency-market-trends-more-340242/",
+   "id": "n20261224-bitcoin-47142"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T08:10:29Z",
+   "sentiment": "alcista",
+   "source": "NBC News",
+   "summary": "El anuncio, por sorpresa, lo hizo el secretario del Tesoro, Scott Bessent; la tregua vencía el 10 de enero. Sigue pendiente si Trump firma la ley que limita la venta de chips avanzados a China.",
+   "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027",
+   "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+   "id": "n20261224-tregua-eeuu-china"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T08:10:29Z",
+   "sentiment": "alcista",
+   "source": "AP (vía WTOP)",
+   "summary": "Durante la sesión, el Nikkei avanza un 0,5 %, hasta 60.517 puntos, y el Kospi un 0,6 %, hasta 5.252. TSMC sube un 2,7 % y Samsung, un 1,4 %.",
+   "title": "Las bolsas asiáticas suben con la tregua comercial y los chips: Taiwán gana un 1,9 %",
+   "url": "https://wtop.com/world/2026/12/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+   "id": "n20261224-asia-sube-tregua"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T08:10:29Z",
+   "sentiment": "bajista",
+   "source": "HDFC Sky",
+   "summary": "El West Texas baja un 0,2 %, hasta 81,1 $. El miércoles el Brent ya había caído un 3,46 %.",
+   "title": "El Brent cede un 0,5 %, hasta 90,2 $, al enfriarse el temor a un ataque a Irán",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease",
+   "id": "n20261224-brent-9020"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T08:00:00Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "Acciona y Técnicas Reunidas lideran los avances en una sesión que termina a las 14:00 por Nochebuena.",
+   "title": "El Ibex 35 abre con un alza del 0,23 %, en 19.509 puntos, y busca su sexta subida seguida",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-se-lanza-a-por-los-19500-puntos-liderado-n-981661",
+   "id": "n20261224-ibex-abre-19509"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T06:54:00Z",
+   "sentiment": "neutral",
+   "source": "FXStreet (vía TMGM)",
+   "summary": "El índice dólar baja un 0,1 %, hasta 106,25 puntos, cerca aún del máximo de 21 meses de la semana pasada (106,65).",
+   "title": "El dólar se debilita en una sesión con poco volumen y el euro ronda 1,0687 $",
+   "url": "https://www.tmgm.com/en-in/analysis/market-news/article/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654",
+   "id": "n20261224-dolar-cede-euro-10687"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T06:44:00Z",
+   "sentiment": "alcista",
+   "source": "BBN Times",
+   "summary": "A las 7:44 (hora de Madrid) los del Dow avanzan un 0,32 %, los del S&P 500 un 0,18 % y los del Nasdaq 100 un 0,06 %. La sesión acaba a las 19:00.",
+   "title": "Los futuros de Wall Street suben ligeramente tras la prórroga de la tregua con China",
+   "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close",
+   "id": "n20261224-futuros-eeuu-tregua"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T04:43:00Z",
+   "sentiment": "alcista",
+   "source": "FXEmpire",
+   "summary": "El metal se aleja de los mínimos de la semana con un dólar algo más débil, pese a que el mercado sigue esperando otra subida de tipos de la Fed en enero.",
+   "title": "El oro sube un 0,4 %, hasta 3.638 $ por onza",
+   "url": "https://fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-breaks-trendline-is-3688-49-next-1654915",
+   "id": "n20261224-oro-3638"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4689,105 +4837,6 @@
    "title": "El Dow Jones borra sus ganancias de 2026 y cae más de un 1 % por el IPP y Nvidia",
    "url": "https://qz.com/dow-drops-640-points-nvidia-new-low-121526",
    "id": "n20261215-dow-borra-ganancias-2026"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T17:18:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "La farmacéutica espera ingresar entre 58.000 y 61.000 millones de dólares en 2027, por debajo de su previsión de 62.000-64.000 millones para 2026, y se encamina a su peor sesión desde mayo de 2025.",
-   "title": "Pfizer cae cerca de un 4,6 % tras prever menos ingresos en 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html",
-   "id": "n20261215-pfizer-cae-guia-2027"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T16:40:00Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión / El Economista",
-   "summary": "Unicaja, Bankinter y CaixaBank caen entre un 2,5 % y un 2,8 % y Repsol también recorta, mientras Acerinox, Indra y Cellnex suben; el índice encadena tres sesiones a la baja antes del BCE.",
-   "title": "El Ibex 35 cierra en 18.878,3 puntos (−0,74 %), su peor nivel de diciembre, lastrado por la banca",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-muestra-su-peor-cara-de-diciembre-cierra-n-979017",
-   "id": "n20261215-ibex-cierre-18878-banca"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T15:15:00Z",
-   "sentiment": "bajista",
-   "source": "Journal Arta",
-   "summary": "A las 10:15 h de Nueva York el S&P 500 cotizaba en 6.951,43 puntos (−0,47 %) pese a que los futuros subían un 0,5 % antes del dato; el Nasdaq se mantenía cerca de la línea plana.",
-   "title": "El S&P 500 cede un 0,47 % tras el IPP y devuelve las ganancias de la preapertura",
-   "url": "https://journalarta.com/en/2026/12/15/sp-500-slips-as-hot-core-producer-prices-keep-rate-pressure-in-focus/",
-   "id": "n20261215-sp500-cae-047-tras-ipp"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T15:05:00Z",
-   "sentiment": "mixto",
-   "source": "FinScans",
-   "summary": "El EUR/USD rebota después de que el índice dólar se aleje de su máximo de 21 meses (105,90 a media mañana en Nueva York), pese al mal dato del ZEW alemán.",
-   "title": "El euro toca 1,0722 dólares, mínimo desde marzo de 2025, y se recupera a 1,0754",
-   "url": "https://finscans.com/news/2026/12/15/eurusd-edges-up-to-10754-as-dollar-pauses-after-21-month",
-   "id": "n20261215-euro-minimo-1072-marzo-2025"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T15:00:00Z",
-   "sentiment": "alcista",
-   "source": "Motley Fool / Reuters",
-   "summary": "El mercado premia el crecimiento del 80 % de los ingresos en la nube y unas previsiones optimistas; Reuters destaca que los analistas valoran que su plan de inversión esté financiado hasta 2030.",
-   "title": "Oracle se dispara cerca de un 10 % tras sus resultados del segundo trimestre fiscal",
-   "url": "https://mecktimes.com/news/2026/12/15/wall-st-set-for-higher-open-after-oracle-results-revive-ai-trade/",
-   "id": "n20261215-oracle-dispara-10-nube"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T14:30:00Z",
-   "sentiment": "bajista",
-   "source": "FXEmpire / Kitco",
-   "summary": "El bono a 2 años pasa del 4,732 % al 4,740 % y el de 10 años del 4,867 % al 4,875 %; el oro se aleja de los 3.700 $ y Kitco lo situaba en 3.681 $ por la mañana en Nueva York.",
-   "title": "Las rentabilidades suben tras el IPP subyacente y el oro cede hacia 3.680 $",
-   "url": "https://fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502",
-   "id": "n20261215-bonos-suben-ipp-oro-cede"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T13:30:00Z",
-   "sentiment": "bajista",
-   "source": "Seeking Alpha / Journal Arta",
-   "summary": "Los precios de producción caen un 0,1 % mensual por la energía, en línea con lo esperado, mientras el subyacente avanza un 0,4 % frente al 0,2 % de consenso, lo que mantiene la presión sobre la Fed.",
-   "title": "El IPP de EE. UU. baja un 0,1 % en noviembre, pero el subyacente sube un 0,4 %, el doble de lo previsto",
-   "url": "https://seekingalpha.com/news/4682665-wall-street-is-mixed-after-hotter-than-expected-core-ppi-oracles-earnings-led-gains",
-   "id": "n20261215-ipp-subyacente-04-doble-previsto"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-15T12:00:00Z",
-   "sentiment": "bajista",
-   "source": "ZeroHedge / CNBC",
-   "summary": "La acción retrocede entre un 0,5 % y un 2 % según las fuentes y marca nuevos mínimos de 2026, en medio del escrutinio del Congreso sobre chips que llegan a China.",
-   "title": "Nvidia cae tras informaciones de que detiene sus envíos a China",
-   "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
-   "id": "n20261215-nvidia-china-envios-minimo"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-15T10:00:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet / FinScans",
-   "summary": "El sentimiento económico cae desde 35,6 hasta su nivel más bajo desde junio, frente a 31,0 previsto, y la situación actual baja a −38,1; el ZEW de la eurozona queda en 21,6 (previsión 23,5).",
-   "title": "El ZEW alemán se desploma a 24,0 en diciembre, muy por debajo de lo esperado",
-   "url": "https://www.fxstreet.com/news/germany-zew-survey-economic-sentiment-deteriorates-to-240-in-december-202612151002",
-   "id": "n20261215-zew-alemania-24-minimo-junio"
   }
  ]
 }
