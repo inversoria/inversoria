@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,78 %",
+    "change": "+0,63 %",
     "dir": "up",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.224,55"
+    "value": "25.187,15"
    },
    {
-    "change": "+0,64 %",
+    "change": "+0,71 %",
     "dir": "up",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.425,46"
+    "value": "7.430,93"
    },
    {
-    "change": "+0,8 %",
+    "change": "+0,86 %",
     "dir": "up",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.518"
+    "value": "50.539,15"
    },
    {
     "change": "+0,35 %",
@@ -55,7 +55,7 @@
     "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 48.056 $"
+    "value": "≈ 49.000 $"
    },
    {
     "change": "+0,26 %",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-24T17:10:25Z"
+  "updatedAt": "2026-12-24T21:10:34Z"
  },
  "rates": {
   "items": [
@@ -124,13 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-24",
-    "importance": "normal",
-    "note": "Wall Street cierra a las 19:00 (hora de Madrid) y la Bolsa española, a las 14:00. Londres, París y Ámsterdam operan media sesión; Fráncfort y Milán no abren.",
-    "region": "Global",
-    "title": "Nochebuena: sesiones reducidas"
-   },
    {
     "date": "2026-12-25",
     "importance": "normal",
@@ -291,7 +284,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-24T12:10:22Z"
+  "updatedAt": "2026-12-24T21:10:34Z"
  },
  "history": {
   "series": {
@@ -1039,6 +1032,10 @@
      {
       "t": "2026-12-24T12:10:22Z",
       "v": 48055.68
+     },
+     {
+      "t": "2026-12-24T21:10:34Z",
+      "v": 49000
      }
     ],
     "unit": "$"
@@ -1369,6 +1366,10 @@
      {
       "t": "2026-12-24T16:04:00Z",
       "v": 50518
+     },
+     {
+      "t": "2026-12-24T18:00:00Z",
+      "v": 50539.15
      }
     ],
     "unit": ""
@@ -2757,6 +2758,10 @@
      {
       "t": "2026-12-24T17:10:25Z",
       "v": 25224.55
+     },
+     {
+      "t": "2026-12-24T18:00:00Z",
+      "v": 25187.15
      }
     ],
     "unit": ""
@@ -3079,6 +3084,10 @@
      {
       "t": "2026-12-24T17:10:25Z",
       "v": 7425.46
+     },
+     {
+      "t": "2026-12-24T18:00:00Z",
+      "v": 7430.93
      }
     ],
     "unit": ""
@@ -3234,9 +3243,31 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-24T17:10:25Z"
+  "updatedAt": "2026-12-24T21:10:34Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T21:10:34Z",
+   "sentiment": "alcista",
+   "source": "FinanceFeeds",
+   "summary": "Los ETF al contado de EE. UU. sumaron 19,82 millones de dólares netos el miércoles, tras dos días de salidas, aunque en la semana pierden 274,1 millones. El viernes a las 9:00 (hora de Madrid) vence un gran bloque de opciones en Deribit.",
+   "title": "El bitcoin se acerca a 49.000 $ y los ETF vuelven a captar dinero",
+   "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
+   "id": "n20261224-bitcoin-49000-etf"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T18:26:00Z",
+   "sentiment": "alcista",
+   "source": "CNBC / AP",
+   "summary": "El Dow termina en 50.539,15 puntos, el S&P 500 en 7.430,93 y el Nasdaq en 25.187,15 (+0,63 %), con la tregua con China como apoyo. En la semana suben un 1,95 %, un 1,78 % y un 1,2 %; la bolsa reabre el lunes 28.",
+   "title": "Wall Street cierra al alza en Nochebuena: el Dow gana un 0,86 % y el S&P 500, un 0,71 %",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "id": "n20261224-wall-street-cierre-nochebuena"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -3291,6 +3322,17 @@
    "title": "El Ibex 35 cierra con un alza del 0,35 %, en 19.532 puntos, y suma seis subidas seguidas",
    "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/",
    "id": "n20261224-ibex-cierre-19532"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T12:30:00Z",
+   "sentiment": "alcista",
+   "source": "PR Newswire",
+   "summary": "La oferta, en efectivo, supone una prima cercana al 100 % sobre el cierre del miércoles (5,51 $). NextEra Energy conservará en torno al 30 % del negocio y el cierre se espera para el segundo trimestre de 2027.",
+   "title": "Ares compra XPLR Infrastructure, participada de NextEra, a 11 $ por título y la acción casi se duplica",
+   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "id": "n20261224-xplr-ares-compra"
   },
   {
    "category": "activos",
@@ -4853,39 +4895,6 @@
    "title": "El Brent rebota hasta unos 85,5 $ tras una caída inesperada de los inventarios de crudo en EE. UU.",
    "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/",
    "id": "n20261216-brent-855-inventarios"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T11:30:00Z",
-   "sentiment": "alcista",
-   "source": "The Company Chronicle / CNBC",
-   "summary": "La tecnología lidera el rebote previo a la apertura mientras los futuros del Dow apenas avanzan; se esperan unas ventas minoristas de noviembre planas a las 14:30.",
-   "title": "Los futuros del Nasdaq 100 suben en torno a un 1 % tras el desplome del martes, antes de las ventas minoristas",
-   "url": "https://thecompanychronicle.com/story/before-the-bell-december-16-2026",
-   "id": "n20261216-futuros-nasdaq-rebote-ventas"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T11:00:00Z",
-   "sentiment": "bajista",
-   "source": "Demócrata / Benzinga España",
-   "summary": "El índice encadena su quinta sesión de caídas con 31 de 35 valores en rojo; el Ibex Bancos cede un 1,77 % mientras los bancos avisan a los clientes afectados por el ciberataque a Redsys (unas 500.000 tarjetas expuestas).",
-   "title": "El Ibex 35 cae un 1,25 % a mediodía hasta 18.644 puntos y pierde los 18.800, con la banca a la baja",
-   "url": "https://www.democrata.es/economia/el-ibex-35-pierde-un-1-25-a-mediodia-y-encadena-cinco-caidas-por-debajo-de-18-700-puntos/",
-   "id": "n20261216-ibex-mediodia-18644-banca-redsys"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T10:00:00Z",
-   "sentiment": "mixto",
-   "source": "Euribor.com.es",
-   "summary": "El crudo rebota levemente desde los 83,17 $ del martes, pero los analistas ven que la prima de riesgo de Oriente Próximo se disipa pese a los ataques; el WTI ronda los 76 $.",
-   "title": "El Brent ronda los 84 $ tras tocar mínimos de cuatro meses: el mercado desmonta la prima geopolítica",
-   "url": "https://www.euribor.com.es/2026/12/16/precio-petroleo-hoy-16-diciembre-2026",
-   "id": "n20261216-brent-pierde-prima-riesgo-84"
   }
  ]
 }
