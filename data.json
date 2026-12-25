@@ -51,11 +51,11 @@
     "value": "90,80 $"
    },
    {
-    "change": "≈ +5,3 %",
+    "change": "≈ +4 %",
     "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "50.065 $"
+    "value": "≈ 50.300 $"
    },
    {
     "change": "+0,26 %",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-25T08:10:34Z"
+  "updatedAt": "2026-12-25T12:10:39Z"
  },
  "rates": {
   "items": [
@@ -1049,6 +1049,10 @@
      {
       "t": "2026-12-25T07:57:55Z",
       "v": 50065
+     },
+     {
+      "t": "2026-12-25T12:10:39Z",
+      "v": 50300
      }
     ],
     "unit": "$"
@@ -3256,9 +3260,42 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-25T08:10:34Z"
+  "updatedAt": "2026-12-25T12:10:39Z"
  },
  "news": [
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T12:10:39Z",
+   "sentiment": "neutral",
+   "source": "Reuters (vía Investing.com)",
+   "summary": "En su discurso del 24 de diciembre ante la patronal Keidanren, el gobernador del Banco de Japón señaló que la demanda de IA presiona los precios al alza a corto plazo. No dio fecha para la próxima subida.",
+   "title": "Ueda dice que la IA influirá en el momento y el ritmo de las subidas de tipos en Japón",
+   "url": "https://investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+   "id": "n20261225-ueda-ia-ritmo-tipos"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T12:10:39Z",
+   "sentiment": "alcista",
+   "source": "CryptoTicker",
+   "summary": "En 24 horas se ha movido entre poco más de 48.000 y 50.400 dólares en Coinbase. A las 9:00 (hora de Madrid) vencieron en Deribit opciones sobre unos 195.000 bitcoins.",
+   "title": "El bitcoin sube algo más de un 4 % en Navidad y ronda los 50.300 $",
+   "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+   "id": "n20261225-bitcoin-50300-tras-vencimiento"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T12:10:39Z",
+   "sentiment": "mixto",
+   "source": "NPR",
+   "summary": "El alto el fuego de dos días, pedido por Trump, vence el 26 de diciembre. Zelenski afirma que Moscú se ha abstenido de lanzar ataques de largo alcance.",
+   "title": "Rusia y Ucrania se acusan mutuamente de violar la tregua navideña",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "id": "n20261225-tregua-ucrania-acusaciones"
+  },
   {
    "category": "activos",
    "importance": "alta",
@@ -3276,8 +3313,8 @@
    "publishedAt": "2026-12-25T08:10:34Z",
    "sentiment": "bajista",
    "source": "AP (vía ClickOnDetroit)",
-   "summary": "El índice japonés termina en 60.247,34 puntos y el Shanghai Composite en 3.568,51. Wall Street y las bolsas europeas no abren este viernes.",
-   "title": "El Nikkei cae un 0,6 % y Shanghái un 0,4 % con la mayoría de bolsas cerradas por Navidad",
+   "summary": "El índice japonés termina en 60.247,34 puntos y el Shanghai Composite en 3.557,74. Wall Street y las bolsas europeas no abren este viernes.",
+   "title": "El Nikkei cae un 0,6 % y Shanghái un 0,7 % con la mayoría de bolsas cerradas por Navidad",
    "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
    "id": "n20261225-nikkei-shanghai-caen"
   },
@@ -3291,6 +3328,17 @@
    "title": "El Brent cierra la semana en 90,80 $, con una subida semanal del 0,9 %",
    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
    "id": "n20261225-brent-cierre-9080"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T07:00:00Z",
+   "sentiment": "bajista",
+   "source": "21jingji",
+   "summary": "El Shanghai Composite cerró con una baja del 0,72 %, en 3.557,74 puntos, y más de 4.700 valores terminaron en rojo. Los semiconductores estuvieron entre los más castigados; aseguradoras y bancos subieron.",
+   "title": "El ChiNext chino cae un 2,18 % y Shenzhen un 1,6 % por el temor a las restricciones de chips",
+   "url": "https://m.21jingji.com/article/20261225/herald/414bc7b27390795f9c2e1e99e1aa4699.html",
+   "id": "n20261225-china-cierre-chinext"
   },
   {
    "category": "macro",
@@ -4864,50 +4912,6 @@
    "title": "Micron se dispara más de un 6 % tras firmar un acuerdo de 8.500 millones de dólares con Apple",
    "url": "https://www.bloomberglinea.com/mercados/sp-500-repunta-con-las-tecnologicas-y-micron-avanza-tras-su-acuerdo-con-apple/",
    "id": "n20261216-micron-acuerdo-apple-8500-millones"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T17:10:28Z",
-   "sentiment": "bajista",
-   "source": "CNBC / Newsquawk",
-   "summary": "Los inversores sopesan el dato de consumo y el rebote de la bolsa; el índice dólar llegó a 106,41 en la sesión europea, cerca de máximos de 21 meses.",
-   "title": "La rentabilidad del bono a 30 años de EE. UU. sube más de 3 pb, hasta el 5,275 %, tras las ventas minoristas",
-   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-   "id": "n20261216-bono-30-anos-5275"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T16:48:00Z",
-   "sentiment": "alcista",
-   "source": "The Company Chronicle",
-   "summary": "Hacia las 11:48 de Nueva York el Nasdaq avanzaba un 0,58 % (23.240) y el Dow un 0,28 % (47.847); Nvidia llegó a subir un 3,9 %, pero devolvió casi toda la ganancia.",
-   "title": "Wall Street rebota con los chips: el S&P 500 sube un 0,58 % a media sesión y Micron gana casi un 6 %",
-   "url": "https://thecompanychronicle.com/story/stock-market-today-chip-stocks-jump-4-percent-nvidia-fades-december-16-2026",
-   "id": "n20261216-wall-street-chips-rebotan-micron"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T16:45:00Z",
-   "sentiment": "bajista",
-   "source": "Bolsa Digital / Yahoo Finance",
-   "summary": "La desaceleración de la actividad en la eurozona, con Francia y Alemania como lastre, y la subida de tipos que se espera del BCE mañana pesan en el ánimo; Yahoo Finance sitúa el índice en torno a 5.952 puntos.",
-   "title": "Las bolsas europeas encadenan cinco sesiones a la baja; el Euro Stoxx 50 cede cerca de un 0,9 %",
-   "url": "https://bolsadigital.org/2026/12/16/las-bolsas-europeas-encadenan-cinco-jornadas-a-la-baja-ante-la-incertidumbre-economica/",
-   "id": "n20261216-europa-quinta-caida-eurostoxx"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T16:40:00Z",
-   "sentiment": "bajista",
-   "source": "Estrategias de Inversión",
-   "summary": "Merlin (−3,09 %), Indra (−2,96 %) y Acciona (−2,28 %) lideran las caídas junto a la banca, golpeada por el ciberataque a Redsys; el índice acumula un retroceso de en torno al 4,5 % en cinco sesiones antes del BCE.",
-   "title": "El Ibex 35 cierra en 18.643,8 puntos (−1,24 %), su quinta caída seguida, y vuelve a niveles de junio",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-pierde-seis-meses-en-bolsa-vuelve-a-n-979493",
-   "id": "n20261216-ibex-cierre-18643-niveles-junio"
   }
  ]
 }
