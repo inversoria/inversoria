@@ -44,18 +44,18 @@
     "value": "3.660,53 $"
    },
    {
-    "change": "−0,04 %",
-    "dir": "down",
+    "change": "+0,2 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "90,61 $"
+    "value": "90,80 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "≈ +5,3 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 49.000 $"
+    "value": "50.065 $"
    },
    {
     "change": "+0,26 %",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-24T21:10:34Z"
+  "updatedAt": "2026-12-25T08:10:34Z"
  },
  "rates": {
   "items": [
@@ -127,25 +127,16 @@
    {
     "date": "2026-12-25",
     "importance": "normal",
-    "note": "Previsión: 3,2 % interanual el subyacente (sin alimentos frescos), frente al 2,9 % de noviembre, y 3,1 % el general, frente al 2,8 %.",
-    "region": "Japón",
-    "time": "00:30",
-    "title": "IPC de Tokio (diciembre)"
-   },
-   {
-    "date": "2026-12-25",
-    "importance": "normal",
     "note": "Cerradas las bolsas de EE. UU. y Europa.",
     "region": "Global",
     "title": "Navidad: mercados cerrados"
    },
    {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "importance": "normal",
-    "note": "Vencen contratos por entre unos 9.600 y 12.200 millones de dólares, según la fuente, con poca liquidez por el festivo.",
-    "region": "Global",
-    "time": "09:00",
-    "title": "Gran vencimiento de opciones de bitcoin en Deribit"
+    "note": "Tampoco abre la Bolsa de Toronto. La negociación en Londres se reanuda el martes 29.",
+    "region": "Reino Unido",
+    "title": "Bolsa de Londres cerrada (festivo por el Boxing Day)"
    },
    {
     "date": "2026-12-28",
@@ -246,6 +237,13 @@
     "title": "Vacantes de empleo JOLTS"
    },
    {
+    "date": "2027-01-06",
+    "importance": "alta",
+    "note": "Fecha según un calendario secundario, pendiente de confirmar con Eurostat; sin consenso disponible.",
+    "region": "Eurozona",
+    "title": "IPC adelantado de diciembre"
+   },
+   {
     "date": "2027-01-08",
     "importance": "alta",
     "note": "Primer gran dato de 2027 antes de la reunión de la Fed de enero; sin consenso disponible.",
@@ -268,6 +266,13 @@
     "title": "Plazo para la oferta en firme por Imperial Brands"
    },
    {
+    "date": "2027-01-22",
+    "importance": "normal",
+    "note": "Tipo actual: 1,50 %, tras la subida del 18 de diciembre. Muchos analistas esperan una pausa.",
+    "region": "Japón",
+    "title": "Decisión de tipos del Banco de Japón (reunión del 21-22 de enero)"
+   },
+   {
     "date": "2027-01-27",
     "importance": "alta",
     "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el diagrama de puntos prevé dos subidas más en 2027.",
@@ -284,7 +289,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-24T21:10:34Z"
+  "updatedAt": "2026-12-25T08:10:34Z"
  },
  "history": {
   "series": {
@@ -610,6 +615,10 @@
      {
       "t": "2026-12-24T12:10:22Z",
       "v": 90.61
+     },
+     {
+      "t": "2026-12-24T19:30:00Z",
+      "v": 90.8
      }
     ],
     "unit": "$"
@@ -1036,6 +1045,10 @@
      {
       "t": "2026-12-24T21:10:34Z",
       "v": 49000
+     },
+     {
+      "t": "2026-12-25T07:57:55Z",
+      "v": 50065
      }
     ],
     "unit": "$"
@@ -3243,9 +3256,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-24T21:10:34Z"
+  "updatedAt": "2026-12-25T08:10:34Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-25T08:10:34Z",
+   "sentiment": "alcista",
+   "source": "TokenPost",
+   "summary": "Cotizaba a 50.065 $ a las 8:57 (hora de Madrid). A las 9:00 vencían en Deribit opciones de bitcoin y ether por más de 11.000 millones de dólares.",
+   "title": "El bitcoin toca los 50.000 $ justo antes del gran vencimiento de opciones de Navidad",
+   "url": "https://www.tokenpost.com/news/investing/82218",
+   "id": "n20261225-bitcoin-50000-vencimiento"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T08:10:34Z",
+   "sentiment": "bajista",
+   "source": "AP (vía ClickOnDetroit)",
+   "summary": "El índice japonés termina en 60.247,34 puntos y el Shanghai Composite en 3.568,51. Wall Street y las bolsas europeas no abren este viernes.",
+   "title": "El Nikkei cae un 0,6 % y Shanghái un 0,4 % con la mayoría de bolsas cerradas por Navidad",
+   "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "id": "n20261225-nikkei-shanghai-caen"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T08:10:34Z",
+   "sentiment": "neutral",
+   "source": "Global Oil Shock",
+   "summary": "El jueves avanzó en torno a un 0,2 %, mientras el West Texas cedió cerca de un 0,4 %, hasta 80,93 $. Un petrolero fue atacado frente a Omán y el mercado no reabre con normalidad hasta el lunes 28.",
+   "title": "El Brent cierra la semana en 90,80 $, con una subida semanal del 0,9 %",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
+   "id": "n20261225-brent-cierre-9080"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-24T23:30:00Z",
+   "sentiment": "mixto",
+   "source": "investingLive",
+   "summary": "Queda una décima por debajo del 3,2 % previsto, frente al 2,9 % de noviembre. Sin alimentos frescos ni energía sube al 2,6 %; el Banco de Japón se reúne el 21 y 22 de enero.",
+   "title": "La inflación subyacente de Tokio sube al 3,1 % en diciembre, máximo de año y medio",
+   "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+   "id": "n20261225-ipc-tokio-31"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -3267,6 +3324,17 @@
    "title": "Wall Street cierra al alza en Nochebuena: el Dow gana un 0,86 % y el S&P 500, un 0,71 %",
    "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
    "id": "n20261224-wall-street-cierre-nochebuena"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T17:57:33Z",
+   "sentiment": "bajista",
+   "source": "Yahoo News",
+   "summary": "Descarta el veto aunque avisa de que podría hacer caer con fuerza a las tecnológicas de chips. Pekín amenaza con represalias, y las acciones chinas de tierras raras suben ante ese riesgo.",
+   "title": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
+   "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+   "id": "n20261224-trump-firmara-ley-chips"
   },
   {
    "category": "mercados",
@@ -4840,61 +4908,6 @@
    "title": "El Ibex 35 cierra en 18.643,8 puntos (−1,24 %), su quinta caída seguida, y vuelve a niveles de junio",
    "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-pierde-seis-meses-en-bolsa-vuelve-a-n-979493",
    "id": "n20261216-ibex-cierre-18643-niveles-junio"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T14:45:00Z",
-   "sentiment": "bajista",
-   "source": "Kitco",
-   "summary": "El metal prolonga su retroceso del día por la fortaleza del dólar y las expectativas de nuevas subidas de la Fed.",
-   "title": "El oro cae a 3.646 $ la onza tras el PMI de EE. UU. y con el dólar al alza",
-   "url": "http://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december",
-   "id": "n20261216-oro-3646-pmi-dolar"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T14:45:00Z",
-   "sentiment": "bajista",
-   "source": "S&P Global vía Seeking Alpha",
-   "summary": "Los servicios bajan a 51,7 (previsto 54,5) y las manufacturas a 52,2 (previsto 54,0). S&P Global señala que el dato apunta a un crecimiento anualizado de solo el 1 %, aunque los costes de los insumos se aceleran.",
-   "title": "El PMI compuesto de EE. UU. cae a 51,3 en diciembre, mínimo de nueve meses, con servicios y manufacturas por debajo de lo previsto",
-   "url": "https://seekingalpha.com/news/4683312-sp-pmi-composite-declines-to-9-month-low-in-december",
-   "id": "n20261216-pmi-eeuu-513-minimo-nueve-meses"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T14:15:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters vía GV Wire",
-   "summary": "La Reserva Federal informa de un segundo mes de caídas tras el −0,4 % de octubre; la minería sube un 2,1 % y la utilización de la capacidad baja al 76,7 %.",
-   "title": "La producción industrial de EE. UU. baja un 0,1 % en noviembre y las manufacturas un 0,2 %",
-   "url": "https://gvwire.com/2026/12/16/us-manufacturing-output-falls-in-november/",
-   "id": "n20261216-produccion-industrial-eeuu-01"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T13:30:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters vía Investing.com",
-   "summary": "El abaratamiento de la gasolina (las ventas en gasolineras caen un 5,3 %) frena el dato general, mientras el grupo de control casi duplica el 0,4 % esperado; octubre se revisa al alza hasta +0,3 %.",
-   "title": "Las ventas minoristas de EE. UU. no varían en noviembre, en línea con lo previsto, pero el grupo de control sube un 0,7 %",
-   "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182",
-   "id": "n20261216-ventas-minoristas-planas-control-07"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T13:23:00Z",
-   "sentiment": "alcista",
-   "source": "FinanceFeeds / Trading Economics",
-   "summary": "El crudo recupera terreno desde los 83,17 $ del martes, su cierre más bajo desde agosto.",
-   "title": "El Brent rebota hasta unos 85,5 $ tras una caída inesperada de los inventarios de crudo en EE. UU.",
-   "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/",
-   "id": "n20261216-brent-855-inventarios"
   }
  ]
 }
