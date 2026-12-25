@@ -51,11 +51,11 @@
     "value": "90,80 $"
    },
    {
-    "change": "≈ +4 %",
+    "change": "+2,6 %",
     "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 50.300 $"
+    "value": "≈ 49.807 $"
    },
    {
     "change": "+0,26 %",
@@ -79,7 +79,7 @@
     "value": "5,42 %"
    }
   ],
-  "updatedAt": "2026-12-25T12:10:39Z"
+  "updatedAt": "2026-12-25T17:10:31Z"
  },
  "rates": {
   "items": [
@@ -1053,6 +1053,10 @@
      {
       "t": "2026-12-25T12:10:39Z",
       "v": 50300
+     },
+     {
+      "t": "2026-12-25T13:08:00Z",
+      "v": 49807
      }
     ],
     "unit": "$"
@@ -3260,9 +3264,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-25T12:10:39Z"
+  "updatedAt": "2026-12-25T17:10:31Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T17:10:31Z",
+   "sentiment": "alcista",
+   "source": "Cointelegraph",
+   "summary": "Fidelity (140,8 millones) y BlackRock (135,7 millones) concentran casi todas las entradas. El saldo semanal pasa a positivo, con 7,6 millones netos.",
+   "title": "Los ETF de bitcoin captan 281,7 millones de dólares en Nochebuena y salvan la semana",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+   "id": "n20261225-etf-bitcoin-282-millones"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-25T17:10:31Z",
+   "sentiment": "mixto",
+   "source": "Iran International",
+   "summary": "La Guardia Revolucionaria eleva a 12 los buques alcanzados en dos días y los acusa de contrabando. Son afirmaciones iraníes sin confirmación independiente; el petróleo no reabre con normalidad hasta el lunes 28.",
+   "title": "Irán afirma que otros dos petroleros se han incendiado tras chocar con minas junto a Ormuz",
+   "url": "https://www.iranintl.com/en/202612257530",
+   "id": "n20261225-ormuz-petroleros-minas"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-25T17:10:31Z",
+   "sentiment": "bajista",
+   "source": "Washington Examiner",
+   "summary": "El Ministerio de Comercio chino advierte de grandes trastornos en las cadenas de suministro mundiales y responsabiliza a Washington. No ha detallado medidas y no consta que la ley esté firmada.",
+   "title": "China promete «contramedidas firmes» si EE. UU. aprueba la ley de chips que Trump dice que firmará",
+   "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
+   "id": "n20261225-china-contramedidas-ley-chips"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-25T13:08:00Z",
+   "sentiment": "mixto",
+   "source": "The Company Chronicle",
+   "summary": "Es el precio en Coinbase a las 14:08 (hora de Madrid), un 2,6 % más en 24 horas, tras un máximo nocturno de 50.681 $. Deribit liquidó el vencimiento a 49.697 $.",
+   "title": "El bitcoin cede los 50.000 $ tras el vencimiento de opciones y cotiza en torno a 49.807 $",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-25-2026",
+   "id": "n20261225-bitcoin-49800-liquidacion"
+  },
   {
    "category": "bancos",
    "importance": "normal",
@@ -3515,6 +3563,17 @@
    "title": "Los futuros de Wall Street suben hasta un 0,3 % antes de la sesión corta de Nochebuena",
    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
    "id": "n20261224-futuros-eeuu-suben-03"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-24T08:39:43Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Yahoo Finance)",
+   "summary": "Sería la respuesta a la ley de EE. UU. sobre chips de IA, según dos fuentes citadas por Reuters. Ahora Pekín exige licencia para 7 de los 17 elementos; no hay decisión anunciada.",
+   "title": "China estudia ampliar las restricciones a la exportación de tierras raras, incluida una posible prohibición total",
+   "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+   "id": "n20261224-china-tierras-raras-veto"
   },
   {
    "category": "activos",
@@ -4857,61 +4916,6 @@
    "title": "El oro rebota hasta unos 3.668 $ tras tocar mínimos de dos semanas",
    "url": "https://www.markets.com/news/gold-price-today-december-17-2026",
    "id": "n20261217-oro-rebota-3668"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T08:00:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet / Pound Sterling Live",
-   "summary": "En una encuesta de Reuters, 34 de 60 economistas esperaban una subida desde el 4 %; Goldman Sachs y Deutsche Bank prevén una votación de 5-4 y Danske Bank y Lloyds apuestan por mantener. La libra cayó por debajo de 1,28 dólares tras el IPC y los PMI británicos más débiles.",
-   "title": "El Banco de Inglaterra decide entre subir al 4,25 % o pausar, con la libra en mínimos desde abril de 2025",
-   "url": "https://www.fxstreet.com/news/boe-expected-to-hike-interest-rate-to-425-as-markets-monitor-policy-clues-202612170800",
-   "id": "n20261217-boe-decision-ajustada-libra"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T07:18:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "Las expectativas de nuevas subidas de la Fed sostienen al dólar; el EUR/USD se mueve entre 1,0680 y 1,0710 antes de la reunión del BCE, tras caer el miércoles a mínimos de 21 meses.",
-   "title": "El índice dólar ronda 106,50, máximo desde marzo de 2025, y el euro sigue en mínimos de 21 meses",
-   "url": "https://www.fxstreet.com/news/forex-today-investors-gear-up-for-ecb-and-boe-interest-rate-decisions-202612170718",
-   "id": "n20261217-dolar-10650-euro-minimo"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T21:30:00Z",
-   "sentiment": "alcista",
-   "source": "TechFlow / TalkMarkets",
-   "summary": "Informaciones, aún no confirmadas por la Casa Blanca, de que aceptaría más envíos de chips a China impulsaron el sector al final de la sesión; Micron cerró con una subida del 7,87 % tras su acuerdo con Apple y presenta resultados este jueves.",
-   "title": "El índice de semiconductores se dispara cerca de un 6 % ante la posible apertura de la Casa Blanca a más chips para China",
-   "url": "https://www.techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal",
-   "id": "n20261216-chips-china-casa-blanca-sox-6"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-16T21:05:00Z",
-   "sentiment": "alcista",
-   "source": "Invezz / TalkMarkets",
-   "summary": "El S&P 500 cerró en 6.970,32 puntos, el Nasdaq en 23.439,13 y el Dow Jones en 47.906,50 (+0,40 %), cortando una racha de cinco caídas. Muchos operadores lo ven como un rebote y no como un cambio de tendencia.",
-   "title": "Wall Street cierra al alza con los chips: el Nasdaq sube un 1,44 % y el S&P 500 un 1,11 %",
-   "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
-   "id": "n20261216-nasdaq-cierra-154-chips"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-16T17:30:00Z",
-   "sentiment": "alcista",
-   "source": "Bloomberg Línea",
-   "summary": "Apple encarga a Micron la fabricación de chips de memoria en Estados Unidos por 8.500 millones de dólares; el valor lidera el rebote de los semiconductores a un día de presentar resultados.",
-   "title": "Micron se dispara más de un 6 % tras firmar un acuerdo de 8.500 millones de dólares con Apple",
-   "url": "https://www.bloomberglinea.com/mercados/sp-500-repunta-con-las-tecnologicas-y-micron-avanza-tras-su-acuerdo-con-apple/",
-   "id": "n20261216-micron-acuerdo-apple-8500-millones"
   }
  ]
 }
