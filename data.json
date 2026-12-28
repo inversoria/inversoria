@@ -37,49 +37,49 @@
     "value": "6.241,59"
    },
    {
-    "change": "≈ +1 %",
-    "dir": "up",
+    "change": "−0,5 %",
+    "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.660,53 $"
+    "value": "3.620,74 $"
    },
    {
-    "change": "+0,2 %",
-    "dir": "up",
+    "change": "≈ −0,1 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "90,80 $"
+    "value": "90,67 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−1,77 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 49.451 $"
+    "value": "48.380 $"
    },
    {
-    "change": "+0,26 %",
-    "dir": "up",
+    "change": "≈ −0,2 %",
+    "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0702"
+    "value": "1,0677"
    },
    {
-    "change": "−0,21 %",
-    "dir": "down",
+    "change": "≈ +0,2 %",
+    "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,13"
+    "value": "106,36"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,42 %"
+    "value": "5,44 %"
    }
   ],
-  "updatedAt": "2026-12-25T21:10:29Z"
+  "updatedAt": "2026-12-28T08:10:29Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 86,
+    "meter": 85,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado descuenta un 86,1 % de probabilidad de otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, frente al 83,0 % anterior (CME FedWatch, según Reuters, 24 dic.). El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 86 %"
+    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, y un 15 % a que no haya cambios (CME FedWatch, según Seoul Economic Daily, 28 dic.). Hace un mes era del 65,5 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 85 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -120,17 +120,10 @@
     "value": "3,369 %"
    }
   ],
-  "updatedAt": "2026-12-24T17:10:25Z"
+  "updatedAt": "2026-12-28T08:10:29Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-25",
-    "importance": "normal",
-    "note": "Cerradas las bolsas de EE. UU. y Europa.",
-    "region": "Global",
-    "title": "Navidad: mercados cerrados"
-   },
    {
     "date": "2026-12-28",
     "importance": "normal",
@@ -147,6 +140,22 @@
     "title": "Balanza comercial de bienes (avance)"
    },
    {
+    "date": "2026-12-28",
+    "importance": "normal",
+    "note": "69.000 millones de dólares. La subasta anterior se cerró al 4,70 %.",
+    "region": "EE. UU.",
+    "time": "17:30",
+    "title": "Subasta de notas del Tesoro a 2 años"
+   },
+   {
+    "date": "2026-12-28",
+    "importance": "normal",
+    "note": "70.000 millones de dólares. La subasta anterior se cerró al 4,719 %.",
+    "region": "EE. UU.",
+    "time": "19:00",
+    "title": "Subasta de notas del Tesoro a 5 años"
+   },
+   {
     "date": "2026-12-29",
     "importance": "normal",
     "note": "Pekín limitará la exportación de determinados robots avanzados y sus componentes.",
@@ -156,22 +165,23 @@
    {
     "date": "2026-12-29",
     "importance": "normal",
-    "note": "La subasta anterior, del 25 de noviembre, se cerró al 4,708 %.",
-    "region": "EE. UU.",
-    "title": "Subasta de bonos del Tesoro a 7 años"
-   },
-   {
-    "date": "2026-12-29",
-    "importance": "normal",
-    "note": "Sin consenso disponible.",
+    "note": "Previsión: +2,4 % interanual, frente al +2,6 % anterior.",
     "region": "EE. UU.",
     "time": "15:00",
     "title": "Precios de la vivienda S&P Case-Shiller (octubre)"
    },
    {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "44.000 millones de dólares. La subasta anterior, del 25 de noviembre, se cerró al 4,708 %.",
+    "region": "EE. UU.",
+    "time": "19:00",
+    "title": "Subasta de notas del Tesoro a 7 años"
+   },
+   {
     "date": "2026-12-30",
     "importance": "alta",
-    "note": "Primera estimación del INE para el cierre de 2026; sin consenso disponible.",
+    "note": "Funcas prevé un 3,9 % interanual y BBVA Research un 4,0 %, el mismo nivel que en noviembre.",
     "region": "España",
     "time": "09:00",
     "title": "IPC adelantado de diciembre"
@@ -186,6 +196,21 @@
    },
    {
     "date": "2026-12-30",
+    "importance": "normal",
+    "note": "Sesión reducida en Fráncfort antes de fin de año.",
+    "region": "Alemania",
+    "title": "Media sesión en la Bolsa de Fráncfort"
+   },
+   {
+    "date": "2026-12-30",
+    "importance": "normal",
+    "note": "Previsión: entre 56,1 y 56,6 según la fuente, frente al 57,4 anterior.",
+    "region": "EE. UU.",
+    "time": "15:45",
+    "title": "PMI de Chicago (diciembre)"
+   },
+   {
+    "date": "2026-12-30",
     "importance": "alta",
     "note": "Detalle del debate tras la subida de 25 pb al 4,00–4,25 % y pistas sobre el ritmo de nuevas subidas en 2027.",
     "region": "EE. UU.",
@@ -195,7 +220,7 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Dato anterior: 49,4 en noviembre, segundo mes seguido en contracción; sin consenso disponible. También se publica el PMI no manufacturero.",
+    "note": "Previsión: entre 49,3 y 49,5 según la fuente, frente al 49,4 de noviembre. También se publica el PMI no manufacturero.",
     "region": "China",
     "title": "PMI manufacturero oficial (diciembre)"
    },
@@ -209,18 +234,10 @@
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Último dato semanal de empleo del año. Dato anterior: 181.000, sin cambios; sin consenso disponible.",
+    "note": "Previsión: entre 185.000 y 190.000 según la fuente, frente a las 181.000 anteriores. El mercado de deuda cierra a las 20:00.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Peticiones semanales de subsidio por desempleo"
-   },
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Dato anterior: 57,4; sin consenso disponible. Algún calendario lo sitúa el día 30.",
-    "region": "EE. UU.",
-    "time": "15:45",
-    "title": "PMI de Chicago (diciembre)"
    },
    {
     "date": "2027-01-01",
@@ -228,6 +245,37 @@
     "note": "Cerradas las bolsas de EE. UU. y Europa.",
     "region": "Global",
     "title": "Año Nuevo: mercados cerrados"
+   },
+   {
+    "date": "2027-01-02",
+    "importance": "alta",
+    "note": "Algunas fuentes sitúan el plazo en el 1 de enero. China ha prometido contramedidas.",
+    "region": "EE. UU.",
+    "title": "Fecha prevista para que la ley de chips de IA sea ley sin la firma de Trump"
+   },
+   {
+    "date": "2027-01-04",
+    "importance": "normal",
+    "note": "Lectura definitiva, también en Alemania; sin consenso disponible.",
+    "region": "Eurozona",
+    "time": "10:00",
+    "title": "PMI manufacturero final (diciembre)"
+   },
+   {
+    "date": "2027-01-05",
+    "importance": "alta",
+    "note": "Fecha según calendarios secundarios; sin consenso disponible.",
+    "region": "Alemania",
+    "time": "14:00",
+    "title": "IPC adelantado de diciembre"
+   },
+   {
+    "date": "2027-01-05",
+    "importance": "normal",
+    "note": "Algún calendario lo sitúa el día 4; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "16:00",
+    "title": "ISM manufacturero (diciembre)"
    },
    {
     "date": "2027-01-05",
@@ -239,8 +287,9 @@
    {
     "date": "2027-01-06",
     "importance": "alta",
-    "note": "Fecha según un calendario secundario, pendiente de confirmar con Eurostat; sin consenso disponible.",
+    "note": "Fecha según calendarios secundarios, pendiente de confirmar con Eurostat; sin consenso disponible.",
     "region": "Eurozona",
+    "time": "11:00",
     "title": "IPC adelantado de diciembre"
    },
    {
@@ -259,6 +308,13 @@
     "title": "IPC de diciembre"
    },
    {
+    "date": "2027-01-14",
+    "importance": "normal",
+    "note": "Publica el INE; confirma o corrige el dato adelantado del 30 de diciembre.",
+    "region": "España",
+    "title": "IPC definitivo de diciembre"
+   },
+   {
     "date": "2027-01-15",
     "importance": "normal",
     "note": "Altria y Japan Tobacco deben presentar oferta o retirarse; el plazo anterior vencía el 24 de diciembre. Afecta a Logista.",
@@ -275,7 +331,7 @@
    {
     "date": "2027-01-27",
     "importance": "alta",
-    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el diagrama de puntos prevé dos subidas más en 2027.",
+    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 85 % de probabilidad a otra subida de 25 pb.",
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
@@ -289,7 +345,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-25T08:10:34Z"
+  "updatedAt": "2026-12-28T08:10:29Z"
  },
  "history": {
   "series": {
@@ -619,6 +675,10 @@
      {
       "t": "2026-12-24T19:30:00Z",
       "v": 90.8
+     },
+     {
+      "t": "2026-12-28T08:10:29Z",
+      "v": 90.67
      }
     ],
     "unit": "$"
@@ -1061,6 +1121,10 @@
      {
       "t": "2026-12-25T21:09:00Z",
       "v": 49451
+     },
+     {
+      "t": "2026-12-28T06:00:00Z",
+      "v": 48380
      }
     ],
     "unit": "$"
@@ -1621,6 +1685,10 @@
      {
       "t": "2026-12-24T14:40:00Z",
       "v": 1.0702
+     },
+     {
+      "t": "2026-12-28T08:10:29Z",
+      "v": 1.0677
      }
     ],
     "unit": ""
@@ -2051,6 +2119,10 @@
      {
       "t": "2026-12-24T17:10:25Z",
       "v": 3660.53
+     },
+     {
+      "t": "2026-12-28T01:22:00Z",
+      "v": 3620.74
      }
     ],
     "unit": "$"
@@ -3263,14 +3335,117 @@
      {
       "t": "2026-12-24T17:10:25Z",
       "v": 5.424
+     },
+     {
+      "t": "2026-12-24T19:00:00Z",
+      "v": 5.44
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-25T21:10:29Z"
+  "updatedAt": "2026-12-28T08:10:29Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Los del Nasdaq 100 bajan un 0,83 % y los del S&P 500 un 0,42 %, lastrados por la ley que limita la venta de chips avanzados a China.",
+   "title": "Los futuros de Wall Street caen en el arranque de la última semana del año",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "id": "n20261228-futuros-eeuu-caen"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "neutral",
+   "source": "El Español (Invertia)",
+   "summary": "Parte de los 19.532,3 puntos del cierre de Nochebuena, tras seis subidas seguidas. La sesión no tiene referencias macro de primer nivel en España ni en la eurozona.",
+   "title": "El Ibex 35 abre en rojo tras la Navidad, pero gira al alza en los primeros minutos",
+   "url": "https://www.elespanol.com/invertia/mercados/20261228/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744508428_10.html",
+   "id": "n20261228-ibex-gira-al-alza"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "mixto",
+   "source": "Reuters (vía Investing.com)",
+   "summary": "El índice dólar avanza en torno a un 0,2 %, hasta 106,36 puntos, cerca de máximos de 21 meses. El euro cotiza a 1,0677 $ y el dólar llega a 162,39 yenes.",
+   "title": "El dólar sube y el yen cae a mínimos de cinco meses",
+   "url": "https://ca.investing.com/news/economy-news/stocks-falter-on-chip-worries-yen-hits-fivemonth-low-5029247",
+   "id": "n20261228-dolar-10636-yen"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "bajista",
+   "source": "The Korea Times",
+   "summary": "El índice surcoreano cierra en 5.139,09 puntos, con SK Hynix (−3,74 %) y Samsung (−2,72 %) a la baja. En Tokio, el Nikkei pierde un 0,38 %, según Investing.com.",
+   "title": "El Kospi cae un 2,05 % por el temor a las restricciones de chips de EE. UU.",
+   "url": "https://koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears",
+   "id": "n20261228-kospi-cae-2"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "bajista",
+   "source": "Free Malaysia Today",
+   "summary": "Es el ritmo más débil desde agosto, según los datos publicados el domingo. Entre enero y noviembre suben un 14,8 %, con la electrónica como principal motor.",
+   "title": "Los beneficios industriales de China frenan su avance al 4,9 % en noviembre, desde el 20,1 % de octubre",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+   "id": "n20261228-beneficios-industriales-china"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "bajista",
+   "source": "The Washington Post",
+   "summary": "El domingo rectificó su promesa del 24 de diciembre y calificó la norma de innecesaria y dañina para la relación con China. Se convertiría en ley en torno al 1-2 de enero; Pekín ha prometido contramedidas.",
+   "title": "Trump no firmará la ley de chips de IA, pero dejará que entre en vigor sin su firma",
+   "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/",
+   "id": "n20261228-trump-no-firma-ley-chips"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:10:29Z",
+   "sentiment": "mixto",
+   "source": "Arab News",
+   "summary": "La esperanza de un diálogo entre EE. UU. e Irán compensa el riesgo para el suministro. El West Texas sube 12 centavos, hasta 81,04 $.",
+   "title": "El Brent apenas cede, hasta 90,67 $, pese a los nuevos ataques a petroleros en Ormuz",
+   "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+   "id": "n20261228-brent-9067"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T06:00:00Z",
+   "sentiment": "bajista",
+   "source": "CoinCodex",
+   "summary": "Es el precio a las 7:00 (hora de Madrid). Los ETF de bitcoin de EE. UU. vuelven a negociarse este lunes con la reapertura de Wall Street.",
+   "title": "El bitcoin retrocede un 1,77 %, hasta 48.380 $, tras superar los 50.000 $ en Navidad",
+   "url": "https://coincodex.com/article/97538/daily-market-update-for-december-28-2026",
+   "id": "n20261228-bitcoin-48380"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T01:22:00Z",
+   "sentiment": "bajista",
+   "source": "Investing.com",
+   "summary": "Es el precio a las 2:22 (hora de Madrid). La semana pasada el metal cedió un 0,5 %, su tercera caída semanal seguida.",
+   "title": "El oro baja un 0,5 %, hasta 3.620,74 $ por onza, por la Fed y el dólar",
+   "url": "https://investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+   "id": "n20261228-oro-3620"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4812,17 +4987,6 @@
    "id": "n20261217-oro-roza-3700"
   },
   {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T17:10:27Z",
-   "sentiment": "alcista",
-   "source": "CoinDesk",
-   "summary": "La criptomoneda sube junto a las tecnológicas mientras el dólar se relaja, tras haber caído esta semana por debajo de 44.000 $.",
-   "title": "El bitcoin recupera los 45.000 $ con el giro al riesgo de los mercados",
-   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-   "id": "n20261217-bitcoin-recupera-45000"
-  },
-  {
    "category": "empresas",
    "importance": "normal",
    "publishedAt": "2026-12-17T17:10:27Z",
@@ -4832,94 +4996,6 @@
    "title": "Micron publica hoy resultados: se esperan ingresos de unos 62.200 millones de dólares",
    "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
    "id": "n20261217-micron-resultados-hoy-62200"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T16:50:00Z",
-   "sentiment": "alcista",
-   "source": "MarketScreener / OANDA TMS",
-   "summary": "El rebote de las tecnológicas compensa la subida de tipos del BCE; el Stoxx 600 también rompe su racha negativa.",
-   "title": "El Euro Stoxx 50 sube un 1,72 % hasta 6.051 puntos y Europa corta cinco sesiones de caídas",
-   "url": "https://es.marketscreener.com/noticias/los-ndices-burs-tiles-europeos-suben-ante-la-prolongaci-n-del-repunte-tecnol-gico-market-talk-ce7851d9dd88f026",
-   "id": "n20261218-eurostoxx-sube-172-6051"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-17T16:40:00Z",
-   "sentiment": "alcista",
-   "source": "EFE / Infobae",
-   "summary": "El selectivo suma 194,4 puntos apoyado en las tecnológicas de Wall Street, pese a la subida del BCE; Merlin rebota un 3,93 % y Rovi un 2,87 %, mientras Acciona y Acciona Energía caen tras su fusión. En el año gana un 8,84 %.",
-   "title": "El Ibex 35 sube un 1,04 % hasta 18.838,2 puntos y corta cinco sesiones de caídas",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/17/el-ibex-corta-su-racha-negativa-y-sube-un-104-ante-el-impulso-de-las-tecnologicas/",
-   "id": "n20261217-ibex-cierre-18838-rompe-racha"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-17T13:30:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet / Reuters",
-   "summary": "Bajan en 14.000, muy por debajo de las 194.000-195.000 previstas; la media de cuatro semanas cae a 187.000. Reuters advierte de que ciberataques contra los sistemas de desempleo de al menos 17 estados probablemente exageran la caída.",
-   "title": "Las peticiones de subsidio por desempleo caen a 181.000, mínimo desde 1969",
-   "url": "https://fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333",
-   "id": "n20261217-paro-181000-minimo-1969"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T13:30:00Z",
-   "sentiment": "alcista",
-   "source": "FXStreet",
-   "summary": "La moneda única se aleja de los mínimos de 21 meses del miércoles; los analistas coinciden en que el ciclo de subidas del BCE probablemente termina con esta decisión.",
-   "title": "El euro se mantiene al alza en torno a 1,07 dólares tras la subida del BCE",
-   "url": "https://www.fxstreet.com/news/experts-agree-ecbs-tightening-cycle-will-likely-end-after-thursdays-rate-hike-202612171019",
-   "id": "n20261217-euro-sube-tras-bce"
-  },
-  {
-   "category": "bancos",
-   "importance": "alerta",
-   "publishedAt": "2026-12-17T13:15:00Z",
-   "sentiment": "neutral",
-   "source": "EFE / Infobae",
-   "summary": "Es la tercera subida de 2026: las operaciones principales pasan al 2,90 % y la facilidad marginal al 3,15 %, con efecto el 23 de diciembre. Lagarde dice que los riesgos al alza para la inflación «están más equilibrados» y no fija senda, lo que lleva a varios analistas a ver esta como la última subida del ciclo.",
-   "title": "El BCE sube los tipos 25 pb y deja la facilidad de depósito en el 2,75 %",
-   "url": "https://www.infobae.com/america/agencias/2026/12/17/lagarde-muestra-que-el-bce-no-tiene-prisa-por-volver-a-subir-los-tipos-de-interes-en-2027/",
-   "id": "n20261217-bce-sube-tipos-275"
-  },
-  {
-   "category": "bancos",
-   "importance": "alerta",
-   "publishedAt": "2026-12-17T12:00:00Z",
-   "sentiment": "mixto",
-   "source": "Newsquawk / Bolsamanía",
-   "summary": "El mercado esperaba una subida de 25 pb. La libra cayó tras la decisión, aunque recortó pérdidas porque el comunicado deja la puerta abierta a una subida en febrero.",
-   "title": "Sorpresa del Banco de Inglaterra: mantiene los tipos en el 4 % por 5 votos a 4",
-   "url": "https://www.newsquawk.com/headlines/us-market-wrap-tech-rebounds-ahead-of-micron-earnings",
-   "id": "n20261217-boe-mantiene-4-sorpresa"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T11:30:00Z",
-   "sentiment": "alcista",
-   "source": "Valencia Plaza / El Boletín",
-   "summary": "El selectivo avanza hasta unos 18.794 puntos tras abrir con un alza del 0,61 % (18.757), después de cerrar el miércoles en 18.643,8; los futuros de Wall Street anticipan subidas a la espera de la decisión del BCE, que se da por hecha con una subida de 25 pb hasta el 2,75 %.",
-   "title": "El Ibex 35 sube un 0,8 % a media sesión y recupera los 18.800 puntos antes del BCE",
-   "url": "https://valenciaplaza.com/valenciaplaza/bolsas/el-ibex-35-avanza-un-089-en-la-media-sesion-hasta-los-18800-puntos-a-la-espera-del-bce",
-   "id": "n20261217-ibex-media-sesion-18793-bce"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T08:10:26Z",
-   "sentiment": "alcista",
-   "source": "Markets.com / FXStreet",
-   "summary": "El metal sube en torno a un 0,3 % después de caer el miércoles hacia los 3.600 $ y cerrar por encima de 3.650 $; la expectativa de tipos altos de la Fed limita su recorrido.",
-   "title": "El oro rebota hasta unos 3.668 $ tras tocar mínimos de dos semanas",
-   "url": "https://www.markets.com/news/gold-price-today-december-17-2026",
-   "id": "n20261217-oro-rebota-3668"
   }
  ]
 }
