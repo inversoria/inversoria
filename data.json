@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,68 %",
+    "change": "−0,37 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.016,73"
+    "value": "25.093,78"
    },
    {
-    "change": "−0,38 %",
+    "change": "−0,16 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.402,50"
+    "value": "7.418,97"
    },
    {
-    "change": "−0,13 %",
+    "change": "−0,11 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.473,21"
+    "value": "50.481,92"
    },
    {
     "change": "+0,03 %",
@@ -37,18 +37,18 @@
     "value": "6.284,83"
    },
    {
-    "change": "−1,25 %",
+    "change": "−1,1 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.591 $"
+    "value": "3.601 $"
    },
    {
-    "change": "−0,3 %",
+    "change": "−0,7 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "90,53 $"
+    "value": "90,15 $"
    },
    {
     "change": "−3,41 %",
@@ -58,18 +58,18 @@
     "value": "48.277 $"
    },
    {
-    "change": "−0,15 %",
+    "change": "−0,28 %",
     "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0681"
+    "value": "1,0671"
    },
    {
-    "change": "≈ +0,2 %",
+    "change": "+0,33 %",
     "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,38"
+    "value": "106,41"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,43 %"
    }
   ],
-  "updatedAt": "2026-12-28T17:10:29Z"
+  "updatedAt": "2026-12-28T21:10:27Z"
  },
  "rates": {
   "items": [
@@ -124,14 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-28",
-    "importance": "normal",
-    "note": "70.000 millones de dólares. La subasta anterior se cerró al 4,719 %.",
-    "region": "EE. UU.",
-    "time": "19:00",
-    "title": "Subasta de notas del Tesoro a 5 años"
-   },
    {
     "date": "2026-12-29",
     "importance": "normal",
@@ -322,7 +314,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-28T17:10:29Z"
+  "updatedAt": "2026-12-28T21:10:27Z"
  },
  "history": {
   "series": {
@@ -664,6 +656,10 @@
      {
       "t": "2026-12-28T17:10:29Z",
       "v": 90.53
+     },
+     {
+      "t": "2026-12-28T19:30:00Z",
+      "v": 90.15
      }
     ],
     "unit": "$"
@@ -1460,6 +1456,10 @@
      {
       "t": "2026-12-28T15:33:00Z",
       "v": 50473.21
+     },
+     {
+      "t": "2026-12-28T21:00:00Z",
+      "v": 50481.92
      }
     ],
     "unit": ""
@@ -1694,6 +1694,10 @@
      {
       "t": "2026-12-28T12:10:29Z",
       "v": 1.0681
+     },
+     {
+      "t": "2026-12-28T21:10:27Z",
+      "v": 1.0671
      }
     ],
     "unit": ""
@@ -2140,6 +2144,10 @@
      {
       "t": "2026-12-28T15:06:00Z",
       "v": 3591
+     },
+     {
+      "t": "2026-12-28T21:10:27Z",
+      "v": 3601.24
      }
     ],
     "unit": "$"
@@ -2892,6 +2900,10 @@
      {
       "t": "2026-12-28T17:05:00Z",
       "v": 25016.73
+     },
+     {
+      "t": "2026-12-28T21:00:00Z",
+      "v": 25093.78
      }
     ],
     "unit": ""
@@ -3222,6 +3234,10 @@
      {
       "t": "2026-12-28T15:33:00Z",
       "v": 7402.5
+     },
+     {
+      "t": "2026-12-28T21:00:00Z",
+      "v": 7418.97
      }
     ],
     "unit": ""
@@ -3385,9 +3401,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-28T17:10:29Z"
+  "updatedAt": "2026-12-28T21:10:27Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T21:10:27Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Royal Caribbean cedía un 2,9 % y Carnival un 2,3 % durante la sesión. Las aerolíneas también bajaron.",
+   "title": "Las navieras de cruceros caen en bolsa tras el ataque a Cuba, con Norwegian un 5,1 % abajo",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+   "id": "n20261228-cruceros-caen-cuba"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T21:00:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía Devdiscourse)",
+   "summary": "El S&P 500 cede un 0,16 %, hasta 7.418,97 puntos, y el Nasdaq un 0,37 %, hasta 25.093,78, según datos preliminares de Reuters. El Dow baja un 0,11 %, hasta 50.481,92, y el índice de semiconductores acaba subiendo un 0,84 %, según The Company Chronicle.",
+   "title": "Wall Street cierra con caídas leves tras el ataque a Cuba y recorta las pérdidas del día",
+   "url": "https://www.devdiscourse.com/article/international/4026409-us-stocks-nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite",
+   "id": "n20261228-wall-street-cierre-cuba"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T19:30:00Z",
+   "sentiment": "bajista",
+   "source": "Rigzone / Bloomberg",
+   "summary": "El West Texas cae un 1,3 %, hasta 79,89 $. La fuerza del dólar pesa más que el ataque a Cuba y los ataques a petroleros en Oriente Medio, en una sesión con poco volumen.",
+   "title": "El Brent cierra en 90,15 $, un 0,7 % menos, y el West Texas pierde los 80 $",
+   "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
+   "id": "n20261228-brent-cierre-9015"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T18:00:00Z",
+   "sentiment": "bajista",
+   "source": "TokenPost",
+   "summary": "La demanda baja a 2,26 veces los 70.000 millones de dólares ofrecidos, desde 2,365. El tipo queda algo por encima del 4,88 % que marcaba el mercado antes de la subasta.",
+   "title": "El Tesoro de EE. UU. coloca deuda a 5 años al 4,888 %, frente al 4,719 % anterior",
+   "url": "https://www.tokenpost.com/news/investing/83162",
+   "id": "n20261228-subasta-5-anos-4888"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4993,50 +5053,6 @@
    "title": "Wall Street abre mixta: el Dow sube y el Nasdaq cede por la caída de Micron",
    "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213",
    "id": "n20261218-wall-street-abre-mixto-micron"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T14:00:00Z",
-   "sentiment": "neutral",
-   "source": "CNBC",
-   "summary": "Las rentabilidades quedan planas tras dos días de subidas; el mercado espera dos subidas más de la Fed en 2027 y mira al dato de PCE de la próxima semana.",
-   "title": "El bono de EE. UU. a 10 años se estabiliza en el 4,97 % y el de 30 años en el 5,37 %",
-   "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html",
-   "id": "n20261218-bono-10-anos-497-pce"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T11:58:00Z",
-   "sentiment": "neutral",
-   "source": "Bolsamanía / Estrategias de Inversión",
-   "summary": "El selectivo cotiza en torno a 18.808 puntos; Unicaja, ArcelorMittal y Acciona lideran las caídas, mientras Indra y Telefónica suben.",
-   "title": "El Ibex 35 cede un 0,16 % a mediodía y defiende los 18.800 puntos",
-   "url": "https://www.bolsamania.com/noticias/cronica-ibex/18-diciembre-2026-cuadruple-hora-bruja-rebote-gato-muerto--24479432.html",
-   "id": "n20261218-ibex-mediodia-18808-unicaja"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-18T11:30:00Z",
-   "sentiment": "bajista",
-   "source": "Invezz / CNBC",
-   "summary": "Los futuros del S&P 500 ceden un 0,43 % y los del Dow un 0,11 % tras el rally del jueves; Micron pierde un 5,4 % en preapertura por los controles a la exportación y la débil demanda china. Morgan Stanley advierte de que la exposición gamma de los intermediarios es la más negativa desde 2010, lo que puede amplificar la volatilidad.",
-   "title": "Los futuros del Nasdaq caen un 0,93 % antes de un vencimiento récord de opciones de más de 9 billones de dólares",
-   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
-   "id": "n20261218-vencimiento-record-9-billones"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T11:10:00Z",
-   "sentiment": "alcista",
-   "source": "finanzen.at / Investing.com",
-   "summary": "Las bolsas europeas giran al alza tras una apertura con leves caídas, impulsadas por bancos y tecnología, en plena cuádruple hora bruja.",
-   "title": "El Euro Stoxx 50 sube un 0,43 % a mediodía, hasta 6.077 puntos",
-   "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-anleger-lassen-euro-stoxx-50-am-mittag-steigen-1036847208",
-   "id": "n20261218-eurostoxx-mediodia-6077"
   }
  ]
 }
