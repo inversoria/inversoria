@@ -23,63 +23,63 @@
     "value": "50.539,15"
    },
    {
-    "change": "+0,35 %",
-    "dir": "up",
+    "change": "−0,16 %",
+    "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.532,3"
+    "value": "19.501"
    },
    {
-    "change": "+1,11 %",
+    "change": "+0,03 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.241,59"
+    "value": "6.258,83"
    },
    {
-    "change": "−0,5 %",
+    "change": "−0,63 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.620,74 $"
+    "value": "3.601,06 $"
    },
    {
-    "change": "≈ −0,1 %",
-    "dir": "down",
+    "change": "+0,2 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "90,67 $"
+    "value": "91,00 $"
    },
    {
-    "change": "−1,77 %",
+    "change": "−3,19 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.380 $"
+    "value": "48.177 $"
    },
    {
-    "change": "≈ −0,2 %",
+    "change": "−0,15 %",
     "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0677"
+    "value": "1,0681"
    },
    {
     "change": "≈ +0,2 %",
     "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,36"
+    "value": "106,38"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,44 %"
+    "value": "5,43 %"
    }
   ],
-  "updatedAt": "2026-12-28T08:10:29Z"
+  "updatedAt": "2026-12-28T12:10:29Z"
  },
  "rates": {
   "items": [
@@ -679,6 +679,10 @@
      {
       "t": "2026-12-28T08:10:29Z",
       "v": 90.67
+     },
+     {
+      "t": "2026-12-28T08:58:00Z",
+      "v": 91
      }
     ],
     "unit": "$"
@@ -1125,6 +1129,10 @@
      {
       "t": "2026-12-28T06:00:00Z",
       "v": 48380
+     },
+     {
+      "t": "2026-12-28T08:58:00Z",
+      "v": 48177
      }
     ],
     "unit": "$"
@@ -1689,6 +1697,10 @@
      {
       "t": "2026-12-28T08:10:29Z",
       "v": 1.0677
+     },
+     {
+      "t": "2026-12-28T12:10:29Z",
+      "v": 1.0681
      }
     ],
     "unit": ""
@@ -2123,6 +2135,10 @@
      {
       "t": "2026-12-28T01:22:00Z",
       "v": 3620.74
+     },
+     {
+      "t": "2026-12-28T11:00:00Z",
+      "v": 3601.06
      }
     ],
     "unit": "$"
@@ -2557,6 +2573,10 @@
      {
       "t": "2026-12-24T13:00:00Z",
       "v": 19532.3
+     },
+     {
+      "t": "2026-12-28T12:10:29Z",
+      "v": 19501
      }
     ],
     "unit": ""
@@ -3339,14 +3359,117 @@
      {
       "t": "2026-12-24T19:00:00Z",
       "v": 5.44
+     },
+     {
+      "t": "2026-12-28T12:10:29Z",
+      "v": 5.43
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-28T08:10:29Z"
+  "updatedAt": "2026-12-28T12:10:29Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "Bitcoin.com News",
+   "summary": "Después se recupera algo: a las 9:58 (hora de Madrid) cotizaba a 48.177 $, un 3,19 % menos en 24 horas, según datos de CoinGecko.",
+   "title": "El bitcoin llega a perder los 48.000 $ tras el ataque de EE. UU. a Cuba",
+   "url": "https://news.bitcoin.com/es/crypto-news/bitcoin-cae-bajo-48-000-dolares-tras-ataques-de-ee-uu-a-cuba",
+   "id": "n20261228-bitcoin-bajo-48000"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "Stock Analysis",
+   "summary": "Pesa la ley que limita la venta de chips avanzados a China, que entraría en vigor sin la firma de Trump. Otras fuentes recogen caídas mayores según la hora.",
+   "title": "Las acciones de chips caen antes de la apertura, con Nvidia en torno a un 2,5 % abajo",
+   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/",
+   "id": "n20261228-chips-preapertura-nvidia"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T12:10:29Z",
+   "sentiment": "mixto",
+   "source": "Bloomberg (vía Swissinfo)",
+   "summary": "El bono a 10 años baja un punto básico, al 5,02 %, y el de 30 años ronda el 5,43 %. El euro cae a 1,0681 $ y el dólar llega a 162,77 yenes.",
+   "title": "El dólar sube tras el ataque a Cuba y la deuda de EE. UU. apenas se mueve",
+   "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
+   "id": "n20261228-dolar-bonos-cuba"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "Capital",
+   "summary": "Repsol (+1,11 %) y Logista (+0,76 %) lideran las subidas; Acerinox (−1,2 %), Amadeus (−0,99 %) e IAG (−0,94 %), las caídas.",
+   "title": "El Ibex 35 cede un 0,16 % a media sesión y se queda en 19.501 puntos",
+   "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-16-y-se-mantiene-por-encima-de-los-19-500-puntos-a-media-sesion/244785",
+   "id": "n20261228-ibex-media-sesion-19501"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Trump dice que el objetivo era el programa cubano de drones y misiles y amenaza con un ataque mayor si hay represalias, aunque no busca más bombardeos. La Habana lo califica de agresión injustificada.",
+   "title": "EE. UU. bombardea un astillero militar en La Habana y los mercados reaccionan con cautela",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "id": "n20261228-eeuu-ataca-cuba"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T11:26:00Z",
+   "sentiment": "neutral",
+   "source": "Finanzen.ch",
+   "summary": "Sube un 0,03 % a las 12:26 (hora de Madrid) y el DAX alemán gana en torno a un 0,2 %. Londres está cerrada por festivo, con poco volumen.",
+   "title": "El Euro Stoxx 50 cotiza plano, en 6.258,83 puntos, pese al ataque a Cuba",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/stoxx-handel-so-bewegt-sich-der-euro-stoxx-50-am-mittag-1036854159",
+   "id": "n20261228-eurostoxx-plano"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T11:00:00Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Es el precio a las 12:00 (hora de Madrid). El metal baja pese al ataque a Cuba, en una jornada con el dólar al alza.",
+   "title": "El oro amplía su caída al 0,63 %, hasta 3.601 $ por onza, sin actuar como refugio",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html",
+   "id": "n20261228-oro-3601"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T10:22:00Z",
+   "sentiment": "bajista",
+   "source": "Reuters (vía New Straits Times)",
+   "summary": "A las 11:22 (hora de Madrid) los del S&P 500 ceden un 0,45 % y los del Dow un 0,28 %, según Reuters.",
+   "title": "Los futuros del Nasdaq 100 caen un 0,91 % por el ataque a Cuba y la ley de chips",
+   "url": "https://www.nst.com.my/business/corporate/2026/12/1607907/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk",
+   "id": "n20261228-futuros-eeuu-cuba-chips"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T08:58:00Z",
+   "sentiment": "mixto",
+   "source": "Edge Consultancy",
+   "summary": "El contrato de febrero sube un 0,2 % a las 9:58 (hora de Madrid), tras moverse entre 89,7 $ y 92 $ en la sesión.",
+   "title": "El Brent se gira al alza y ronda los 91 $ por barril",
+   "url": "https://edgeconsultancykw.com/oil-update-28-december-2026/",
+   "id": "n20261228-brent-91"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4897,105 +5020,6 @@
    "title": "Nike decepciona: sus ingresos caen un 11 % y las ventas en China se hunden un 29 %",
    "url": "https://pomegra.io/news/nike-q2-2027-revenue-falls-11-as-china-sales-plunge-29",
    "id": "n20261218-nike-ingresos-caen-11-china"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T21:10:26Z",
-   "sentiment": "alcista",
-   "source": "Investing.com",
-   "summary": "Los futuros del Brent cotizan en torno a 88,95 $ (+3,21 %) por el riesgo para el transporte marítimo en Oriente Medio, con informaciones aún sin confirmar sobre ataques a petroleros.",
-   "title": "El Brent sube más de un 3 % y se acerca a los 89 dólares",
-   "url": "https://www.investing.com/commodities/brent-oil",
-   "id": "n20261217-brent-sube-3-89"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T21:10:26Z",
-   "sentiment": "neutral",
-   "source": "Investing.com",
-   "summary": "El índice dólar retrocede un 0,37 % hasta unos 105,9 puntos tras cerrar el miércoles cerca de 106,57, su nivel más alto desde marzo de 2025, lo que da aire al oro (≈ 3.693 $, +1,5 %) y al bitcoin (≈ 45.500 $).",
-   "title": "El dólar cede desde máximos de 21 meses: el índice baja a 105,9",
-   "url": "https://www.investing.com/indices/usdollar",
-   "id": "n20261217-dolar-cede-1059"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-17T21:05:00Z",
-   "sentiment": "mixto",
-   "source": "Stock Titan / TipRanks",
-   "summary": "Micron ingresó 63.610 millones de dólares en su primer trimestre fiscal de 2027 (consenso: 62.280 millones) y ganó 39,93 $ por acción ajustada (consenso: 38,50 $); prevé 68.000 ± 1.500 millones para el próximo trimestre. Aun así, la acción retrocede en el mercado fuera de hora.",
-   "title": "Micron bate previsiones con ingresos récord de 63.610 millones, pero cae tras el cierre",
-   "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
-   "id": "n20261217-micron-record-63610-millones"
-  },
-  {
-   "category": "mercados",
-   "importance": "alerta",
-   "publishedAt": "2026-12-17T21:00:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance / NBC News",
-   "summary": "Los chips lideran un rebote que suma unos 1,5 billones de dólares de valor bursátil: el Nasdaq ronda los 24.390 puntos (+4 %), el S&P 500 los 7.188 (+3 %) y el Dow los 48.923 (+2,1 %) al final de la sesión. Las cifras son las últimas disponibles y pueden variar ligeramente respecto al cierre oficial.",
-   "title": "El Nasdaq se dispara un 4 % y el S&P 500 sube un 3 % en el mejor día de Wall Street en semanas",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-   "id": "n20261217-nasdaq-sube-4-mejor-dia"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T21:00:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "La rentabilidad del bono a 30 años sube 8 pb y la del 10 años 9 pb, hasta el 4,99 %, por segundo día consecutivo, con la recuperación de la bolsa y la subida del petróleo.",
-   "title": "Los bonos de EE. UU. vuelven a caer: el 30 años sube al 5,38 % y el 10 años roza el 5 %",
-   "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-   "id": "n20261218-bono-30-anos-538"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-17T19:00:00Z",
-   "sentiment": "alcista",
-   "source": "NBC News",
-   "summary": "El secretario de Comercio dijo ante el Comité Bancario del Senado que es improbable que los chips de IA de Nvidia fueran a China directamente desde la empresa; el mercado lo leyó como que el escándalo no se agrava. Es el mejor día de Nvidia desde la vuelta de Jensen Huang como consejero delegado el 23 de noviembre.",
-   "title": "Nvidia sube más de un 10 % después de que Lutnick vea «improbable» que sus chips llegaran directamente a China",
-   "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
-   "id": "n20261217-lutnick-nvidia-sube-10"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-17T17:10:27Z",
-   "sentiment": "alcista",
-   "source": "Invezz / Yahoo Finance",
-   "summary": "A media sesión el Nasdaq avanza un 2,02 %, el S&P 500 un 1,45 % y el Dow Jones un 0,71 %; el índice de semiconductores llegó a subir un 6,2 %. Nvidia había cerrado el martes un 50 % por debajo de su máximo de octubre.",
-   "title": "Wall Street sube con fuerza liderada por los chips: Nvidia gana casi un 8 %",
-   "url": "https://invezz.com/en-ae/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7percent/",
-   "id": "n20261217-wall-street-chips-nvidia-8"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T17:10:27Z",
-   "sentiment": "alcista",
-   "source": "Kitco",
-   "summary": "El metal amplía su rebote tras el dato de peticiones de subsidio y la retirada del dólar después de las decisiones del BCE y del Banco de Inglaterra.",
-   "title": "El oro se acerca a los 3.700 $ la onza mientras el dólar retrocede",
-   "url": "https://kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
-   "id": "n20261217-oro-roza-3700"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T17:10:27Z",
-   "sentiment": "neutral",
-   "source": "Investing.com",
-   "summary": "El consenso prevé un BPA ajustado de unos 38,30 $ y un margen bruto superior al 86 %; la atención está en las previsiones y en la solidez de la demanda de memoria para IA. Nike también presenta tras el cierre.",
-   "title": "Micron publica hoy resultados: se esperan ingresos de unos 62.200 millones de dólares",
-   "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
-   "id": "n20261217-micron-resultados-hoy-62200"
   }
  ]
 }
