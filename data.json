@@ -2,60 +2,60 @@
  "quotes": {
   "items": [
    {
-    "change": "+0,63 %",
-    "dir": "up",
+    "change": "−0,68 %",
+    "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.187,15"
+    "value": "25.016,73"
    },
    {
-    "change": "+0,71 %",
-    "dir": "up",
+    "change": "−0,38 %",
+    "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.430,93"
+    "value": "7.402,50"
    },
    {
-    "change": "+0,86 %",
-    "dir": "up",
+    "change": "−0,13 %",
+    "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.539,15"
-   },
-   {
-    "change": "−0,16 %",
-    "dir": "down",
-    "key": "ibex",
-    "name": "Ibex 35",
-    "value": "19.501"
+    "value": "50.473,21"
    },
    {
     "change": "+0,03 %",
     "dir": "up",
-    "key": "eurostoxx",
-    "name": "Euro Stoxx 50",
-    "value": "6.258,83"
+    "key": "ibex",
+    "name": "Ibex 35",
+    "value": "19.537,60"
    },
    {
-    "change": "−0,63 %",
+    "change": "+0,44 %",
+    "dir": "up",
+    "key": "eurostoxx",
+    "name": "Euro Stoxx 50",
+    "value": "6.284,83"
+   },
+   {
+    "change": "−1,25 %",
     "dir": "down",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.601,06 $"
+    "value": "3.591 $"
    },
    {
-    "change": "+0,2 %",
-    "dir": "up",
+    "change": "−0,3 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "91,00 $"
+    "value": "90,53 $"
    },
    {
-    "change": "−3,19 %",
+    "change": "−3,41 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.177 $"
+    "value": "48.277 $"
    },
    {
     "change": "−0,15 %",
@@ -79,7 +79,7 @@
     "value": "5,43 %"
    }
   ],
-  "updatedAt": "2026-12-28T12:10:29Z"
+  "updatedAt": "2026-12-28T17:10:29Z"
  },
  "rates": {
   "items": [
@@ -124,29 +124,6 @@
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-28",
-    "importance": "normal",
-    "note": "Tampoco abre la Bolsa de Toronto. La negociación en Londres se reanuda el martes 29.",
-    "region": "Reino Unido",
-    "title": "Bolsa de Londres cerrada (festivo por el Boxing Day)"
-   },
-   {
-    "date": "2026-12-28",
-    "importance": "normal",
-    "note": "Previsión de CIBC: déficit de 155.000 millones de dólares, frente a los 149.700 millones anteriores.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Balanza comercial de bienes (avance)"
-   },
-   {
-    "date": "2026-12-28",
-    "importance": "normal",
-    "note": "69.000 millones de dólares. La subasta anterior se cerró al 4,70 %.",
-    "region": "EE. UU.",
-    "time": "17:30",
-    "title": "Subasta de notas del Tesoro a 2 años"
-   },
    {
     "date": "2026-12-28",
     "importance": "normal",
@@ -345,7 +322,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-28T08:10:29Z"
+  "updatedAt": "2026-12-28T17:10:29Z"
  },
  "history": {
   "series": {
@@ -683,6 +660,10 @@
      {
       "t": "2026-12-28T08:58:00Z",
       "v": 91
+     },
+     {
+      "t": "2026-12-28T17:10:29Z",
+      "v": 90.53
      }
     ],
     "unit": "$"
@@ -1133,6 +1114,14 @@
      {
       "t": "2026-12-28T08:58:00Z",
       "v": 48177
+     },
+     {
+      "t": "2026-12-28T13:08:00Z",
+      "v": 48293
+     },
+     {
+      "t": "2026-12-28T17:10:29Z",
+      "v": 48277
      }
     ],
     "unit": "$"
@@ -1467,6 +1456,10 @@
      {
       "t": "2026-12-24T18:00:00Z",
       "v": 50539.15
+     },
+     {
+      "t": "2026-12-28T15:33:00Z",
+      "v": 50473.21
      }
     ],
     "unit": ""
@@ -2139,6 +2132,14 @@
      {
       "t": "2026-12-28T11:00:00Z",
       "v": 3601.06
+     },
+     {
+      "t": "2026-12-28T13:31:00Z",
+      "v": 3586.4
+     },
+     {
+      "t": "2026-12-28T15:06:00Z",
+      "v": 3591
      }
     ],
     "unit": "$"
@@ -2577,6 +2578,10 @@
      {
       "t": "2026-12-28T12:10:29Z",
       "v": 19501
+     },
+     {
+      "t": "2026-12-28T16:35:00Z",
+      "v": 19537.6
      }
     ],
     "unit": ""
@@ -2879,6 +2884,14 @@
      {
       "t": "2026-12-24T18:00:00Z",
       "v": 25187.15
+     },
+     {
+      "t": "2026-12-28T15:33:00Z",
+      "v": 25001.69
+     },
+     {
+      "t": "2026-12-28T17:05:00Z",
+      "v": 25016.73
      }
     ],
     "unit": ""
@@ -3205,6 +3218,10 @@
      {
       "t": "2026-12-24T18:00:00Z",
       "v": 7430.93
+     },
+     {
+      "t": "2026-12-28T15:33:00Z",
+      "v": 7402.5
      }
     ],
     "unit": ""
@@ -3368,9 +3385,108 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-28T12:10:29Z"
+  "updatedAt": "2026-12-28T17:10:29Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "bajista",
+   "source": "CNBC / Estrategias de Inversión",
+   "summary": "El Brent de referencia ronda los 90,5 $ tras superar los 91,9 $ en la sesión, y al cierre europeo otra cotización lo sitúa en 87,32 $ (−1 %). Teherán no ha respondido formalmente a la propuesta del vicepresidente Vance.",
+   "title": "El petróleo se enfría tras proponer EE. UU. un diálogo directo con Irán",
+   "url": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html",
+   "id": "n20261228-brent-vance-iran"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "bajista",
+   "source": "Nasdaq / Journalarta",
+   "summary": "El Nasdaq marca 25.016,73 puntos a las 18:05 (hora de Madrid). A las 16:33 el S&P 500 cedía un 0,38 %, hasta 7.402,50, y el Dow un 0,13 %, hasta 50.473,21.",
+   "title": "Wall Street cae por el ataque a Cuba y la ley de chips, con el Nasdaq un 0,68 % abajo",
+   "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/",
+   "id": "n20261228-wall-street-cae-cuba-chips"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "bajista",
+   "source": "Benzinga",
+   "summary": "La empresa habla de una cantidad pequeña, sin precisarla, y asegura que el dinero de los clientes está a salvo. Los rastreadores de blockchain apuntan a retiradas de más de 86 millones de dólares; la acción baja este lunes.",
+   "title": "Coinbase confirma el robo de fondos corporativos en un ataque el día de Navidad",
+   "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64442211/coinbase-calls-christmas-day-hack-small-as-blockchain-trackers-flag-more-than-86-million-in-withdrawals",
+   "id": "n20261228-coinbase-robo-fondos"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "neutral",
+   "source": "Helious",
+   "summary": "La demanda fue de 2,47 veces los 69.000 millones ofrecidos, frente a una media de 2,63. Son datos de una sola fuente, sin contrastar con el Tesoro; a las 19:00 (hora de Madrid) se subasta deuda a 5 años.",
+   "title": "El Tesoro de EE. UU. coloca deuda a 2 años al 4,864 %, por encima del 4,70 % de noviembre",
+   "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line",
+   "id": "n20261228-subasta-2-anos-4864"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "alcista",
+   "source": "Finanzen.at",
+   "summary": "Las bolsas europeas aguantan pese a la caída de Wall Street. El DAX alemán sube en torno a un 0,6 % y el CAC 40 francés un 0,2 %, según Estrategias de Inversión; Londres no abrió.",
+   "title": "El Euro Stoxx 50 cierra con un alza del 0,44 %, en 6.284,83 puntos",
+   "url": "https://www.finanzen.at/nachrichten/aktien/freundlicher-handel-in-europa-euro-stoxx-50-zum-ende-des-montagshandels-freundlich-1036854660",
+   "id": "n20261228-eurostoxx-cierre-6284"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T17:10:29Z",
+   "sentiment": "mixto",
+   "source": "CNBC",
+   "summary": "Critical Metals sube casi un 11 % y USA Rare Earth un 9 % ante la entrada en vigor de la ley de chips. Nvidia y otras empresas ligadas a la IA cotizan a la baja.",
+   "title": "Las tierras raras se disparan en Wall Street y CoreWeave cae en torno a un 5 %",
+   "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+   "id": "n20261228-tierras-raras-coreweave"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T16:35:00Z",
+   "sentiment": "neutral",
+   "source": "Estrategias de Inversión",
+   "summary": "Gana un 0,03 % y acumula un 12,88 % en el año. Repsol lidera las alzas (en torno a +1,5 %) y Acerinox cae un 1,26 %.",
+   "title": "El Ibex 35 cierra casi plano, en 19.537,60 puntos, y suma siete subidas seguidas",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/sin-cambios-en-el-ibex-35-que-salva-su-racha-y-n-981991",
+   "id": "n20261228-ibex-cierre-19537"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-28T15:06:00Z",
+   "sentiment": "bajista",
+   "source": "Kitco",
+   "summary": "El oro cotiza cerca de 3.591 $ por onza a las 16:06 (hora de Madrid), un 1,25 % menos, y la plata en torno a 41,74 $ (−2,07 %). Pesa la expectativa de otra subida de tipos de la Fed.",
+   "title": "El oro llega a perder los 3.590 $ y la plata cae más de un 2 % por la fuerza del dólar",
+   "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following",
+   "id": "n20261228-oro-pierde-3590"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-28T13:30:00Z",
+   "sentiment": "bajista",
+   "source": "Stock Analysis",
+   "summary": "Supera los 149.700 millones de octubre y los 145.000-147.000 millones previstos. Las importaciones suben a 373.600 millones, impulsadas por los bienes de equipo, y las exportaciones bajan a 210.900 millones.",
+   "title": "El déficit comercial de bienes de EE. UU. marca un récord de 162.700 millones de dólares en noviembre",
+   "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
+   "id": "n20261228-deficit-bienes-record"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -4921,105 +5037,6 @@
    "title": "El Euro Stoxx 50 sube un 0,43 % a mediodía, hasta 6.077 puntos",
    "url": "https://www.finanzen.at/nachrichten/aktien/euro-stoxx-50-aktuell-anleger-lassen-euro-stoxx-50-am-mittag-steigen-1036847208",
    "id": "n20261218-eurostoxx-mediodia-6077"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T10:00:00Z",
-   "sentiment": "mixto",
-   "source": "DiarioBitcoin / Bolsamanía",
-   "summary": "El bitcoin pierde los 45.000 $ recuperados el jueves con señales mixtas; el oro sigue por encima del soporte de 3.650 $ y el Brent ronda los 89 $.",
-   "title": "El bitcoin cae a la zona de 44.500-44.700 $ y el oro se mantiene cerca de 3.690 $",
-   "url": "https://diariobitcoin.com/analisis/btc-el-18-de-diciembre-de-2026-senales-mixtas-mantienen-al-mercado-en-alerta",
-   "id": "n20261218-bitcoin-44700-oro-3690"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T09:00:00Z",
-   "sentiment": "alcista",
-   "source": "Bolsamanía",
-   "summary": "La moneda única avanza frente al cierre de 1,0672 del jueves, mientras el BCE (2,75 %) y el Banco de Japón endurecen su política monetaria.",
-   "title": "El euro sube a 1,0738 dólares tras la subida de tipos del BCE",
-   "url": "https://www.bolsamania.com/noticias/cronica-ibex/18-diciembre-2026-cuadruple-hora-bruja-rebote-gato-muerto--24479432.html",
-   "id": "n20261218-euro-sube-1073"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T08:05:00Z",
-   "sentiment": "bajista",
-   "source": "El Español / Estrategias de Inversión",
-   "summary": "El selectivo cede tras recuperar el jueves los 18.800 puntos, lastrado por ArcelorMittal, mientras Indra destaca al alza; el vencimiento de derivados puede aumentar la volatilidad.",
-   "title": "El Ibex 35 abre con una caída del 0,17 % hasta 18.806 puntos en la última hora bruja del año",
-   "url": "https://www.elespanol.com/invertia/mercados/20261218/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744499354_10.html",
-   "id": "n20261218-ibex-abre-18806-hora-bruja"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T07:00:00Z",
-   "sentiment": "alcista",
-   "source": "FXStreet / Reuters",
-   "summary": "Los analistas esperaban un retroceso de entre el 0,2 % y el 0,3 %; en tasa anual crecen un 2,7 %. El Black Friday infló el dato y en tres meses el avance es solo del 0,1 %.",
-   "title": "Las ventas minoristas británicas suben un 0,3 % en noviembre, frente a la caída prevista",
-   "url": "https://www.fxstreet.com/news/united-kingdom-retail-sales-surprisingly-rises-03-mom-in-november-202612180702",
-   "id": "n20261218-ventas-minoristas-reino-unido-03"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T06:30:00Z",
-   "sentiment": "alcista",
-   "source": "CNBC / Economy Middle East",
-   "summary": "El índice japonés cierra en 60.482 puntos siguiendo el rebote de Wall Street, aunque la caída de Micron enfría el impulso de los chips en Asia; el Kospi también avanza.",
-   "title": "El Nikkei sube un 1,2 % y recupera los 60.000 puntos tras la subida del Banco de Japón",
-   "url": "https://economymiddleeast.com/news/stock-market-today-japans-nikkei-south-koreas-kospi-rise-as-micron-earnings-temper-tech-rally-yen-steadies-after-boj-hike/",
-   "id": "n20261218-nikkei-recupera-60000"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-18T06:00:00Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "Pese a batir previsiones y prever unos ingresos de unos 68.000 millones para el próximo trimestre, la acción se hunde por dudas sobre el ciclo de la memoria. Los futuros del Nasdaq 100 caen un 0,86 % y los del S&P 500 un 0,42 % en el día del último vencimiento trimestral de derivados del año.",
-   "title": "Micron cae más de un 7 % tras sus resultados y arrastra a los futuros del Nasdaq",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "id": "n20261218-micron-cae-futuros-nasdaq"
-  },
-  {
-   "category": "bancos",
-   "importance": "alta",
-   "publishedAt": "2026-12-18T03:30:00Z",
-   "sentiment": "neutral",
-   "source": "Infobae / Reuters",
-   "summary": "La subida de 25 pb, aprobada por 7 votos a 2 y efectiva el 21 de diciembre, es la tercera en menos de un año; el banco promete más alzas si la economía y los precios lo justifican. El yen apenas reacciona y sigue en torno a 161 por dólar.",
-   "title": "El Banco de Japón sube los tipos al 1,5 %, su nivel más alto desde 1995",
-   "url": "https://www.infobae.com/america/mundo/2026/12/18/el-banco-de-japon-subio-las-tasas-de-interes-al-15-por-el-avance-de-la-inflacion-y-la-caida-del-yen/",
-   "id": "n20261218-boj-sube-tipos-15"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T21:40:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "El Nasdaq termina en 24.420,18 puntos y el Dow Jones en 48.973,79 (+2,21 %, más de 1.000 puntos); es la mayor subida del S&P 500 desde el 23 de noviembre. Nvidia cierra con un alza del 11,75 % y AMD del 11,6 %.",
-   "title": "Cierre oficial: el S&P 500 sube un 3,19 % hasta 7.196,60 y el Nasdaq un 4,14 %",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
-   "id": "n20261218-wall-street-cierre-oficial-sp500-319"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-17T21:30:00Z",
-   "sentiment": "bajista",
-   "source": "Pomegra / CNBC",
-   "summary": "La compañía facturó 11.020 millones de dólares en su segundo trimestre fiscal, por debajo de los 11.100 millones esperados, y ganó 0,37 $ por acción frente a 0,38 $ previstos. Mantiene su previsión anual y la acción cede en torno a un 2 % fuera de hora.",
-   "title": "Nike decepciona: sus ingresos caen un 11 % y las ventas en China se hunden un 29 %",
-   "url": "https://pomegra.io/news/nike-q2-2027-revenue-falls-11-as-china-sales-plunge-29",
-   "id": "n20261218-nike-ingresos-caen-11-china"
   }
  ]
 }
