@@ -2,67 +2,67 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,37 %",
+    "change": "−0,24 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "25.093,78"
+    "value": "≈ 25.030"
+   },
+   {
+    "change": "−0,31 %",
+    "dir": "down",
+    "key": "sp500",
+    "name": "S&P 500",
+    "value": "≈ 7.396"
    },
    {
     "change": "−0,16 %",
     "dir": "down",
-    "key": "sp500",
-    "name": "S&P 500",
-    "value": "7.418,97"
-   },
-   {
-    "change": "−0,11 %",
-    "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.481,92"
+    "value": "≈ 50.401"
    },
    {
-    "change": "+0,03 %",
+    "change": "+0,07 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.540"
+    "value": "19.551,80"
    },
    {
-    "change": "+0,11 %",
+    "change": "+0,10 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.297,39"
+    "value": "6.296,88"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.595 $"
+    "value": "3.589 $"
    },
    {
-    "change": "+1,21 %",
-    "dir": "up",
+    "change": "−0,26 %",
+    "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "91,24 $"
+    "value": "89,92 $"
    },
    {
-    "change": "+1,2 %",
-    "dir": "up",
+    "change": "−0,05 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "49.189 $"
+    "value": "48.206 $"
    },
    {
-    "change": "−0,1 %",
-    "dir": "down",
+    "change": "+0,03 %",
+    "dir": "up",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0660"
+    "value": "1,0672"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,50 %"
    }
   ],
-  "updatedAt": "2026-12-29T12:10:29Z"
+  "updatedAt": "2026-12-29T17:11:22Z"
  },
  "rates": {
   "items": [
@@ -116,22 +116,14 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "Dato del 28 dic. (EFE): sube 0,011 puntos desde el 3,369 % del 24 de diciembre. La media provisional de diciembre queda en el 3,331 %, máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
-    "value": "3,380 %"
+    "note": "Dato provisional del 29 dic.: baja 0,007 puntos desde el 3,380 % del día 28, según Euribordiario. La media provisional de diciembre queda en el 3,333 %, máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
+    "value": "≈ 3,373 %"
    }
   ],
-  "updatedAt": "2026-12-29T12:10:29Z"
+  "updatedAt": "2026-12-29T17:11:22Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-29",
-    "importance": "normal",
-    "note": "Previsión: +2,4 % interanual, frente al +2,6 % anterior.",
-    "region": "EE. UU.",
-    "time": "15:00",
-    "title": "Precios de la vivienda S&P Case-Shiller (octubre)"
-   },
    {
     "date": "2026-12-29",
     "importance": "normal",
@@ -332,7 +324,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-29T08:12:10Z"
+  "updatedAt": "2026-12-29T17:11:22Z"
  },
  "history": {
   "series": {
@@ -686,6 +678,10 @@
      {
       "t": "2026-12-29T12:10:29Z",
       "v": 91.24
+     },
+     {
+      "t": "2026-12-29T17:11:22Z",
+      "v": 89.92
      }
     ],
     "unit": "$"
@@ -1148,6 +1144,10 @@
      {
       "t": "2026-12-29T08:12:10Z",
       "v": 49189
+     },
+     {
+      "t": "2026-12-29T13:30:00Z",
+      "v": 48206
      }
     ],
     "unit": "$"
@@ -1490,6 +1490,10 @@
      {
       "t": "2026-12-28T21:00:00Z",
       "v": 50481.92
+     },
+     {
+      "t": "2026-12-29T16:03:00Z",
+      "v": 50401
      }
     ],
     "unit": ""
@@ -1736,6 +1740,10 @@
      {
       "t": "2026-12-29T12:10:29Z",
       "v": 1.066
+     },
+     {
+      "t": "2026-12-29T15:10:00Z",
+      "v": 1.0672
      }
     ],
     "unit": ""
@@ -2194,6 +2202,10 @@
      {
       "t": "2026-12-29T11:00:00Z",
       "v": 3595
+     },
+     {
+      "t": "2026-12-29T14:15:00Z",
+      "v": 3589
      }
     ],
     "unit": "$"
@@ -2640,6 +2652,10 @@
      {
       "t": "2026-12-29T11:00:00Z",
       "v": 19540
+     },
+     {
+      "t": "2026-12-29T16:35:00Z",
+      "v": 19551.8
      }
     ],
     "unit": ""
@@ -2953,7 +2969,11 @@
      },
      {
       "t": "2026-12-28T21:00:00Z",
-      "v": 25093.78
+      "v": 25090.63
+     },
+     {
+      "t": "2026-12-29T16:03:00Z",
+      "v": 25030
      }
     ],
     "unit": ""
@@ -3288,6 +3308,10 @@
      {
       "t": "2026-12-28T21:00:00Z",
       "v": 7418.97
+     },
+     {
+      "t": "2026-12-29T16:03:00Z",
+      "v": 7396
      }
     ],
     "unit": ""
@@ -3455,9 +3479,97 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-29T12:10:29Z"
+  "updatedAt": "2026-12-29T17:11:22Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T17:11:22Z",
+   "sentiment": "neutral",
+   "source": "dpa-AFX (vía Finanzen.net)",
+   "summary": "El DAX alemán sube un 0,15 %, hasta 26.493,64 puntos, y el SMI suizo baja un 0,40 %. La sesión tuvo muy poco volumen.",
+   "title": "El Euro Stoxx 50 cierra con un alza del 0,10 %, en 6.296,88 puntos",
+   "url": "https://www.finanzen.net/nachricht/aktien/aktien-europa-schluss-jahresendrally-stockt-in-duennem-handel-16136942",
+   "id": "n20261229-eurostoxx-cierre-6296"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T17:11:22Z",
+   "sentiment": "bajista",
+   "source": "Profile News",
+   "summary": "Cotiza en torno a 89,92 $ y el West Texas en 79,81 $. El lunes cerraron en 90,15 $ y 79,89 $.",
+   "title": "El Brent pierde los 90 $ tras subir más de un 1 % por la mañana",
+   "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/",
+   "id": "n20261229-brent-pierde-90"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T17:11:22Z",
+   "sentiment": "bajista",
+   "source": "AP (vía BNN Bloomberg)",
+   "summary": "Norwegian cede un 2 %, American Airlines un 0,8 % y Carnival un 0,6 % tras el ataque a Cuba. Micron baja un 2,1 % y Astera Labs un 3,6 %.",
+   "title": "Cruceros, aerolíneas y chips caen en la apertura de Wall Street",
+   "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/",
+   "id": "n20261229-viajes-chips-eeuu"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-29T16:35:00Z",
+   "sentiment": "neutral",
+   "source": "Estrategias de Inversión",
+   "summary": "Gana un 0,07 % en una sesión de movimientos mínimos. Grifols y Solaria (+1,60 %) lideran las alzas y Puig cede un 1,01 %.",
+   "title": "El Ibex 35 cierra en 19.551,80 puntos y suma ocho subidas seguidas",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/un-ibex-35-suma-su-octava-jornada-consecutiva-n-982225",
+   "id": "n20261229-ibex-cierre-19551"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-29T16:03:00Z",
+   "sentiment": "bajista",
+   "source": "StockTitan",
+   "summary": "A las 17:03 (hora de Madrid) el Nasdaq cedía un 0,24 % y el Dow un 0,16 %. Pesan los chips y Alphabet, que bajaba un 1,67 %.",
+   "title": "Wall Street cae ligeramente, con el S&P 500 un 0,31 % abajo",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+   "id": "n20261229-wall-street-media-manana"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T14:15:00Z",
+   "sentiment": "bajista",
+   "source": "Fortune / Reuters",
+   "summary": "Es el precio a las 15:15 (hora de Madrid). Según Reuters, cae en torno a un 36 % desde el récord de enero, de 5.594,82 $. La plata ronda los 42 $.",
+   "title": "El oro baja a 3.589 $ y va camino de su peor año desde 2013",
+   "url": "https://fortune.com/article/current-price-of-gold-12-29-2026",
+   "id": "n20261229-oro-3589"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T14:00:00Z",
+   "sentiment": "neutral",
+   "source": "Advisor Perspectives",
+   "summary": "Es el dato de 20 ciudades del índice Case-Shiller, frente al 2,6 % de septiembre. El índice nacional se frena al 1,9 % desde el 2,1 % y encadena 17 meses de caída descontada la inflación.",
+   "title": "El precio de la vivienda en EE. UU. sube un 2,4 % en octubre, según lo previsto",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/29/case-shiller-home-price-index-october-2026",
+   "id": "n20261229-case-shiller-octubre"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T13:30:00Z",
+   "sentiment": "bajista",
+   "source": "Fortune",
+   "summary": "Marcaba 48.206 $ a las 14:30 (hora de Madrid), casi igual que un día antes. Por la mañana había superado los 49.000 $.",
+   "title": "El bitcoin vuelve a caer y ronda los 48.200 $",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+   "id": "n20261229-bitcoin-48206"
+  },
   {
    "category": "empresas",
    "importance": "normal",
@@ -5019,94 +5131,6 @@
    "title": "Las bolsas asiáticas caen por el veto a los chips: Corea y Taiwán ceden en torno a un 2 %",
    "url": "https://finance.yahoo.com/markets/stocks/articles/asian-shares-weaken-us-chip-061014542.html",
    "id": "n20261222-asia-cae-chips-kospi"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T05:45:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía MarketScreener)",
-   "summary": "El metal cotiza después en 3.603,55 $ por onza, presionado por las apuestas de nuevas subidas de la Fed y a la espera del PCE del miércoles.",
-   "title": "El oro toca 3.593,89 $, su nivel más bajo desde el 2 de diciembre",
-   "url": "https://www.marketscreener.com/news/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh-ce7850d3dc8cff21",
-   "id": "n20261222-oro-3594-minimo-tres-semanas"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-21T21:55:59Z",
-   "sentiment": "bajista",
-   "source": "Yahoo News",
-   "summary": "El paquete da al Congreso poder sobre las exportaciones de chips avanzados, obliga a rastrearlos y presiona a los países aliados para limitar la venta de equipos a China. La Casa Blanca no ha aclarado si Trump la firmará.",
-   "title": "La Cámara de EE. UU. aprueba por 331-0 los controles a los chips de IA y envía la ley a Trump",
-   "url": "https://www.yahoo.com/news/politics/articles/us-house-votes-tighten-ai-215559680.html",
-   "id": "n20261221-camara-aprueba-chips-331-0"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T21:11:58Z",
-   "sentiment": "bajista",
-   "source": "Invezz / FinanceFeeds",
-   "summary": "Strategy invirtió 68,3 millones de dólares entre el 14 y el 20 de diciembre, mientras los ETF de bitcoin al contado en EE. UU. registraron salidas netas de 902,4 millones en la semana hasta el día 18.",
-   "title": "El bitcoin baja un 3 % hasta unos 45.100 $ pese a la compra de 1.500 BTC de Strategy",
-   "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/",
-   "id": "n20261221-bitcoin-45100-strategy-1500"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T21:11:58Z",
-   "sentiment": "bajista",
-   "source": "Kitco",
-   "summary": "La perspectiva de más subidas de la Fed pesa sobre el metal, que pierde más de un 15 % en 2026 y va camino de su peor año desde 2013.",
-   "title": "El oro cae un 0,6 % hasta 3.635 $ con el bono a 10 años por encima del 5 %",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-21/gold-falls-hawkish-fed-rate-outlook-ahead-us-inflation-data",
-   "id": "n20261221-oro-3635-bono-10-anos-5"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T21:11:58Z",
-   "sentiment": "bajista",
-   "source": "The Rio Times",
-   "summary": "El crudo borra la subida inicial, que siguió a los ataques a dos buques en el estrecho de Ormuz; es un precio tomado durante la sesión, no el cierre oficial.",
-   "title": "El Brent se gira a la baja y pierde los 90 $: cae un 1,6 % hasta 88,62 $",
-   "url": "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-21-2026/",
-   "id": "n20261221-brent-8862-pierde-90"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-21T21:00:00Z",
-   "sentiment": "alcista",
-   "source": "CEO Economy",
-   "summary": "El Dow Jones avanza un 0,45 % hasta 49.799,83 puntos y el Nasdaq un 0,52 % hasta 25.017,28 al cierre definitivo, en el arranque de una semana corta por Navidad y a la espera del PCE del miércoles.",
-   "title": "Wall Street suma su cuarta subida seguida: el S&P 500 gana un 0,66 % hasta 7.349 puntos",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
-   "id": "n20261221-wall-street-cierre-cuarta-alza"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T17:00:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión / CNBC",
-   "summary": "Alphabet sube cerca de un 4,7 % tras lanzar su modelo Gemini Helium y ampliar un contrato de nube con el Ejército de EE. UU.; el Dow ronda los 49.870 puntos y el Nasdaq los 25.020. Anthropic cae con fuerza en su estreno en el Nasdaq 100.",
-   "title": "Wall Street sube a media sesión: el S&P 500 gana un 0,7 % impulsado por Alphabet",
-   "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "id": "n20261221-wall-street-alphabet-gemini-helium"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T16:40:00Z",
-   "sentiment": "alcista",
-   "source": "EFE (vía Infobae)",
-   "summary": "La banca y el tono positivo de Wall Street impulsan al selectivo, que recupera un nivel perdido hace once días; Logista se hunde un 9,21 % y Enagás un 7 % al cierre.",
-   "title": "El Ibex 35 cierra con una subida del 0,71 % y recupera los 19.100 puntos (19.138,5)",
-   "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-bolsa-sube-el-071-y-recupera-los-19100-puntos-por-la-banca-y-wall-street/",
-   "id": "n20261221-ibex-cierre-19138-banca"
   }
  ]
 }
