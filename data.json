@@ -27,28 +27,28 @@
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.537,60"
+    "value": "19.540"
    },
    {
-    "change": "+0,53 %",
+    "change": "+0,11 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.290,64"
+    "value": "6.297,39"
    },
    {
-    "change": "+0,45 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.610 $"
+    "value": "3.595 $"
    },
    {
-    "change": "+1,2 %",
+    "change": "+1,21 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "91,21 $"
+    "value": "91,24 $"
    },
    {
     "change": "+1,2 %",
@@ -58,41 +58,41 @@
     "value": "49.189 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,1 %",
+    "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0675"
+    "value": "1,0660"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,45"
+    "value": "≈ 106,50"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,43 %"
+    "value": "5,50 %"
    }
   ],
-  "updatedAt": "2026-12-29T08:12:10Z"
+  "updatedAt": "2026-12-29T12:10:29Z"
  },
  "rates": {
   "items": [
    {
     "name": "Fed · tipo de los fondos federales",
-    "note": "La Fed sube 25 pb el 9 dic. por unanimidad (12-0), su segunda subida de 2026, pese a la presión de Trump para recortar. El diagrama de puntos prevé al menos otros 50 pb en 2027 y 8 de 18 miembros ven una tercera subida (Reuters). Warsh dice que la decisión retira «una segunda dosis de acomodación», es independiente de la Casa Blanca y no da orientación futura. Próxima reunión: 26-27 de enero de 2027. Tras la reunión, la CME FedWatch da en torno a un 67 % de probabilidad a otra subida en enero y más del 50 % para abril.",
+    "note": "La Fed sube 25 pb el 9 dic. por unanimidad (12-0), su segunda subida de 2026, pese a la presión de Trump para recortar. El diagrama de puntos prevé al menos otros 50 pb en 2027 y 8 de 18 miembros ven una tercera subida (Reuters). Warsh dice que la decisión retira «una segunda dosis de acomodación», es independiente de la Casa Blanca y no da orientación futura. Próxima reunión: 26-27 de enero de 2027. Las actas de diciembre se publican el 30 dic. a las 20:00 (hora de Madrid).",
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 85,
+    "meter": 83,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, y un 15 % a que no haya cambios (CME FedWatch, según Seoul Economic Daily, 28 dic.). Hace un mes era del 65,5 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 85 %"
+    "note": "El mercado da un 83 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según la prensa del 29 dic.); el día 28 era del 85 %. Hace un mes era del 65,5 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 83 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -116,11 +116,11 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "Dato del 28 dic. (Merca2 e iAhorro): sube 0,011 puntos desde el 3,369 % del 24 de diciembre. La media provisional de diciembre queda en el 3,331 %, frente al 3,314 % de noviembre.",
+    "note": "Dato del 28 dic. (EFE): sube 0,011 puntos desde el 3,369 % del 24 de diciembre. La media provisional de diciembre queda en el 3,331 %, máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
     "value": "3,380 %"
    }
   ],
-  "updatedAt": "2026-12-29T08:12:10Z"
+  "updatedAt": "2026-12-29T12:10:29Z"
  },
  "agenda": {
   "items": [
@@ -682,6 +682,10 @@
      {
       "t": "2026-12-29T08:12:10Z",
       "v": 91.21
+     },
+     {
+      "t": "2026-12-29T12:10:29Z",
+      "v": 91.24
      }
     ],
     "unit": "$"
@@ -1728,6 +1732,10 @@
      {
       "t": "2026-12-29T08:12:10Z",
       "v": 1.0675
+     },
+     {
+      "t": "2026-12-29T12:10:29Z",
+      "v": 1.066
      }
     ],
     "unit": ""
@@ -2182,6 +2190,10 @@
      {
       "t": "2026-12-29T08:12:10Z",
       "v": 3609.56
+     },
+     {
+      "t": "2026-12-29T11:00:00Z",
+      "v": 3595
      }
     ],
     "unit": "$"
@@ -2624,6 +2636,10 @@
      {
       "t": "2026-12-28T16:35:00Z",
       "v": 19537.6
+     },
+     {
+      "t": "2026-12-29T11:00:00Z",
+      "v": 19540
      }
     ],
     "unit": ""
@@ -3430,14 +3446,117 @@
      {
       "t": "2026-12-28T12:10:29Z",
       "v": 5.43
+     },
+     {
+      "t": "2026-12-29T12:10:29Z",
+      "v": 5.5
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-29T08:12:10Z"
+  "updatedAt": "2026-12-29T12:10:29Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "neutral",
+   "source": "Demócrata",
+   "summary": "Ha invertido unos 13,19 millones de euros, en torno al 0,08 % de su capital. Las acciones se destinarán a la retribución de empleados, directivos y consejeros.",
+   "title": "Cellnex termina antes de plazo la recompra de 500.000 acciones propias",
+   "url": "https://www.democrata.es/economia/cellnex-cierra-antes-de-plazo-la-recompra-de-500-000-acciones-por-13-19-millones/",
+   "id": "n20261229-cellnex-recompra"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Ambos suben unos 6 puntos básicos, a la espera de la subasta de 44.000 millones a 7 años de hoy y de las actas de la Fed del miércoles. Las subastas a 2 y 5 años del lunes salieron con tipos más altos de lo esperado.",
+   "title": "El bono de EE. UU. a 30 años sube al 5,5 % y el de 10 años roza el 5,1 %",
+   "url": "https://cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "id": "n20261229-bono-30-anos-550"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Los del S&P 500 bajaban un 0,12 % y los del Nasdaq 100 en torno a un 0,24 % a primera hora. El mercado espera las actas de la Fed del miércoles.",
+   "title": "Los futuros de Wall Street ceden ligeramente antes de la apertura del martes",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "id": "n20261229-futuros-eeuu-leves-caidas"
+  },
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "EFE (vía Infobae)",
+   "summary": "La media provisional supera en más de un punto el 2,267 % de diciembre de 2025, lo que encarecerá las hipotecas variables con revisión anual.",
+   "title": "El euríbor cerrará diciembre en torno al 3,33 %, máximo desde julio de 2024",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-euribor-cierra-diciembre-en-el-333-provisional-maximo-desde-julio-de-2024/",
+   "id": "n20261229-euribor-maximo-julio-2024"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "neutral",
+   "source": "Ariva",
+   "summary": "El índice marca 6.297,39 puntos al mediodía, con poco volumen. Farmacéuticas y alimentación suben ligeramente y el SMI suizo retrocede.",
+   "title": "El rally de fin de año se frena en Europa: el Euro Stoxx 50 sube un 0,11 %",
+   "url": "https://www.ariva.de/news/aktien-europa-jahresendrally-stockt-in-duennem-handel-12253494",
+   "id": "n20261229-eurostoxx-mediodia-6297"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "bajista",
+   "source": "Global Eye 24",
+   "summary": "Cede un 0,1 % mientras sube la rentabilidad de la deuda de EE. UU. El índice dólar ronda los 106,50 puntos, según FinScans.",
+   "title": "El euro cae a 1,066 $, su nivel más bajo desde marzo de 2025",
+   "url": "https://globaleye24.com/news/treasury-yields-climb-as-euro-hits-lowest-since-march-2025-7478",
+   "id": "n20261229-euro-minimo-marzo-2025"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T12:10:29Z",
+   "sentiment": "neutral",
+   "source": "Benzinga",
+   "summary": "Las empresas esperan cerrar la operación en el primer semestre de 2027, pendiente de los permisos de los reguladores.",
+   "title": "Marex compra Laser Digital, el negocio de criptoactivos de Nomura",
+   "url": "https://benzinga.com/m-a/26/12/64444722/marex-strikes-deal-for-nomuras-crypto-business-laser-digital",
+   "id": "n20261229-marex-laser-digital"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T11:09:12Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "A primera hora rondaba los 3.610 $. La subida de la rentabilidad de la deuda de EE. UU. juega en contra del metal, que no paga intereses.",
+   "title": "El oro pierde el rebote de la mañana y baja a 3.595 $ por onza",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-29-110912368.html",
+   "id": "n20261229-oro-3595"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T11:00:00Z",
+   "sentiment": "neutral",
+   "source": "Infobae",
+   "summary": "Sube un 0,03 % a las 12:00 (hora de Madrid). Solaria (+0,87 %), Indra (+0,81 %) y Repsol (+0,78 %) lideran las alzas y Puig (−0,91 %) es el valor que más cae.",
+   "title": "El Ibex 35 se mantiene plano a media sesión, en 19.540 puntos",
+   "url": "https://www.infobae.com/america/agencias/2026/12/29/el-ibex-35-se-mantiene-plano-en-la-media-sesion-en-los-19500-puntos-con-el-crudo-en-mas-de-90-dolares/",
+   "id": "n20261229-ibex-media-sesion-19540"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -4988,105 +5107,6 @@
    "title": "El Ibex 35 cierra con una subida del 0,71 % y recupera los 19.100 puntos (19.138,5)",
    "url": "https://www.infobae.com/espana/agencias/2026/12/21/la-bolsa-sube-el-071-y-recupera-los-19100-puntos-por-la-banca-y-wall-street/",
    "id": "n20261221-ibex-cierre-19138-banca"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T16:35:00Z",
-   "sentiment": "alcista",
-   "source": "The Edge",
-   "summary": "El índice alemán termina en 25.786,97 puntos y el Euro Stoxx 50 sube un 0,65 %; el FTSE MIB italiano gana un 1,13 %.",
-   "title": "El DAX lidera las alzas en Europa con un 1,26 % y el Euro Stoxx 50 cierra en 6.160 puntos",
-   "url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/",
-   "id": "n20261221-dax-cierre-25787-eurostoxx"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T16:30:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "El rendimiento a largo plazo repunta en la sesión, con el bono a 5 años en el 4,84 % y el de 10 años cerca del 5 %, a la espera del deflactor PCE del miércoles.",
-   "title": "La rentabilidad del bono estadounidense a 30 años sube al 5,40 %",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
-   "id": "n20261221-bono-30-anos-540"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T16:00:00Z",
-   "sentiment": "bajista",
-   "source": "Investing.com / Infobae",
-   "summary": "Tras la aprobación unánime del Senado, la Cámara vota un paquete de tres leyes (entre ellas la CHIP Security Act y la AI Overwatch Act) tras el caso de chips de Nvidia llegados a China; los fabricantes de equipos para chips bajan cerca de un 3 %.",
-   "title": "La Cámara de EE. UU. vota hoy los controles a la exportación de chips de IA; caen Lam Research y KLA",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/21/la-camara-de-representantes-de-eeuu-busca-aprobar-un-paquete-de-nuevas-restricciones-a-las-exportaciones-de-chips-avanzados-de-nvidia/",
-   "id": "n20261221-camara-vota-chips-equipos-caen"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T15:00:00Z",
-   "sentiment": "mixto",
-   "source": "FXStreet",
-   "summary": "El índice dólar retrocede desde el máximo de 21 meses que marcó la semana pasada en 106,65, aunque las expectativas de nuevas subidas de la Fed limitan la recuperación del euro.",
-   "title": "El euro sube un 0,5 % hasta 1,0717 dólares y se aleja de mínimos de 21 meses",
-   "url": "https://www.fxstreet.com/news/euro-edges-higher-but-hawkish-fed-outlook-clouds-recovery-us-pce-data-in-focus-202612211500",
-   "id": "n20261221-euro-10717-dolar-cede"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T15:00:00Z",
-   "sentiment": "alcista",
-   "source": "Bolsamanía / FXStreet",
-   "summary": "El dato preliminar de la Comisión Europea sube ocho décimas desde −16,9, cuando el consenso esperaba un retroceso a −17, aunque sigue muy por debajo de su media a largo plazo.",
-   "title": "La confianza del consumidor de la eurozona mejora a −16,1 en diciembre, mejor de lo esperado",
-   "url": "https://www.bolsamania.com/noticias/economia/confianza-consumidor-eurozona-mejora-diciembre-mas-esperado--24489569.html",
-   "id": "n20261221-confianza-consumidor-eurozona-161"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T12:10:23Z",
-   "sentiment": "mixto",
-   "source": "Bolsamanía",
-   "summary": "El crudo recorta parte del avance de primera hora tras ganar un 6 % la semana pasada, el euro baja hacia 1,068 dólares y el bitcoin se mantiene por encima de 45.000 $.",
-   "title": "El oro cede a 3.663 $ y el Brent modera a 90,12 $; el bitcoin ronda los 45.800 $",
-   "url": "https://www.bolsamania.com/noticias/mercados/wall-street-lunes-21-diciembre-2026-compras-lideradas-tecnologicas-restricciones-chips--24487809.html",
-   "id": "n20261221-oro-3663-brent-9012"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T11:30:00Z",
-   "sentiment": "alcista",
-   "source": "Bolsamanía",
-   "summary": "Las bolsas europeas prolongan el rebote del viernes en una sesión de bajo volumen previa a Navidad, con el mercado pendiente del PCE estadounidense del miércoles.",
-   "title": "El Euro Stoxx 50 sube un 0,67 % hasta 6.161 puntos",
-   "url": "https://www.bolsamania.com/",
-   "id": "n20261221-eurostoxx-sube-6161"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T11:00:00Z",
-   "sentiment": "alcista",
-   "source": "Forbes España",
-   "summary": "El selectivo sube un 0,62 % hasta 19.121 puntos en el arranque de una semana corta por Navidad y con poca liquidez; ArcelorMittal lidera las alzas con cerca de un 5 %, mientras Logista y Enagás se desploman.",
-   "title": "El Ibex 35 reconquista los 19.100 puntos a media sesión (+0,62 %)",
-   "url": "https://forbes.es/ultima-hora/1094052/el-ibex-35-reconquista-los-19-100-puntos-a-media-sesion-062-pese-a-caidas-de-logista-y-enagas/",
-   "id": "n20261221-ibex-media-sesion-19121"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-21T10:30:00Z",
-   "sentiment": "bajista",
-   "source": "Benzinga España",
-   "summary": "Enagás cae por la propuesta de la CNMC sobre la retribución del gas para 2027, que recorta ingresos por mejoras de productividad; Logista pierde parte de su prima especulativa por la incertidumbre sobre la compra de Imperial Brands por Altria y Japan Tobacco.",
-   "title": "Enagás y Logista se desploman más de un 7 % en el Ibex",
-   "url": "https://es.benzinga.com/news/spain/indices/ibex-35-sube-desplome-enagas-logista-211226",
-   "id": "n20261221-enagas-logista-desploman"
   }
  ]
 }
