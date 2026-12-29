@@ -30,46 +30,46 @@
     "value": "19.537,60"
    },
    {
-    "change": "+0,44 %",
+    "change": "+0,53 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.284,83"
+    "value": "6.290,64"
    },
    {
-    "change": "−1,1 %",
-    "dir": "down",
+    "change": "+0,45 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.601 $"
+    "value": "3.610 $"
    },
    {
-    "change": "−0,7 %",
-    "dir": "down",
+    "change": "+1,2 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "90,15 $"
+    "value": "91,21 $"
    },
    {
-    "change": "−3,41 %",
-    "dir": "down",
+    "change": "+1,2 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.277 $"
+    "value": "49.189 $"
    },
    {
-    "change": "−0,28 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0671"
+    "value": "1,0675"
    },
    {
-    "change": "+0,33 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,41"
+    "value": "106,45"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,43 %"
    }
   ],
-  "updatedAt": "2026-12-28T21:10:27Z"
+  "updatedAt": "2026-12-29T08:12:10Z"
  },
  "rates": {
   "items": [
@@ -116,21 +116,14 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "Dato del 24 dic. (euribor.com.es): sube 0,001 puntos desde el 3,368 % del día anterior. La media provisional de diciembre queda en el 3,328 %, frente al 3,314 % de noviembre.",
-    "value": "3,369 %"
+    "note": "Dato del 28 dic. (Merca2 e iAhorro): sube 0,011 puntos desde el 3,369 % del 24 de diciembre. La media provisional de diciembre queda en el 3,331 %, frente al 3,314 % de noviembre.",
+    "value": "3,380 %"
    }
   ],
-  "updatedAt": "2026-12-28T08:10:29Z"
+  "updatedAt": "2026-12-29T08:12:10Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-29",
-    "importance": "normal",
-    "note": "Pekín limitará la exportación de determinados robots avanzados y sus componentes.",
-    "region": "China",
-    "title": "Entran en vigor los controles a la exportación de robots avanzados"
-   },
    {
     "date": "2026-12-29",
     "importance": "normal",
@@ -148,9 +141,16 @@
     "title": "Subasta de notas del Tesoro a 7 años"
    },
    {
+    "date": "2026-12-29",
+    "importance": "normal",
+    "note": "Pekín limitará la exportación de determinados robots avanzados y sus componentes.",
+    "region": "China",
+    "title": "Entran en vigor los controles a la exportación de robots avanzados"
+   },
+   {
     "date": "2026-12-30",
     "importance": "alta",
-    "note": "Funcas prevé un 3,9 % interanual y BBVA Research un 4,0 %, el mismo nivel que en noviembre.",
+    "note": "Los calendarios de mercado apuntan a un 3,7 % interanual, frente al 4,0 % de noviembre. Funcas prevé un 3,9 % y BBVA Research un 4,0 %.",
     "region": "España",
     "time": "09:00",
     "title": "IPC adelantado de diciembre"
@@ -162,13 +162,6 @@
     "region": "España",
     "time": "09:00",
     "title": "Comercio minorista (noviembre)"
-   },
-   {
-    "date": "2026-12-30",
-    "importance": "normal",
-    "note": "Sesión reducida en Fráncfort antes de fin de año.",
-    "region": "Alemania",
-    "title": "Media sesión en la Bolsa de Fráncfort"
    },
    {
     "date": "2026-12-30",
@@ -187,18 +180,19 @@
     "title": "Actas de la reunión de la Fed del 9 de diciembre"
    },
    {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "importance": "normal",
-    "note": "Previsión: entre 49,3 y 49,5 según la fuente, frente al 49,4 de noviembre. También se publica el PMI no manufacturero.",
-    "region": "China",
-    "title": "PMI manufacturero oficial (diciembre)"
+    "note": "Sesión reducida en Fráncfort antes de fin de año.",
+    "region": "Alemania",
+    "title": "Media sesión en la Bolsa de Fráncfort"
    },
    {
     "date": "2026-12-31",
     "importance": "normal",
-    "note": "Los mercados de BME cierran a las 14:00.",
-    "region": "España",
-    "title": "Nochevieja: media sesión en la Bolsa española"
+    "note": "Previsión: entre 49,3 y 49,5 según la fuente, frente al 49,4 de noviembre. También se publica el PMI no manufacturero (previsión y anterior: 49,7).",
+    "region": "China",
+    "time": "02:30",
+    "title": "PMI manufacturero oficial (diciembre)"
    },
    {
     "date": "2026-12-31",
@@ -207,6 +201,13 @@
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Peticiones semanales de subsidio por desempleo"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Los mercados de BME cierran a las 14:00.",
+    "region": "España",
+    "title": "Nochevieja: media sesión en la Bolsa española"
    },
    {
     "date": "2027-01-01",
@@ -233,7 +234,7 @@
    {
     "date": "2027-01-05",
     "importance": "alta",
-    "note": "Fecha según calendarios secundarios; sin consenso disponible.",
+    "note": "Algún calendario lo sitúa el día 6; sin consenso disponible.",
     "region": "Alemania",
     "time": "14:00",
     "title": "IPC adelantado de diciembre"
@@ -249,17 +250,34 @@
    {
     "date": "2027-01-05",
     "importance": "normal",
-    "note": "Fecha según el calendario de la Oficina de Estadísticas Laborales; sin consenso disponible.",
+    "note": "Dato de noviembre; sin consenso disponible.",
     "region": "EE. UU.",
+    "time": "16:00",
     "title": "Vacantes de empleo JOLTS"
    },
    {
     "date": "2027-01-06",
     "importance": "alta",
-    "note": "Fecha según calendarios secundarios, pendiente de confirmar con Eurostat; sin consenso disponible.",
+    "note": "Primera estimación de Eurostat; sin consenso disponible.",
     "region": "Eurozona",
     "time": "11:00",
     "title": "IPC adelantado de diciembre"
+   },
+   {
+    "date": "2027-01-06",
+    "importance": "normal",
+    "note": "Anticipo del informe oficial de empleo del día 8; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "14:15",
+    "title": "Empleo privado ADP (diciembre)"
+   },
+   {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Algún calendario lo sitúa el día 5 o el 6; sin consenso disponible.",
+    "region": "EE. UU.",
+    "time": "16:00",
+    "title": "ISM de servicios (diciembre)"
    },
    {
     "date": "2027-01-08",
@@ -314,7 +332,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-28T21:10:27Z"
+  "updatedAt": "2026-12-29T08:12:10Z"
  },
  "history": {
   "series": {
@@ -660,6 +678,10 @@
      {
       "t": "2026-12-28T19:30:00Z",
       "v": 90.15
+     },
+     {
+      "t": "2026-12-29T08:12:10Z",
+      "v": 91.21
      }
     ],
     "unit": "$"
@@ -1118,6 +1140,10 @@
      {
       "t": "2026-12-28T17:10:29Z",
       "v": 48277
+     },
+     {
+      "t": "2026-12-29T08:12:10Z",
+      "v": 49189
      }
     ],
     "unit": "$"
@@ -1698,6 +1724,10 @@
      {
       "t": "2026-12-28T21:10:27Z",
       "v": 1.0671
+     },
+     {
+      "t": "2026-12-29T08:12:10Z",
+      "v": 1.0675
      }
     ],
     "unit": ""
@@ -2148,6 +2178,10 @@
      {
       "t": "2026-12-28T21:10:27Z",
       "v": 3601.24
+     },
+     {
+      "t": "2026-12-29T08:12:10Z",
+      "v": 3609.56
      }
     ],
     "unit": "$"
@@ -3401,9 +3435,97 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-28T21:10:27Z"
+  "updatedAt": "2026-12-29T08:12:10Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "Estrategias de Inversión",
+   "summary": "Subían un 0,24 % antes de abrir el mercado. El índice viene de siete sesiones seguidas sin pérdidas y cerró el lunes en 19.537,6 puntos.",
+   "title": "Los futuros del Ibex 35 apuntaban a una apertura al alza, en 19.556 puntos",
+   "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/29-12-2026",
+   "id": "n20261229-futuros-ibex-19556"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "Arab News",
+   "summary": "El West Texas ronda los 80,9 $. Irán descarta negociar con EE. UU. mientras sigan las sanciones y el bloqueo naval.",
+   "title": "El Brent sube un 1,2 %, hasta 91,21 $, tras el ataque a otros dos petroleros en Ormuz",
+   "url": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119",
+   "id": "n20261229-brent-9121-ormuz"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "Crypto Times",
+   "summary": "Cotiza en torno a 49.189 $, un 1,2 % más en 24 horas. Los ETF suman tres días seguidos de entradas, aunque en 2026 acumulan salidas netas de 7.450 millones.",
+   "title": "El bitcoin recupera los 49.000 $ y los ETF captan 147,8 millones de dólares el lunes",
+   "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+   "id": "n20261229-bitcoin-recupera-49000"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "mixto",
+   "source": "FX Broker Trust",
+   "summary": "Bajó a 255,7 millones de barriles la semana pasada, según el Departamento de Energía. La serie arranca en 1982.",
+   "title": "La reserva estratégica de petróleo de EE. UU. cae a su nivel más bajo desde que hay registros",
+   "url": "https://www.fxbrokertrust.com/insights/hormuz-attacks-support-oil-as-us-spr-hits-record-low",
+   "id": "n20261229-reserva-petroleo-minimo"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "Bloomberg (vía Swissinfo)",
+   "summary": "El MSCI Asia-Pacífico sube un 0,4 %, con Corea del Sur y Japón al frente. El dólar cede un 0,1 % y el bono de EE. UU. a 10 años se mantiene en el 5,02 %.",
+   "title": "La bolsa asiática rebota con las tecnológicas y deja atrás el ataque a Cuba",
+   "url": "https://www.swissinfo.ch/eng/asian-equities-advance-on-tech,-dollar-weakens:-markets-wrap/92608019",
+   "id": "n20261229-asia-suben-tecnologia"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "EconoTimes",
+   "summary": "Sube en torno a un 0,5 %. El yen sigue cerca de 162,7 por dólar, con el mercado atento a una posible intervención de Japón.",
+   "title": "El oro rebota y ronda los 3.610 $ por onza tras la caída del lunes",
+   "url": "https://econotimes.com/Asia-Roundup-Dollar-holds-gains-yen-on-intervention-watch-Asia-shares-rise-Gold-rises-Dec-29th-2026-1790370",
+   "id": "n20261229-oro-rebota-3610"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "alcista",
+   "source": "Finanzen.net",
+   "summary": "Antes de abrir, el DAX ganaba un 0,3 %, hasta 26.524 puntos, y el Euro Stoxx 50 un 0,4 %, hasta 6.313.",
+   "title": "El DAX y el Euro Stoxx 50 se encaminaban a una apertura con subidas moderadas",
+   "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-29-12-2026-16135970",
+   "id": "n20261229-europa-preapertura-dax"
+  },
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-29T08:12:10Z",
+   "sentiment": "bajista",
+   "source": "Merca2",
+   "summary": "El dato diario del lunes supera el 3,369 % del 24 de diciembre. La media de noviembre fue del 3,314 %.",
+   "title": "El euríbor sube al 3,380 % y la media provisional de diciembre queda en el 3,331 %",
+   "url": "https://www.merca2.es/2026/12/28/euribor-hoy-subida-hipotecas-2027-2592876/",
+   "id": "n20261229-euribor-3380"
+  },
   {
    "category": "empresas",
    "importance": "normal",
@@ -4965,94 +5087,6 @@
    "title": "Enagás y Logista se desploman más de un 7 % en el Ibex",
    "url": "https://es.benzinga.com/news/spain/indices/ibex-35-sube-desplome-enagas-logista-211226",
    "id": "n20261221-enagas-logista-desploman"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-21T10:00:00Z",
-   "sentiment": "mixto",
-   "source": "Investing.com",
-   "summary": "El paquete daría al Congreso control sobre las exportaciones de chips avanzados, exigiría seguimiento de los chips y limitaría la venta de equipos de fabricación a China por países aliados, lo que podría afectar a ASML; la Cámara lo examina hoy. Pese a ello, los futuros del Nasdaq y del S&P 500 suben.",
-   "title": "El Senado de EE. UU. aprueba por unanimidad endurecer la exportación de chips de IA a China",
-   "url": "https://es.investing.com/news/economy-news/el-senado-aprueba-controles-de-exportacion-de-chips-de-ia-openai-detiene-un-modelo-3971159",
-   "id": "n20261221-senado-controles-chips-ia"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T02:00:00Z",
-   "sentiment": "mixto",
-   "source": "Bloomberg (vía Swissinfo)",
-   "summary": "El crudo avanza con moderación en el arranque del lunes; el yen sigue débil, cerca de 161,8 por dólar, el día en que entra en vigor la subida de tipos del Banco de Japón al 1,50 %.",
-   "title": "El Brent sube un 0,6 % hasta 90,52 $ por los ataques al transporte marítimo en el Golfo",
-   "url": "https://www.swissinfo.ch/eng/asian-stocks-track-us-peers-higher,-oil-advances:-markets-wrap/92575480",
-   "id": "n20261221-brent-9052-golfo"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-21T02:00:00Z",
-   "sentiment": "alcista",
-   "source": "Bloomberg (vía Swissinfo)",
-   "summary": "Asia sigue el rebote de Wall Street del viernes: el Nikkei y el Topix suben en torno a un 1,5 % y el Kospi cerca de un 2 %, mientras el dólar cede frente a todas las divisas del G10.",
-   "title": "Las bolsas asiáticas arrancan la semana con subidas: el MSCI Asia-Pacífico gana un 1,6 %",
-   "url": "https://www.swissinfo.ch/eng/asian-stocks-track-us-peers-higher,-oil-advances:-markets-wrap/92575480",
-   "id": "n20261221-bolsas-asia-suben-msci-16"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T22:00:00Z",
-   "sentiment": "neutral",
-   "source": "Reuters (vía Kitco)",
-   "summary": "El deflactor PCE, el PIB del 3T y la confianza del consumidor marcarán una semana con cierre anticipado el jueves y mercados cerrados el viernes; según LSEG, el mercado descuenta unas dos subidas más de la Fed en 2027.",
-   "title": "Semana corta por Navidad con el PCE del miércoles como gran cita para la Fed",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
-   "id": "n20261221-semana-navidad-pce-clave"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T21:00:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "Pese a la caída de Micron tras sus previsiones, el S&P 500 cierra en 7.301,33 puntos, el Nasdaq en 24.888,18 y el Dow Jones en 49.574,63 (+1,23 %) en una jornada de vencimiento récord de derivados; los tres índices acaban la semana en positivo y recortan las pérdidas de diciembre.",
-   "title": "Wall Street encadena tres días de subidas: el Nasdaq gana un 1,92 % y el S&P 500 un 1,46 %",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html",
-   "id": "n20261218-wall-street-cierre-tercer-dia-alzas"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T16:40:00Z",
-   "sentiment": "alcista",
-   "source": "MLQ.ai (datos de Yahoo Finance)",
-   "summary": "Europa pasó casi toda la sesión plana tras los resultados de Micron y remontó por la tarde; el Stoxx 600 gana un 1,22 % hasta 644,30 y el Euro Stoxx 50 acaba la semana con un avance de alrededor del 0,8 %.",
-   "title": "El Euro Stoxx 50 sube un 1,21 % hasta 6.124,75 puntos impulsado por Wall Street",
-   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
-   "id": "n20261218-eurostoxx-cierre-6124"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T16:35:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión",
-   "summary": "El selectivo recupera los 19.000 puntos con el empuje de Grifols (+2,33 %) y Acerinox (+2,14 %), mientras ACS y Ferrovial caen; en el conjunto de la semana cede ligeramente.",
-   "title": "El Ibex 35 sube un 0,88 % y cierra en 19.003,5 puntos en la última cuádruple hora bruja del año",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-cierra-la-semana-a-las-puertas-de-los-n-980463",
-   "id": "n20261218-ibex-cierre-19003-hora-bruja"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-18T14:45:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters / Investing.com",
-   "summary": "Micron cae en torno a un 6-8 % pese a su trimestre récord por unas previsiones que no convencen y por los controles a la exportación y la debilidad en China, y arrastra a Nvidia y otros chips; Nike baja alrededor de un 3 %. El Dow gana terreno mientras el Nasdaq retrocede ligeramente en una sesión de vencimiento récord de derivados.",
-   "title": "Wall Street abre mixta: el Dow sube y el Nasdaq cede por la caída de Micron",
-   "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213",
-   "id": "n20261218-wall-street-abre-mixto-micron"
   }
  ]
 }
