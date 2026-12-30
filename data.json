@@ -23,63 +23,63 @@
     "value": "50.455,94"
    },
    {
-    "change": "+0,07 %",
+    "change": "+0,02 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.551,80"
+    "value": "19.555,60"
+   },
+   {
+    "change": "+0,23 %",
+    "dir": "up",
+    "key": "eurostoxx",
+    "name": "Euro Stoxx 50",
+    "value": "6.311,10"
    },
    {
     "change": "+0,10 %",
     "dir": "up",
-    "key": "eurostoxx",
-    "name": "Euro Stoxx 50",
-    "value": "6.296,88"
-   },
-   {
-    "change": "",
-    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.542 $"
+    "value": "3.545 $"
    },
    {
-    "change": "−1,14 %",
+    "change": "−2,16 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "88,35 $"
+    "value": "87,44 $"
    },
    {
-    "change": "−1,03 %",
-    "dir": "down",
+    "change": "+1,31 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.613 $"
+    "value": "48.658 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0624"
+    "value": "1,0625"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "106,77"
+    "value": "≈ 106,80"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,46 %"
+    "value": "5,47 %"
    }
   ],
-  "updatedAt": "2026-12-30T08:10:24Z"
+  "updatedAt": "2026-12-30T12:10:23Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 84,
+    "meter": 85,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 83,8 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, y un 64,2 % a que las subidas sumen 50 pb hasta marzo (CME FedWatch, según la prensa del 30 dic.). El día 29 era del 83 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 84 %"
+    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según Reuters el 30 dic.); otras fuentes del día dan entre un 83 % y un 84 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 85 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -120,7 +120,7 @@
     "value": "≈ 3,373 %"
    }
   ],
-  "updatedAt": "2026-12-30T08:10:24Z"
+  "updatedAt": "2026-12-30T12:10:23Z"
  },
  "agenda": {
   "items": [
@@ -131,6 +131,14 @@
     "region": "EE. UU.",
     "time": "15:45",
     "title": "PMI de Chicago (diciembre)"
+   },
+   {
+    "date": "2026-12-30",
+    "importance": "normal",
+    "note": "Dato oficial. La patronal API estimó un aumento de 8,5 millones de barriles, cuando se esperaba un descenso de 2,1 millones.",
+    "region": "EE. UU.",
+    "time": "16:30",
+    "title": "Reservas semanales de crudo (EIA)"
    },
    {
     "date": "2026-12-30",
@@ -314,7 +322,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-30T08:10:24Z"
+  "updatedAt": "2026-12-30T12:10:23Z"
  },
  "history": {
   "series": {
@@ -680,6 +688,10 @@
      {
       "t": "2026-12-30T04:20:00Z",
       "v": 88.35
+     },
+     {
+      "t": "2026-12-30T11:00:00Z",
+      "v": 87.44
      }
     ],
     "unit": "$"
@@ -1150,6 +1162,10 @@
      {
       "t": "2026-12-30T08:10:24Z",
       "v": 48612.6
+     },
+     {
+      "t": "2026-12-30T09:30:00Z",
+      "v": 48658.03
      }
     ],
     "unit": "$"
@@ -1758,6 +1774,10 @@
      {
       "t": "2026-12-30T04:23:00Z",
       "v": 1.0624
+     },
+     {
+      "t": "2026-12-30T12:10:23Z",
+      "v": 1.0625
      }
     ],
     "unit": ""
@@ -2228,6 +2248,14 @@
      {
       "t": "2026-12-30T00:03:00Z",
       "v": 3541.93
+     },
+     {
+      "t": "2026-12-30T05:57:00Z",
+      "v": 3564.51
+     },
+     {
+      "t": "2026-12-30T11:00:00Z",
+      "v": 3545
      }
     ],
     "unit": "$"
@@ -2678,6 +2706,14 @@
      {
       "t": "2026-12-29T16:35:00Z",
       "v": 19551.8
+     },
+     {
+      "t": "2026-12-30T11:00:00Z",
+      "v": 19552
+     },
+     {
+      "t": "2026-12-30T11:38:00Z",
+      "v": 19555.6
      }
     ],
     "unit": ""
@@ -3508,14 +3544,117 @@
      {
       "t": "2026-12-29T21:00:00Z",
       "v": 5.46
+     },
+     {
+      "t": "2026-12-30T12:10:23Z",
+      "v": 5.474
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-30T08:10:24Z"
+  "updatedAt": "2026-12-30T12:10:23Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "Exchange Rates UK",
+   "summary": "El índice dólar ronda los 106,80 puntos, según FXStreet, cerca de su nivel más alto desde marzo de 2025.",
+   "title": "El euro marca un nuevo mínimo de 2026 en 1,0621 $",
+   "url": "https://www.exchangerates.org.uk/news/48074/2026-12-30-euro-to-dollar-forecast-1-06-under-threat-ahead-of-fed-minutes.html",
+   "id": "n20261230-euro-minimo-10621"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "Ambos suben en torno a un punto básico a la espera de las actas de la Fed, que se publican hoy a las 20:00 (hora de Madrid).",
+   "title": "El bono de EE. UU. a 30 años sube al 5,47 % y el de 10 años al 5,08 %",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "id": "n20261230-bonos-eeuu-547"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T12:10:23Z",
+   "sentiment": "mixto",
+   "source": "Verdict",
+   "summary": "Lo adelanta The Information con fuentes anónimas. Oracle compraría los chips Jalapeño y alquilaría la capacidad de cálculo a OpenAI.",
+   "title": "Oracle pedirá hasta 16.000 millones de dólares a Broadcom para comprar chips de OpenAI",
+   "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/",
+   "id": "n20261230-oracle-prestamo-broadcom"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T12:10:23Z",
+   "sentiment": "mixto",
+   "source": "Al Jazeera",
+   "summary": "Dicen haber atacado una estación de bombeo de Aramco cerca de Yanbu, algo que Riad no ha confirmado. Un proyectil alcanzó un petrolero en la refinería de Jazan; la tripulación está a salvo.",
+   "title": "Los hutíes piden evacuar siete puertos saudíes del mar Rojo y un petrolero es alcanzado",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "id": "n20261230-huties-puertos-saudies"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T11:15:02Z",
+   "sentiment": "neutral",
+   "source": "Reuters (vía Yahoo Finance)",
+   "summary": "Las tecnológicas se estabilizan tras dos sesiones de caídas, aunque siguen las dudas sobre la IA. El mercado da un 85 % de probabilidad a otra subida de tipos en enero.",
+   "title": "Los futuros de Wall Street apenas se mueven antes de las actas de la Fed",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+   "id": "n20261230-futuros-eeuu-actas-fed"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T11:08:57Z",
+   "sentiment": "neutral",
+   "source": "Yahoo Finance",
+   "summary": "De madrugada tocó 3.530,70 $, su nivel más bajo desde el 25 de noviembre. El dólar fuerte y la rentabilidad de la deuda limitan el rebote.",
+   "title": "El oro sube un 0,1 % y ronda los 3.545 $ por onza",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-30-110857560.html",
+   "id": "n20261230-oro-3545"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "sentiment": "neutral",
+   "source": "Infobae",
+   "summary": "Abrió con un alza del 0,15 %, hasta 19.581,9 puntos, y busca su novena subida seguida. Grifols (+0,74 %) e IAG (+0,66 %) lideran las alzas a las 12:00 (hora de Madrid).",
+   "title": "El Ibex 35 se mantiene plano a media sesión, en 19.552 puntos",
+   "url": "https://www.infobae.com/america/agencias/2026/12/30/el-ibex-aguanta-el-pulso-en-los-19500-puntos-con-el-crudo-por-debajo-de-los-88-dolares/",
+   "id": "n20261230-ibex-media-sesion-19552"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "sentiment": "bajista",
+   "source": "Infobae",
+   "summary": "Pesa el aumento de las reservas de crudo en EE. UU. que estima la patronal API. El dato oficial se publica hoy a las 16:30 (hora de Madrid).",
+   "title": "El Brent amplía su caída al 2,2 % y baja a 87,44 $",
+   "url": "https://www.infobae.com/america/agencias/2026/12/30/el-ibex-aguanta-el-pulso-en-los-19500-puntos-con-el-crudo-por-debajo-de-los-88-dolares/",
+   "id": "n20261230-brent-8744"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T10:42:00Z",
+   "sentiment": "alcista",
+   "source": "Aktiencheck",
+   "summary": "Es el dato de las 11:42 (hora de Madrid) y sería su octava subida seguida. El Euro Stoxx 50 abrió con un alza del 0,23 %, en 6.311,10 puntos.",
+   "title": "El DAX sube un 0,32 %, hasta 26.578 puntos, en su última sesión del año",
+   "url": "https://aktiencheck.de/artikel/dax-aktuell-kursliste-30-12-2026",
+   "id": "n20261230-dax-ultima-sesion-26578"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -5066,105 +5205,6 @@
    "title": "El oro se estabiliza en torno a 3.600 $ tras marcar mínimos desde finales de noviembre",
    "url": "https://www.samaa.tv/2087362751-gold-prices-steady-23-dec-2026",
    "id": "n20261223-oro-estable-3599"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T01:50:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía Business Recorder)",
-   "summary": "El crudo se modera después de tocar el martes máximos de casi tres semanas por los ataques a la energía saudí y a petroleros en Ormuz.",
-   "title": "El Brent cede un 0,5 % hasta 93,42 $ tras descartar Trump un ataque inmediato a Irán",
-   "url": "https://www.brecorder.com/news/40454929/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan",
-   "id": "n20261223-brent-cede-9342-trump-iran"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T21:11:19Z",
-   "sentiment": "neutral",
-   "source": "Reuters (vía Devdiscourse)",
-   "summary": "El índice dólar baja un 0,02 % hasta 106,11 puntos, en una jornada de poco volumen y con el desplome de la confianza del consumidor de EE. UU. de fondo.",
-   "title": "El dólar cede ligeramente a la espera del PCE: el euro sube a 1,0702",
-   "url": "https://www.devdiscourse.com/article/international/4024722-forex-dollar-slips-ahead-of-pce-inflation-data",
-   "id": "n20261222-dolar-cede-antes-pce"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T21:11:19Z",
-   "sentiment": "bajista",
-   "source": "AP (vía Newser)",
-   "summary": "El Dow Jones baja menos de un 0,1 %. Los fabricantes de chips arrastran a los índices tras la aprobación de la ley que limita sus ventas a China, aunque la mayoría de los valores del S&P 500 termina al alza.",
-   "title": "Wall Street rompe su racha de cuatro subidas: el Nasdaq cede un 1,1 % y el S&P 500, un 0,4 %",
-   "url": "https://www.newser.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak.html",
-   "id": "n20261222-wall-street-cierre-rompe-racha"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T19:30:00Z",
-   "sentiment": "alcista",
-   "source": "EFE (vía Infobae)",
-   "summary": "El contrato de febrero sube desde los 90,61 $ del lunes por los ataques de los hutíes a infraestructuras energéticas de Arabia Saudí y a buques en el estrecho de Ormuz.",
-   "title": "El Brent cierra con un alza del 3,63 %, en 93,90 $ por barril",
-   "url": "https://www.infobae.com/america/agencias/2026/12/22/el-brent-sube-un-363-hasta-9390-dolares-tras-nueva-escalada-en-oriente-medio/",
-   "id": "n20261222-brent-cierre-9390"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T18:00:00Z",
-   "sentiment": "neutral",
-   "source": "The Company Chronicle",
-   "summary": "La demanda alcanza unos 36.400 millones de dólares, 2,8 veces lo ofrecido. El tipo queda algo por debajo del 5,459 % de la subasta de noviembre.",
-   "title": "El Tesoro de EE. UU. coloca 13.000 millones en bonos a 20 años al 5,44 %",
-   "url": "https://thecompanychronicle.com/story/twenty-year-treasury-auction-5-44-percent-december-22-2026",
-   "id": "n20261222-subasta-20-anos-544"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T17:45:53Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "La agencia cita fallos de supervisión de la dirección y posibles infracciones de los controles a la exportación, que siguen bajo investigación. La perspectiva es negativa y la acción cierra con una caída del 4,6 %.",
-   "title": "S&P rebaja la calificación de Nvidia a AA- y avisa de que podría recortarla más",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "id": "n20261222-sp-rebaja-rating-nvidia"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T17:10:21Z",
-   "sentiment": "bajista",
-   "source": "Benzinga / IBTimes",
-   "summary": "En la primera parte de la sesión el S&P 500 cede un 0,54 % hasta 7.309 puntos y el Dow Jones queda plano. AMD llega a perder cerca de un 8 %, Intel un 6 % y Nvidia casi un 4 %.",
-   "title": "El Nasdaq cae un 1,2 % por la ley de chips y Wall Street frena su racha de cuatro subidas",
-   "url": "https://www.benzinga.com/markets/market-summary/26/12/64373794/nasdaq-down-300-points-paychex-shares-gain-after-upbeat-earnings",
-   "id": "n20261222-wall-street-nasdaq-cae-12-chips"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T17:10:21Z",
-   "sentiment": "alcista",
-   "source": "dpa-AFX (vía Ariva)",
-   "summary": "El Euro Stoxx 50 gana un 0,21 % hasta 6.173 puntos y el Stoxx 600 un 0,53 %, en máximos de varias semanas para el índice alemán, que roza su nivel más alto desde mediados de noviembre.",
-   "title": "El DAX sube un 0,59 % hasta 25.940 puntos y encadena cuatro sesiones al alza",
-   "url": "https://www.ariva.de/news/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-12249759",
-   "id": "n20261222-dax-cierre-25940-eurostoxx"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T17:10:21Z",
-   "sentiment": "alcista",
-   "source": "Benzinga",
-   "summary": "Gana 1,30 $ por acción en el trimestre, frente a los 1,27 $ esperados, aunque los ingresos quedan ligeramente por debajo de lo previsto.",
-   "title": "Paychex sube en bolsa tras superar las previsiones de beneficio y mejorar su perspectiva",
-   "url": "https://benzinga.com/markets/earnings/26/12/64376486/paychex-raises-profit-outlook-as-hr-outsourcing-business-booms",
-   "id": "n20261222-paychex-supera-previsiones"
   }
  ]
 }
