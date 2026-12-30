@@ -2,74 +2,74 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,61 %",
+    "change": "−0,37 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.936,33"
+    "value": "24.843"
    },
    {
-    "change": "−0,34 %",
+    "change": "−0,30 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.393,40"
+    "value": "7.371"
    },
    {
-    "change": "−0,05 %",
+    "change": "−0,36 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "50.455,94"
+    "value": "50.271"
    },
    {
-    "change": "+0,02 %",
+    "change": "+0,08 %",
     "dir": "up",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.555,60"
+    "value": "19.568,10"
    },
    {
-    "change": "+0,23 %",
+    "change": "+0,19 %",
     "dir": "up",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.311,10"
+    "value": "6.308,69"
    },
    {
-    "change": "+0,10 %",
+    "change": "+0,20 %",
     "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.545 $"
+    "value": "3.547 $"
    },
    {
-    "change": "−2,16 %",
+    "change": "−2,35 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "87,44 $"
+    "value": "87,27 $"
    },
    {
-    "change": "+1,31 %",
+    "change": "+0,89 %",
     "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.658 $"
+    "value": "48.634 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−0,06 %",
+    "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0625"
+    "value": "1,0618"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+0,03 %",
+    "dir": "up",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 106,80"
+    "value": "106,81"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,47 %"
    }
   ],
-  "updatedAt": "2026-12-30T12:10:23Z"
+  "updatedAt": "2026-12-30T17:10:24Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 85,
+    "meter": 84,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según Reuters el 30 dic.); otras fuentes del día dan entre un 83 % y un 84 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 85 %"
+    "note": "El mercado da un 84 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según Reuters el 30 dic.); otras fuentes del día dan entre un 83 % y un 85 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 84 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -116,30 +116,14 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "Dato provisional del 29 dic.: baja 0,007 puntos desde el 3,380 % del día 28, según Euribordiario. La media provisional de diciembre queda en el 3,333 %, máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
-    "value": "≈ 3,373 %"
+    "note": "Dato del 30 dic.: segunda bajada seguida, desde el 3,373 % del día 29. La media de diciembre queda en el 3,333 % (provisional hasta que la confirme el Banco de España), máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
+    "value": "3,366 %"
    }
   ],
-  "updatedAt": "2026-12-30T12:10:23Z"
+  "updatedAt": "2026-12-30T17:10:24Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-30",
-    "importance": "normal",
-    "note": "Previsión: entre 56,1 y 56,6 según la fuente, frente al 57,4 anterior.",
-    "region": "EE. UU.",
-    "time": "15:45",
-    "title": "PMI de Chicago (diciembre)"
-   },
-   {
-    "date": "2026-12-30",
-    "importance": "normal",
-    "note": "Dato oficial. La patronal API estimó un aumento de 8,5 millones de barriles, cuando se esperaba un descenso de 2,1 millones.",
-    "region": "EE. UU.",
-    "time": "16:30",
-    "title": "Reservas semanales de crudo (EIA)"
-   },
    {
     "date": "2026-12-30",
     "importance": "alta",
@@ -147,13 +131,6 @@
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Actas de la reunión de la Fed del 9 de diciembre"
-   },
-   {
-    "date": "2026-12-30",
-    "importance": "normal",
-    "note": "Última sesión del año en Fráncfort; cierra a las 14:00.",
-    "region": "Alemania",
-    "title": "Media sesión en la Bolsa de Fráncfort"
    },
    {
     "date": "2026-12-31",
@@ -322,7 +299,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-30T12:10:23Z"
+  "updatedAt": "2026-12-30T17:10:24Z"
  },
  "history": {
   "series": {
@@ -692,6 +669,10 @@
      {
       "t": "2026-12-30T11:00:00Z",
       "v": 87.44
+     },
+     {
+      "t": "2026-12-30T17:10:24Z",
+      "v": 87.27
      }
     ],
     "unit": "$"
@@ -1166,6 +1147,10 @@
      {
       "t": "2026-12-30T09:30:00Z",
       "v": 48658.03
+     },
+     {
+      "t": "2026-12-30T13:00:00Z",
+      "v": 48634.4
      }
     ],
     "unit": "$"
@@ -1516,6 +1501,10 @@
      {
       "t": "2026-12-29T21:00:00Z",
       "v": 50455.94
+     },
+     {
+      "t": "2026-12-30T17:10:24Z",
+      "v": 50271
      }
     ],
     "unit": ""
@@ -1778,6 +1767,10 @@
      {
       "t": "2026-12-30T12:10:23Z",
       "v": 1.0625
+     },
+     {
+      "t": "2026-12-30T17:10:24Z",
+      "v": 1.0618
      }
     ],
     "unit": ""
@@ -2256,6 +2249,10 @@
      {
       "t": "2026-12-30T11:00:00Z",
       "v": 3545
+     },
+     {
+      "t": "2026-12-30T14:50:00Z",
+      "v": 3546.93
      }
     ],
     "unit": "$"
@@ -2714,6 +2711,10 @@
      {
       "t": "2026-12-30T11:38:00Z",
       "v": 19555.6
+     },
+     {
+      "t": "2026-12-30T16:35:00Z",
+      "v": 19568.1
      }
     ],
     "unit": ""
@@ -3036,6 +3037,10 @@
      {
       "t": "2026-12-29T21:00:00Z",
       "v": 24936.33
+     },
+     {
+      "t": "2026-12-30T17:10:24Z",
+      "v": 24843
      }
     ],
     "unit": ""
@@ -3378,6 +3383,10 @@
      {
       "t": "2026-12-29T21:00:00Z",
       "v": 7393.4
+     },
+     {
+      "t": "2026-12-30T17:10:24Z",
+      "v": 7371
      }
     ],
     "unit": ""
@@ -3553,9 +3562,97 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-30T12:10:23Z"
+  "updatedAt": "2026-12-30T17:10:24Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T17:10:24Z",
+   "sentiment": "bajista",
+   "source": "Investing.com",
+   "summary": "Lo cuenta The New York Times, según el cual los empleados de SpaceX ya no tienen acceso a los modelos de Anthropic. La acción bajó hasta 149,61 $.",
+   "title": "SpaceX cae en torno a un 3 % tras publicarse que usó la IA de Anthropic para entrenar Grok",
+   "url": "https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
+   "id": "n20261230-spacex-grok-anthropic"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T17:10:24Z",
+   "sentiment": "alcista",
+   "source": "Finanzen.ch",
+   "summary": "La sesión tuvo poco volumen por las fiestas y el índice se queda a un 4 % de su máximo del año, de 6.577,20 puntos.",
+   "title": "El Euro Stoxx 50 cierra con un alza del 0,19 %, en 6.308,69 puntos",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/starker-wochentag-in-europa-euro-stoxx-50-legt-zum-ende-des-mittwochshandels-zu-1036856792",
+   "id": "n20261230-eurostoxx-cierre-6308"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T16:35:00Z",
+   "sentiment": "alcista",
+   "source": "EFE (vía Infobae)",
+   "summary": "Gana un 0,08 % y firma su mejor racha del año, con un alza anual cercana al 13 %. Suben IAG y Grifols e Inditex cede un 0,17 %; mañana la sesión acaba a las 14:00.",
+   "title": "El Ibex 35 cierra en 19.568,10 puntos y suma nueve subidas seguidas",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/30/el-ibex-35-suma-un-008-y-logra-nueve-sesiones-al-alza-en-su-mejor-racha-del-ano/",
+   "id": "n20261230-ibex-cierre-19568"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T16:00:00Z",
+   "sentiment": "bajista",
+   "source": "AP (vía KSTP)",
+   "summary": "A las 17:00 (hora de Madrid) el Dow perdía 221 puntos (−0,4 %), el S&P 500 un 0,4 % y el Nasdaq un 0,5 %. Bajaba en torno al 83 % de los valores del S&P 500.",
+   "title": "Wall Street cae por tercer día seguido antes de las actas de la Fed",
+   "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/",
+   "id": "n20261230-wall-street-tercera-caida"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T15:30:00Z",
+   "sentiment": "bajista",
+   "source": "BOE Report",
+   "summary": "Llegan a 428,3 millones, según la EIA; el sondeo de Reuters preveía un descenso de 2,1 millones. El Brent ronda los 87,27 $, según FinScans.",
+   "title": "Las reservas de crudo de EE. UU. suben en 5 millones de barriles, cuando se esperaba una bajada",
+   "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+   "id": "n20261230-eia-crudo-5-millones"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T14:50:00Z",
+   "sentiment": "mixto",
+   "source": "Reuters (vía Mining.com)",
+   "summary": "A las 15:50 (hora de Madrid) subía un 0,2 %, hasta 3.546,93 $. Pesan el dólar, cerca de máximos de 22 meses, y la expectativa de más subidas de tipos.",
+   "title": "El oro toca 3.521 $, su nivel más bajo desde el 25 de noviembre, y se recupera",
+   "url": "https://www.mining.com/web/gold-price-nears-one-month-low-as-dollar-firms-ahead-of-fed-minutes/",
+   "id": "n20261230-oro-minimo-3521"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T14:45:00Z",
+   "sentiment": "bajista",
+   "source": "Advisor Perspectives",
+   "summary": "Se esperaba entre 56,0 y 56,6, según la fuente, tras el 57,4 de noviembre. Sigue por encima de 50, el nivel que indica expansión, por cuarto mes seguido.",
+   "title": "El PMI de Chicago baja a 53,9 en diciembre, por debajo de lo previsto",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
+   "id": "n20261230-pmi-chicago-539"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T13:40:00Z",
+   "sentiment": "alcista",
+   "source": "dpa-AFX (vía Finanzen.net)",
+   "summary": "El índice alemán se quedó a algo más de 350 puntos de su récord. Fráncfort no vuelve a abrir hasta el 4 de enero.",
+   "title": "El DAX termina 2026 con una subida del 8,6 % y ocho sesiones seguidas al alza",
+   "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-16137972",
+   "id": "n20261230-dax-cierra-2026"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -5117,94 +5214,6 @@
    "title": "El bitcoin supera por momentos los 49.000 $ y retrocede a unos 47.200 $",
    "url": "https://ukrmedia.news/en/economics/crypto-prices-december-23-2026/",
    "id": "n20261223-bitcoin-49000-retrocede"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T08:10:28Z",
-   "sentiment": "bajista",
-   "source": "CNBC",
-   "summary": "Los del S&P 500 bajan un 0,42 %. El martes el índice cerró en 7.318,07 puntos y el Nasdaq en 24.745,98, con un desplome del 4,57 % en el sector de los semiconductores.",
-   "title": "Los futuros de Wall Street caen antes del PCE: el Nasdaq 100 cede más de un 1 %",
-   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "id": "n20261223-futuros-eeuu-caen-pce"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T08:10:28Z",
-   "sentiment": "mixto",
-   "source": "CNBC",
-   "summary": "El presidente dice que está estudiando el texto, aprobado sin votos en contra en el Congreso. La norma restringe la venta de chips avanzados a China y da al Congreso más control sobre las licencias.",
-   "title": "Trump no aclara si firmará la ley que limita la exportación de chips de IA: «Ya veremos»",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "id": "n20261223-trump-ley-chips-veremos"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T08:10:28Z",
-   "sentiment": "mixto",
-   "source": "Korea JoongAng Daily",
-   "summary": "El índice coreano termina en 5.223,44 puntos tras las dudas de Trump sobre la ley de chips, con Samsung al alza. El japonés baja hasta unos 60.196 puntos.",
-   "title": "Asia cierra dividida: el Kospi sube un 0,97 % y el Nikkei cae un 1,3 %",
-   "url": "https://www.koreajoongangdaily.com/business/kospi-closes-higher-despite-us-chip-curbs/13037857",
-   "id": "n20261223-asia-kospi-sube-nikkei-cae"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T08:00:00Z",
-   "sentiment": "alcista",
-   "source": "El Español",
-   "summary": "El avance de octubre era del 0,6 %. El crecimiento interanual se mantiene en el 2,7 %, y la revisión se atribuye a una menor desaceleración del consumo y la inversión.",
-   "title": "El INE eleva una décima el PIB español del tercer trimestre, hasta el 0,7 %",
-   "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
-   "id": "n20261223-pib-espana-07"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T08:00:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión",
-   "summary": "El selectivo marca 19.442,3 puntos en la apertura, con BBVA, Santander e IAG al frente, y busca su quinta subida seguida a la espera del PCE y el PIB de EE. UU.",
-   "title": "El Ibex 35 abre con un alza del 0,74 % y supera los 19.400 puntos",
-   "url": "https://estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-se-impulsa-por-encima-de-los-19400-n-981333",
-   "id": "n20261223-ibex-abre-19442"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T07:07:00Z",
-   "sentiment": "alcista",
-   "source": "FinanceFeeds",
-   "summary": "Sube un 5,7 % en 24 horas, hasta unos 47.273 $, apoyado en parte por el cierre de posiciones bajistas. Los ETF al contado de EE. UU. perdieron 216,6 millones de dólares el lunes.",
-   "title": "El bitcoin recupera los 47.000 $ pese a las salidas de los ETF",
-   "url": "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/",
-   "id": "n20261223-bitcoin-recupera-47000"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T06:49:00Z",
-   "sentiment": "bajista",
-   "source": "FXStreet",
-   "summary": "El dólar gana terreno antes del PCE: el encarecimiento de la energía eleva los rendimientos de los bonos y las apuestas por más subidas de la Fed.",
-   "title": "El euro baja hacia 1,0675 $, cerca de mínimos de 21 meses",
-   "url": "https://www.fxstreet.com/news/forex-today-us-dollar-gathers-strength-as-pce-inflation-data-takes-centre-stage-202612230649",
-   "id": "n20261223-euro-10675-dolar-maximos"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T03:42:00Z",
-   "sentiment": "neutral",
-   "source": "Samaa",
-   "summary": "El metal cotiza en 3.599,36 $ por onza, casi sin cambios, a la espera del dato de inflación PCE de EE. UU.",
-   "title": "El oro se estabiliza en torno a 3.600 $ tras marcar mínimos desde finales de noviembre",
-   "url": "https://www.samaa.tv/2087362751-gold-prices-steady-23-dec-2026",
-   "id": "n20261223-oro-estable-3599"
   }
  ]
 }
