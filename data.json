@@ -37,32 +37,32 @@
     "value": "6.296,88"
    },
    {
-    "change": "−1,20 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.544 $"
+    "value": "3.542 $"
    },
    {
-    "change": "−0,87 %",
+    "change": "−1,14 %",
     "dir": "down",
     "key": "brent",
     "name": "Brent",
-    "value": "89,37 $"
+    "value": "88,35 $"
    },
    {
-    "change": "−0,05 %",
+    "change": "−1,03 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "48.206 $"
+    "value": "48.613 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,063"
+    "value": "1,0624"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "≈ 5,46 %"
+    "value": "5,46 %"
    }
   ],
-  "updatedAt": "2026-12-29T21:10:29Z"
+  "updatedAt": "2026-12-30T08:10:24Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 83,
+    "meter": 84,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 83 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según la prensa del 29 dic.); el día 28 era del 85 %. Hace un mes era del 65,5 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 83 %"
+    "note": "El mercado da un 83,8 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, y un 64,2 % a que las subidas sumen 50 pb hasta marzo (CME FedWatch, según la prensa del 30 dic.). El día 29 era del 83 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 84 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -120,26 +120,10 @@
     "value": "≈ 3,373 %"
    }
   ],
-  "updatedAt": "2026-12-29T17:11:22Z"
+  "updatedAt": "2026-12-30T08:10:24Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-30",
-    "importance": "alta",
-    "note": "Los calendarios de mercado apuntan a un 3,7 % interanual, frente al 4,0 % de noviembre. Funcas prevé un 3,9 % y BBVA Research un 4,0 %.",
-    "region": "España",
-    "time": "09:00",
-    "title": "IPC adelantado de diciembre"
-   },
-   {
-    "date": "2026-12-30",
-    "importance": "normal",
-    "note": "Publica el INE; sin consenso disponible.",
-    "region": "España",
-    "time": "09:00",
-    "title": "Comercio minorista (noviembre)"
-   },
    {
     "date": "2026-12-30",
     "importance": "normal",
@@ -159,7 +143,7 @@
    {
     "date": "2026-12-30",
     "importance": "normal",
-    "note": "Sesión reducida en Fráncfort antes de fin de año.",
+    "note": "Última sesión del año en Fráncfort; cierra a las 14:00.",
     "region": "Alemania",
     "title": "Media sesión en la Bolsa de Fráncfort"
    },
@@ -185,6 +169,13 @@
     "note": "Los mercados de BME cierran a las 14:00.",
     "region": "España",
     "title": "Nochevieja: media sesión en la Bolsa española"
+   },
+   {
+    "date": "2026-12-31",
+    "importance": "normal",
+    "note": "Terminaron el año el 30 de diciembre y reabren el 4 de enero.",
+    "region": "Asia",
+    "title": "Bolsas de Japón y Corea del Sur cerradas"
    },
    {
     "date": "2027-01-01",
@@ -235,7 +226,7 @@
    {
     "date": "2027-01-06",
     "importance": "alta",
-    "note": "Primera estimación de Eurostat; sin consenso disponible.",
+    "note": "Primera estimación de Eurostat. Dato anterior: 3,7 % interanual en noviembre; sin consenso disponible.",
     "region": "Eurozona",
     "time": "11:00",
     "title": "IPC adelantado de diciembre"
@@ -257,12 +248,26 @@
     "title": "ISM de servicios (diciembre)"
    },
    {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Dato mensual de Eurostat; sin consenso disponible.",
+    "region": "Eurozona",
+    "title": "Tasa de paro"
+   },
+   {
     "date": "2027-01-08",
     "importance": "alta",
-    "note": "Primer gran dato de 2027 antes de la reunión de la Fed de enero; sin consenso disponible.",
+    "note": "Previsión: 95.000 empleos nuevos, frente a la pérdida de 6.000 en noviembre, y paro del 4,1 %, frente al 4,0 % (tabla de TD Economics). Último informe de empleo antes de la reunión de la Fed de enero.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Informe de empleo de diciembre"
+   },
+   {
+    "date": "2027-01-08",
+    "importance": "normal",
+    "note": "Dato mensual de Eurostat; sin consenso disponible.",
+    "region": "Eurozona",
+    "title": "Ventas minoristas"
    },
    {
     "date": "2027-01-13",
@@ -274,7 +279,7 @@
    {
     "date": "2027-01-14",
     "importance": "normal",
-    "note": "Publica el INE; confirma o corrige el dato adelantado del 30 de diciembre.",
+    "note": "Publica el INE; confirma o corrige el 3,5 % interanual adelantado el 30 de diciembre.",
     "region": "España",
     "title": "IPC definitivo de diciembre"
    },
@@ -295,7 +300,7 @@
    {
     "date": "2027-01-27",
     "importance": "alta",
-    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 85 % de probabilidad a otra subida de 25 pb.",
+    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 84 % de probabilidad a otra subida de 25 pb.",
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
@@ -309,7 +314,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-29T21:10:29Z"
+  "updatedAt": "2026-12-30T08:10:24Z"
  },
  "history": {
   "series": {
@@ -671,6 +676,10 @@
      {
       "t": "2026-12-29T19:30:00Z",
       "v": 89.37
+     },
+     {
+      "t": "2026-12-30T04:20:00Z",
+      "v": 88.35
      }
     ],
     "unit": "$"
@@ -1137,6 +1146,10 @@
      {
       "t": "2026-12-29T13:30:00Z",
       "v": 48206
+     },
+     {
+      "t": "2026-12-30T08:10:24Z",
+      "v": 48612.6
      }
     ],
     "unit": "$"
@@ -1741,6 +1754,10 @@
      {
       "t": "2026-12-29T21:10:29Z",
       "v": 1.063
+     },
+     {
+      "t": "2026-12-30T04:23:00Z",
+      "v": 1.0624
      }
     ],
     "unit": ""
@@ -2207,6 +2224,10 @@
      {
       "t": "2026-12-29T19:00:00Z",
       "v": 3544.01
+     },
+     {
+      "t": "2026-12-30T00:03:00Z",
+      "v": 3541.93
      }
     ],
     "unit": "$"
@@ -3483,14 +3504,95 @@
      {
       "t": "2026-12-29T12:10:29Z",
       "v": 5.5
+     },
+     {
+      "t": "2026-12-29T21:00:00Z",
+      "v": 5.46
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-29T21:10:29Z"
+  "updatedAt": "2026-12-30T08:10:24Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T08:10:24Z",
+   "sentiment": "bajista",
+   "source": "KuCoin News",
+   "summary": "El dato es del martes. El bitcoin ronda los 48.600 $ tras varios intentos fallidos de mantenerse por encima de los 50.000 $, según Crypto Times.",
+   "title": "Los ETF de bitcoin cortan tres días de entradas con salidas de 12,7 millones de dólares",
+   "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-record-net-outflows-of-12-7m-and-20m-on-dec-29",
+   "id": "n20261230-bitcoin-etf-salidas"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T08:10:24Z",
+   "sentiment": "mixto",
+   "source": "MLQ.ai",
+   "summary": "El índice japonés cierra en 61.060,46 puntos y gana en torno a un 21 % en el año. El surcoreano acaba en 5.177,80, con un alza anual del 22,9 %.",
+   "title": "El Nikkei sube un 0,5 % y el Kospi cae un 1,16 % en su última sesión de 2026",
+   "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/",
+   "id": "n20261230-asia-cierre-anual"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T08:10:24Z",
+   "sentiment": "neutral",
+   "source": "Investing.com",
+   "summary": "Subían un 0,13 % antes de abrir el mercado. El índice viene de ocho subidas seguidas y gana cerca de un 13 % en el año.",
+   "title": "Los futuros del Ibex 35 apuntaban a una apertura casi plana, en 19.559 puntos",
+   "url": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
+   "id": "n20261230-futuros-ibex-19559"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T08:10:24Z",
+   "sentiment": "alcista",
+   "source": "dpa-AFX (vía Finanzen.net)",
+   "summary": "Ganaba un 0,2 % antes de abrir, hasta 26.552 puntos, tras siete sesiones seguidas al alza. Fráncfort cierra a las 14:00 y el índice suma en torno a un 8,4 % en 2026.",
+   "title": "El DAX apuntaba a una ligera subida en su última sesión del año",
+   "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-ausblick-jahresendrally-laeuft-gebremst-weiter-16137471",
+   "id": "n20261230-dax-ultima-sesion"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T08:00:00Z",
+   "sentiment": "alcista",
+   "source": "El Economista",
+   "summary": "Cae cinco décimas desde el 4,0 % de noviembre por los carburantes, por debajo del 3,7 % que esperaba el mercado. La inflación subyacente se mantiene en el 2,6 %, según el dato adelantado del INE.",
+   "title": "El IPC de España baja al 3,5 % en diciembre, su nivel más bajo desde junio",
+   "url": "https://www.eleconomista.es/economia/noticias/14041066/12/26/el-ipc-se-modera-al-35-en-diciembre-por-la-caida-del-precio-de-los-carburantes-y-firma-su-cota-mas-baja-desde-junio.html",
+   "id": "n20261230-ipc-espana-35"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T04:20:00Z",
+   "sentiment": "bajista",
+   "source": "Global Banking & Finance",
+   "summary": "Suben en 8,5 millones de barriles, según la patronal API, cuando se esperaba un descenso de 2,1 millones. El West Texas baja a 78,08 $ pese a nuevos ataques hutíes en Arabia Saudí.",
+   "title": "El Brent cae un 1,1 %, hasta 88,35 $, por el aumento de las reservas de crudo en EE. UU.",
+   "url": "https://www.globalbankingandfinance.com/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy/",
+   "id": "n20261230-brent-8835-inventarios"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-30T00:03:00Z",
+   "sentiment": "neutral",
+   "source": "New Straits Times",
+   "summary": "El martes tocó un mínimo de 3.537,19 $. Acumula una caída de más del 36 % desde el récord de enero, de 5.594,82 $.",
+   "title": "El oro se estabiliza en torno a 3.542 $ a la espera de las actas de la Fed",
+   "url": "https://www.nst.com.my/business/corporate/2026/12/1608792/gold-holds-steady-markets-await-fed-minutes-rate-clues",
+   "id": "n20261230-oro-3542-espera-fed"
+  },
   {
    "category": "activos",
    "importance": "alta",
@@ -5032,17 +5134,6 @@
    "id": "n20261222-sp-rebaja-rating-nvidia"
   },
   {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T17:10:21Z",
-   "sentiment": "alcista",
-   "source": "Unbiased Headlines",
-   "summary": "El barril cotiza en torno a 93,22 $, en máximos de casi tres semanas. Los hutíes reivindican nuevos ataques contra instalaciones saudíes e Irán habla de cuatro petroleros en llamas cerca de Ormuz.",
-   "title": "El Brent sube casi un 3 % y supera los 93 $ por los ataques a la energía saudí y a petroleros",
-   "url": "https://unbiasedheadlines.com/article/brent-rises-near-3-to-93-as-houthis-claim-new-saudi-strikes-and-iran-says-four",
-   "id": "n20261222-brent-93-huties-arabia"
-  },
-  {
    "category": "mercados",
    "importance": "alta",
    "publishedAt": "2026-12-22T17:10:21Z",
@@ -5074,72 +5165,6 @@
    "title": "Paychex sube en bolsa tras superar las previsiones de beneficio y mejorar su perspectiva",
    "url": "https://benzinga.com/markets/earnings/26/12/64376486/paychex-raises-profit-outlook-as-hr-outsourcing-business-booms",
    "id": "n20261222-paychex-supera-previsiones"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-22T16:35:00Z",
-   "sentiment": "alcista",
-   "source": "Bolsamanía",
-   "summary": "Rovi, Logista y Telefónica lideran los avances, en una jornada en la que la bolsa española esquiva la caída de los valores de chips.",
-   "title": "El Ibex 35 cierra con un alza del 0,84 % en 19.300,1 puntos, su cuarta subida seguida",
-   "url": "https://www.bolsamania.com/noticias/mercados-ultima-hora/el-ibex-35-cierra-con-subidas-del-084-hasta-1930010-puntos--24495685.html",
-   "id": "n20261222-ibex-cierre-19300-cuarta-subida"
-  },
-  {
-   "category": "macro",
-   "importance": "alerta",
-   "publishedAt": "2026-12-22T15:00:00Z",
-   "sentiment": "bajista",
-   "source": "Quartz / AOL",
-   "summary": "El índice de la Conference Board pierde 10,2 puntos desde los 102,4 revisados de noviembre, cuando se esperaban unos 102. Las expectativas bajan a 73,8, por debajo del nivel de 80 que la entidad asocia a riesgo de recesión.",
-   "title": "La confianza del consumidor de EE. UU. se desploma a 92,2 puntos, su mayor caída mensual desde 2020",
-   "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
-   "id": "n20261222-confianza-consumidor-eeuu-922"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T12:10:30Z",
-   "sentiment": "mixto",
-   "source": "Aktiencheck",
-   "summary": "Se recupera desde 44.587 $, aunque los ETF al contado de EE. UU. registraron el lunes salidas netas de unos 216 millones de dólares, según el recuento más citado.",
-   "title": "El bitcoin rebota más de un 2 % desde el mínimo del día y ronda los 45.600 $",
-   "url": "https://aktiencheck.de/en/artikel/bitcoin-kurs-45592-dollar-zwischen-short-squeeze-szenario-und-etf-abfluessen-wer",
-   "id": "n20261222-bitcoin-rebota-45592"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T12:10:30Z",
-   "sentiment": "alcista",
-   "source": "Capital",
-   "summary": "El selectivo ronda los 19.274 puntos y va camino de su cuarta subida seguida, tras marcar en los primeros minutos 19.376,5, su nivel más alto desde el 10 de diciembre.",
-   "title": "El Ibex 35 sube un 0,71 % a media sesión y roza los 19.300 puntos",
-   "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-sube-un-0-71-a-media-sesion-y-roza-los-19-300-puntos/244099",
-   "id": "n20261222-ibex-media-sesion-071"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T12:10:30Z",
-   "sentiment": "bajista",
-   "source": "Tradingpedia",
-   "summary": "La expectativa de un alza de 25 puntos básicos mantiene el bono a 10 años en torno al 5 % y el oro por debajo de 3.600 $, a la espera del PCE del miércoles.",
-   "title": "El mercado eleva a cerca del 85 % la probabilidad de otra subida de la Fed en enero",
-   "url": "https://www.tradingpedia.com/2026/12/22/gold-extends-losing-streak-on-fed-bets-firm-dollar/",
-   "id": "n20261222-fedwatch-85-subida-enero"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-22T10:55:23Z",
-   "sentiment": "alcista",
-   "source": "Investing.com",
-   "summary": "La banca, con Société Générale al frente, impulsa al Stoxx 600, que sube en torno a un 0,5 %; el DAX y el CAC 40 ganan cerca de un 0,7 %. ASML sufre por los nuevos controles de EE. UU. a la venta de equipos para chips.",
-   "title": "Las bolsas europeas tocan máximos de dos semanas pese a la caída del 2,9 % de ASML",
-   "url": "https://www.investing.com/news/stock-market-news/european-stocks-tick-higher-with-gains-broadbased-despite-asml-slide-5099844",
-   "id": "n20261222-europa-maximo-dos-semanas-asml"
   }
  ]
 }
