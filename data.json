@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−1,51 %",
+    "change": "−1 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.355,75"
+    "value": "≈ 24.480"
    },
    {
-    "change": "−1,2 %",
+    "change": "−0,9 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.240,60"
+    "value": "≈ 7.265"
    },
    {
-    "change": "−1,1 %",
+    "change": "−0,9 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 49.402"
+    "value": "≈ 49.500"
    },
    {
     "change": "−0,24 %",
@@ -44,11 +44,11 @@
     "value": "3.573 $"
    },
    {
-    "change": "+5,8 %",
+    "change": "+7,13 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "89,24 $"
+    "value": "90,33 $"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "≈ 5,58 %"
+    "value": "5,58 %"
    }
   ],
-  "updatedAt": "2026-12-31T17:10:32Z"
+  "updatedAt": "2026-12-31T21:10:23Z"
  },
  "rates": {
   "items": [
@@ -704,6 +704,10 @@
      {
       "t": "2026-12-31T14:27:00Z",
       "v": 89.24
+     },
+     {
+      "t": "2026-12-31T19:30:00Z",
+      "v": 90.33
      }
     ],
     "unit": "$"
@@ -3697,9 +3701,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-31T17:10:32Z"
+  "updatedAt": "2026-12-31T21:10:23Z"
  },
  "news": [
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T21:10:23Z",
+   "sentiment": "neutral",
+   "source": "Axios",
+   "summary": "Lo afirmó este jueves en una llamada con Axios. Irán advierte de que su respuesta sería más amplia que las anteriores.",
+   "title": "Trump dice que aún no ha decidido si retoma los grandes ataques contra Irán",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+   "id": "n20261231-trump-sin-decision-iran"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T21:10:23Z",
+   "sentiment": "alcista",
+   "source": "EFE (vía Infobae)",
+   "summary": "Es el precio del contrato de marzo, que gana un 48,4 % en el año, según EFE. El West Texas sube un 5,9 %, hasta 80,87 $.",
+   "title": "El Brent cierra 2026 en 90,33 $, un 7,13 % más en el día, por la tensión con Irán",
+   "url": "https://www.infobae.com/america/agencias/2026/12/31/el-brent-sube-un-713-a-9033-dolares-ante-el-aumento-de-la-tension-entre-eeuu-e-iran/",
+   "id": "n20261231-brent-cierre-9033"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T21:01:49Z",
+   "sentiment": "mixto",
+   "source": "Yahoo Finance",
+   "summary": "El Dow y el S&P 500 ceden en torno a un 0,9 % y el Nasdaq un 1 %, tras moderar las pérdidas al final de la sesión. En el año, el S&P 500 gana un 6,1 %, el Nasdaq un 5,3 % y el Dow un 3 %.",
+   "title": "Wall Street cierra 2026 con su cuarta caída seguida, pero salva un año de subidas",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+   "id": "n20261231-wall-street-cierre-2026"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T20:52:00Z",
+   "sentiment": "bajista",
+   "source": "Wolf Street (vía FinWire)",
+   "summary": "El de 30 años sube 11 puntos básicos en el día y 34 desde mediados de diciembre. El de 20 años llega al 5,62 %.",
+   "title": "El bono de EE. UU. a 10 años acaba el año en torno al 5,21 % y el de 30 años en el 5,58 %",
+   "url": "https://finwire.io/news/forex-news/long-term-treasury-yields-spike-20-year-treasury-yield-to-562-10-year-to-521-makes-for-a-peculiar-se",
+   "id": "n20261231-bono-10-anos-521"
+  },
   {
    "category": "macro",
    "importance": "alta",
@@ -5305,50 +5353,6 @@
    "title": "El euríbor apenas se mueve y queda en el 3,369 %",
    "url": "https://www.euribor.com.es/2026/12/24/euribor-casi-mueve/",
    "id": "n20261224-euribor-3369"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T11:00:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "Es el precio a las 12:00 (hora de Madrid), frente a 3.616,99 $ en el cierre anterior.",
-   "title": "El oro amplía su rebote y sube un 0,84 %, hasta 3.647 $ por onza",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html",
-   "id": "n20261224-oro-3647"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T10:42:00Z",
-   "sentiment": "alcista",
-   "source": "Reuters (vía Yahoo Finance)",
-   "summary": "A las 11:11 (hora de Madrid) los del Dow y los del Nasdaq 100 avanzan un 0,3 % y los del S&P 500 un 0,22 %, apoyados en la prórroga de la tregua con China.",
-   "title": "Los futuros de Wall Street suben hasta un 0,3 % antes de la sesión corta de Nochebuena",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-   "id": "n20261224-futuros-eeuu-suben-03"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T08:39:43Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía Yahoo Finance)",
-   "summary": "Sería la respuesta a la ley de EE. UU. sobre chips de IA, según dos fuentes citadas por Reuters. Ahora Pekín exige licencia para 7 de los 17 elementos; no hay decisión anunciada.",
-   "title": "China estudia ampliar las restricciones a la exportación de tierras raras, incluida una posible prohibición total",
-   "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
-   "id": "n20261224-china-tierras-raras-veto"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:28:00Z",
-   "sentiment": "neutral",
-   "source": "CNBC",
-   "summary": "Ambas ceden en torno a un punto básico mientras los inversores digieren el PCE de noviembre. El mercado de deuda cierra a las 20:00 (hora de Madrid).",
-   "title": "La rentabilidad del bono de EE. UU. a 30 años baja al 5,41 % y la del 10 años, al 5,01 %",
-   "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-   "id": "n20261224-bonos-eeuu-30a-541"
   }
  ]
 }
