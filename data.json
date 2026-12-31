@@ -23,46 +23,46 @@
     "value": "49.962,51"
    },
    {
-    "change": "+0,08 %",
-    "dir": "up",
+    "change": "−0,41 %",
+    "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.568,10"
+    "value": "19.488,10"
    },
    {
-    "change": "+0,19 %",
-    "dir": "up",
+    "change": "−0,39 %",
+    "dir": "down",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.308,69"
+    "value": "6.286,99"
    },
    {
-    "change": "+1 %",
+    "change": "+0,81 %",
     "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.550 $"
+    "value": "3.549,95 $"
    },
    {
-    "change": "+3,6 %",
+    "change": "+6,05 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "87,37 $"
+    "value": "89,42 $"
    },
    {
-    "change": "+5,6 %",
+    "change": "+4,78 %",
     "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 50.850 $"
+    "value": "51.069 $"
    },
    {
-    "change": "−0,25 %",
-    "dir": "down",
+    "change": "",
+    "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0600"
+    "value": "≈ 1,0590"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,475 %"
+    "value": "5,555 %"
    }
   ],
-  "updatedAt": "2026-12-31T08:10:27Z"
+  "updatedAt": "2026-12-31T12:10:23Z"
  },
  "rates": {
   "items": [
@@ -711,6 +711,10 @@
      {
       "t": "2026-12-31T08:10:27Z",
       "v": 87.37
+     },
+     {
+      "t": "2026-12-31T12:10:23Z",
+      "v": 89.42
      }
     ],
     "unit": "$"
@@ -1201,6 +1205,10 @@
      {
       "t": "2026-12-31T07:15:00Z",
       "v": 50842
+     },
+     {
+      "t": "2026-12-31T12:10:23Z",
+      "v": 51069.3
      }
     ],
     "unit": "$"
@@ -1833,6 +1841,10 @@
      {
       "t": "2026-12-30T21:00:00Z",
       "v": 1.06
+     },
+     {
+      "t": "2026-12-31T11:40:00Z",
+      "v": 1.059
      }
     ],
     "unit": ""
@@ -2323,6 +2335,10 @@
      {
       "t": "2026-12-31T03:31:00Z",
       "v": 3550
+     },
+     {
+      "t": "2026-12-31T11:00:00Z",
+      "v": 3549.95
      }
     ],
     "unit": "$"
@@ -2785,6 +2801,10 @@
      {
       "t": "2026-12-30T16:35:00Z",
       "v": 19568.1
+     },
+     {
+      "t": "2026-12-31T08:00:00Z",
+      "v": 19485.61
      }
     ],
     "unit": ""
@@ -3647,14 +3667,106 @@
      {
       "t": "2026-12-30T22:00:00Z",
       "v": 5.475
+     },
+     {
+      "t": "2026-12-31T12:10:23Z",
+      "v": 5.555
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-31T08:10:27Z"
+  "updatedAt": "2026-12-31T12:10:23Z"
  },
  "news": [
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "Edge Consultancy",
+   "summary": "Al inicio de la sesión el CAC 40 perdía un 0,71 %, el Euro Stoxx 50 un 0,39 %, hasta 6.286,99 puntos, y el Stoxx 600 un 0,21 %. Solo subía el índice británico.",
+   "title": "Las bolsas europeas bajan en su última sesión de 2026, con el CAC 40 a la cabeza",
+   "url": "https://edgeconsultancykw.com/europe-market-wrap-31-december-2026/",
+   "id": "n20261231-europa-baja-cac"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "Arab News",
+   "summary": "La versión no está verificada: el centro de información marítima JMIC atribuye los ataques a proyectiles, no a minas.",
+   "title": "Irán afirma que 13 barcos han chocado con minas cerca de Ormuz en dos noches",
+   "url": "https://arabnews.com/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3018371",
+   "id": "n20261231-ormuz-13-barcos"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "Stock Analysis",
+   "summary": "El alza del petróleo aviva el temor a la inflación. El bono a 30 años sube unos 8 puntos básicos, hasta el 5,555 %.",
+   "title": "El bono de EE. UU. a 10 años sube al 5,15 % y apunta a su mayor cierre anual desde 2000",
+   "url": "https://stockanalysis.com/news/10-year-treasury-yield-year-end-above-5-1-percent",
+   "id": "n20261231-bono-10-anos-515"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T12:10:23Z",
+   "sentiment": "mixto",
+   "source": "CNBC",
+   "summary": "Trump estudia retomar los grandes ataques, según The New York Times, aunque aún no ha decidido. El West Texas sube un 5,9 %, hasta 80,88 $, y el crudo va camino de su mayor alza anual en cinco años.",
+   "title": "El Brent se dispara un 6 %, hasta 89,42 $, por los posibles ataques de EE. UU. a Irán",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "id": "n20261231-brent-6-iran-8942"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T12:10:23Z",
+   "sentiment": "bajista",
+   "source": "Invezz",
+   "summary": "Los del Dow bajan un 0,44 %, los del S&P 500 un 0,36 % y los del Nasdaq 100 un 0,38 %, con el petróleo al alza por Irán. El mercado viene de tres caídas seguidas.",
+   "title": "Los futuros de Wall Street caen en torno a un 0,4 % en la última sesión del año",
+   "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/",
+   "id": "n20261231-futuros-eeuu-petroleo"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T11:40:00Z",
+   "sentiment": "neutral",
+   "source": "FXStreet",
+   "summary": "El índice dólar tocó 107,30 puntos, máximo de 21 meses, y luego cedió hasta unos 107. El euro pierde cerca de un 9 % en 2026, su peor año desde 2015.",
+   "title": "El euro recupera las pérdidas del día y vuelve a 1,0590 $",
+   "url": "https://www.fxstreet.com/news/eur-usd-price-forecast-recovers-early-losses-as-us-dollar-retreats-202612311140",
+   "id": "n20261231-euro-10590-recupera"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T11:09:23Z",
+   "sentiment": "mixto",
+   "source": "Yahoo Finance",
+   "summary": "Es el precio de las 12:00 (hora de Madrid). El metal va camino de su mayor caída anual desde 2013 por las subidas de tipos de la Fed y la fortaleza del dólar.",
+   "title": "El oro sube un 0,81 % y ronda los 3.550 $ por onza en el último día del año",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html",
+   "id": "n20261231-oro-3550-yahoo"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T10:24:47Z",
+   "sentiment": "mixto",
+   "source": "Investing.com",
+   "summary": "La referencia holandesa gana cerca de un 132 % en el año y la británica un 115 %, las mayores subidas de ambas desde 2021.",
+   "title": "El gas europeo sube por la tensión con Irán y cierra 2026 con un alza de en torno al 130 %",
+   "url": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537",
+   "id": "n20261231-gas-europeo-130"
+  },
   {
    "category": "activos",
    "importance": "normal",
@@ -5216,94 +5328,6 @@
    "title": "El dólar se debilita en una sesión con poco volumen y el euro ronda 1,0687 $",
    "url": "https://www.tmgm.com/en-in/analysis/market-news/article/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654",
    "id": "n20261224-dolar-cede-euro-10687"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T06:44:00Z",
-   "sentiment": "alcista",
-   "source": "BBN Times",
-   "summary": "A las 7:44 (hora de Madrid) los del Dow avanzan un 0,32 %, los del S&P 500 un 0,18 % y los del Nasdaq 100 un 0,06 %. La sesión acaba a las 19:00.",
-   "title": "Los futuros de Wall Street suben ligeramente tras la prórroga de la tregua con China",
-   "url": "https://www.bbntimes.com/global-economy/s-p-500-futures-rise-0-18-to-7-455-25-as-us-china-trade-truce-is-extended-what-to-expect-before-the-christmas-eve-close",
-   "id": "n20261224-futuros-eeuu-tregua"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T04:43:00Z",
-   "sentiment": "alcista",
-   "source": "FXEmpire",
-   "summary": "El metal se aleja de los mínimos de la semana con un dólar algo más débil, pese a que el mercado sigue esperando otra subida de tipos de la Fed en enero.",
-   "title": "El oro sube un 0,4 %, hasta 3.638 $ por onza",
-   "url": "https://fxempire.com/forecasts/article/gold-xauusd-silver-price-forecast-gold-breaks-trendline-is-3688-49-next-1654915",
-   "id": "n20261224-oro-3638"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T21:10:32Z",
-   "sentiment": "mixto",
-   "source": "Yahoo Finance",
-   "summary": "Los contratos vencen el viernes en Deribit, con poca liquidez por el festivo. Los ETF al contado de EE. UU. perdieron 293,9 millones de dólares entre el lunes y el martes.",
-   "title": "El bitcoin afronta en Navidad un vencimiento de opciones de unos 9.600 millones de dólares",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-9-6-billion-143300205.html",
-   "id": "n20261223-bitcoin-vencimiento-opciones"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T21:10:32Z",
-   "sentiment": "neutral",
-   "source": "ActionForex",
-   "summary": "La herramienta FedWatch de CME marca lo mismo que antes del dato para la reunión del 26-27 de enero. La inflación subyacente del 3,4 % coincidió con lo esperado.",
-   "title": "El PCE no mueve las apuestas: el mercado mantiene en torno al 85 % la probabilidad de que la Fed suba tipos en enero",
-   "url": "https://www.actionforex.com/action-insight/market-overview/665096-markets-shrug-off-us-pce-and-canada-gdp-as-fed-hike-and-boc-hold-bets-stand-firm/",
-   "id": "n20261223-fedwatch-85-tras-pce"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T21:01:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "El S&P 500 avanza en torno a un 0,8 %, hasta unos 7.378 puntos, y el Dow Jones un 0,6 %, pese al repunte de la inflación PCE. Este jueves la sesión termina a las 19:00 (hora de Madrid).",
-   "title": "Wall Street sube con el rebote tecnológico: el Nasdaq gana un 1,1 % y el Dow supera los 50.000 puntos",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "id": "n20261223-wall-street-cierre-rebote"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T19:30:00Z",
-   "sentiment": "bajista",
-   "source": "Global Eye 24",
-   "summary": "El West Texas baja un 3,62 %, hasta 81,29 $. Pesan las palabras de Trump, que descarta una acción inmediata contra Irán, y la subida inesperada de los inventarios de crudo de EE. UU.",
-   "title": "El Brent cierra con una caída del 3,46 %, en 90,65 $ por barril",
-   "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746",
-   "id": "n20261223-brent-cierre-9065"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T17:10:33Z",
-   "sentiment": "bajista",
-   "source": "BOE Report",
-   "summary": "La EIA los sitúa en 423,3 millones, cuando se esperaba un descenso de 764.000. El Brent cede en torno a un 2,6 %, hasta unos 91,5 $.",
-   "title": "Los inventarios de crudo de EE. UU. suben por sorpresa en 828.000 barriles",
-   "url": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/",
-   "id": "n20261223-eia-inventarios-828000"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T17:10:33Z",
-   "sentiment": "alcista",
-   "source": "finanzen.at",
-   "summary": "El índice de la eurozona acaba en 6.241,59 puntos. La caída del petróleo, tras descartar Trump nuevos planes de ataque contra Irán, apoya a las bolsas.",
-   "title": "El DAX sube un 1,4 % hasta 26.306 puntos y el Euro Stoxx 50 gana un 1,11 %",
-   "url": "https://finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036",
-   "id": "n20261223-dax-26306-eurostoxx-6241"
   }
  ]
 }
