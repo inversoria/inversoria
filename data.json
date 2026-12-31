@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,79 %",
+    "change": "−0,83 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.739"
+    "value": "24.729,82"
    },
    {
-    "change": "−0,80 %",
+    "change": "−0,84 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.334"
+    "value": "7.331,44"
    },
    {
-    "change": "−0,90 %",
+    "change": "−0,98 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 50.001"
+    "value": "49.962,51"
    },
    {
     "change": "+0,08 %",
@@ -37,32 +37,32 @@
     "value": "6.308,69"
    },
    {
-    "change": "−0,45 %",
-    "dir": "down",
+    "change": "+1 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "≈ 3.525 $"
+    "value": "≈ 3.550 $"
    },
    {
-    "change": "−2,62 %",
-    "dir": "down",
+    "change": "+3,6 %",
+    "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "87,03 $"
+    "value": "87,37 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+5,6 %",
+    "dir": "up",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "≈ 48.300 $"
+    "value": "≈ 50.850 $"
    },
    {
-    "change": "−0,06 %",
+    "change": "−0,25 %",
     "dir": "down",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "1,0618"
+    "value": "≈ 1,0600"
    },
    {
     "change": "",
@@ -76,10 +76,10 @@
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,47 %"
+    "value": "5,475 %"
    }
   ],
-  "updatedAt": "2026-12-30T21:10:33Z"
+  "updatedAt": "2026-12-31T08:10:27Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 84,
+    "meter": 85,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 84 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 % (CME FedWatch, según Reuters el 30 dic.); otras fuentes del día dan entre un 83 % y un 85 %. El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 84 %"
+    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, sin cambios tras las actas de la Fed (CME FedWatch, el 30 dic.). El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 85 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -120,18 +120,10 @@
     "value": "3,366 %"
    }
   ],
-  "updatedAt": "2026-12-30T21:10:33Z"
+  "updatedAt": "2026-12-31T08:10:27Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Previsión: entre 49,3 y 49,5 según la fuente, frente al 49,4 de noviembre. También se publica el PMI no manufacturero (previsión y anterior: 49,7).",
-    "region": "China",
-    "time": "02:30",
-    "title": "PMI manufacturero oficial (diciembre)"
-   },
    {
     "date": "2026-12-31",
     "importance": "normal",
@@ -177,6 +169,13 @@
     "title": "PMI manufacturero final (diciembre)"
    },
    {
+    "date": "2027-01-04",
+    "importance": "normal",
+    "note": "Lo sitúa ese día el calendario de LiteFinance; sin consenso disponible. El PMI oficial, publicado el 31 de diciembre, fue de 49,5.",
+    "region": "China",
+    "title": "PMI manufacturero privado (diciembre)"
+   },
+   {
     "date": "2027-01-05",
     "importance": "alta",
     "note": "Algún calendario lo sitúa el día 6; sin consenso disponible.",
@@ -187,7 +186,7 @@
    {
     "date": "2027-01-05",
     "importance": "normal",
-    "note": "Algún calendario lo sitúa el día 4; sin consenso disponible.",
+    "note": "Previsión: 55,0, frente al 55,4 de noviembre (Admiral Markets). Algún calendario lo sitúa el día 4.",
     "region": "EE. UU.",
     "time": "16:00",
     "title": "ISM manufacturero (diciembre)"
@@ -195,10 +194,17 @@
    {
     "date": "2027-01-05",
     "importance": "normal",
-    "note": "Dato de noviembre; sin consenso disponible.",
+    "note": "Dato de noviembre. Previsión: 7,75 millones, frente a los 7,739 millones anteriores (Admiral Markets).",
     "region": "EE. UU.",
     "time": "16:00",
     "title": "Vacantes de empleo JOLTS"
+   },
+   {
+    "date": "2027-01-05",
+    "importance": "normal",
+    "note": "Dato mensual de paro registrado; sin consenso disponible.",
+    "region": "España",
+    "title": "Paro registrado (diciembre)"
    },
    {
     "date": "2027-01-06",
@@ -211,15 +217,22 @@
    {
     "date": "2027-01-06",
     "importance": "normal",
-    "note": "Anticipo del informe oficial de empleo del día 8; sin consenso disponible.",
+    "note": "Previsión: 76.000 empleos (Finviz). Anticipo del informe oficial de empleo del día 8.",
     "region": "EE. UU.",
     "time": "14:15",
     "title": "Empleo privado ADP (diciembre)"
    },
    {
+    "date": "2027-01-06",
+    "importance": "normal",
+    "note": "Sin consenso disponible. El PMI no manufacturero oficial fue de 50,0 en diciembre.",
+    "region": "China",
+    "title": "PMI de servicios (diciembre)"
+   },
+   {
     "date": "2027-01-07",
     "importance": "normal",
-    "note": "Algún calendario lo sitúa el día 5 o el 6; sin consenso disponible.",
+    "note": "Previsión: 55,3, frente al 55,8 de noviembre (Admiral Markets). Algún calendario lo sitúa el día 5 o el 6.",
     "region": "EE. UU.",
     "time": "16:00",
     "title": "ISM de servicios (diciembre)"
@@ -230,6 +243,20 @@
     "note": "Dato mensual de Eurostat; sin consenso disponible.",
     "region": "Eurozona",
     "title": "Tasa de paro"
+   },
+   {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "Alemania",
+    "title": "Ventas minoristas"
+   },
+   {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "Balanza comercial"
    },
    {
     "date": "2027-01-08",
@@ -245,6 +272,13 @@
     "note": "Dato mensual de Eurostat; sin consenso disponible.",
     "region": "Eurozona",
     "title": "Ventas minoristas"
+   },
+   {
+    "date": "2027-01-08",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "Confianza del consumidor de la Universidad de Michigan (preliminar, enero)"
    },
    {
     "date": "2027-01-13",
@@ -277,7 +311,7 @@
    {
     "date": "2027-01-27",
     "importance": "alta",
-    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 84 % de probabilidad a otra subida de 25 pb.",
+    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 85 % de probabilidad a otra subida de 25 pb.",
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
@@ -291,7 +325,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-30T21:10:33Z"
+  "updatedAt": "2026-12-31T08:10:27Z"
  },
  "history": {
   "series": {
@@ -669,6 +703,14 @@
      {
       "t": "2026-12-30T19:30:00Z",
       "v": 87.03
+     },
+     {
+      "t": "2026-12-31T01:15:00Z",
+      "v": 86.33
+     },
+     {
+      "t": "2026-12-31T08:10:27Z",
+      "v": 87.37
      }
     ],
     "unit": "$"
@@ -1151,6 +1193,14 @@
      {
       "t": "2026-12-30T19:05:00Z",
       "v": 48300
+     },
+     {
+      "t": "2026-12-31T01:06:00Z",
+      "v": 51372
+     },
+     {
+      "t": "2026-12-31T07:15:00Z",
+      "v": 50842
      }
     ],
     "unit": "$"
@@ -1509,6 +1559,10 @@
      {
       "t": "2026-12-30T20:55:00Z",
       "v": 50000.68
+     },
+     {
+      "t": "2026-12-30T21:00:00Z",
+      "v": 49962.51
      }
     ],
     "unit": ""
@@ -1775,6 +1829,10 @@
      {
       "t": "2026-12-30T17:10:24Z",
       "v": 1.0618
+     },
+     {
+      "t": "2026-12-30T21:00:00Z",
+      "v": 1.06
      }
     ],
     "unit": ""
@@ -2261,6 +2319,10 @@
      {
       "t": "2026-12-30T17:33:00Z",
       "v": 3525
+     },
+     {
+      "t": "2026-12-31T03:31:00Z",
+      "v": 3550
      }
     ],
     "unit": "$"
@@ -3053,6 +3115,10 @@
      {
       "t": "2026-12-30T20:55:00Z",
       "v": 24739.44
+     },
+     {
+      "t": "2026-12-30T21:00:00Z",
+      "v": 24729.82
      }
     ],
     "unit": ""
@@ -3403,6 +3469,10 @@
      {
       "t": "2026-12-30T20:55:00Z",
       "v": 7333.97
+     },
+     {
+      "t": "2026-12-30T21:00:00Z",
+      "v": 7331.44
      }
     ],
     "unit": ""
@@ -3573,14 +3643,117 @@
      {
       "t": "2026-12-30T12:10:23Z",
       "v": 5.474
+     },
+     {
+      "t": "2026-12-30T22:00:00Z",
+      "v": 5.475
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-30T21:10:33Z"
+  "updatedAt": "2026-12-31T08:10:27Z"
  },
  "news": [
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T08:10:27Z",
+   "sentiment": "mixto",
+   "source": "Investing.com",
+   "summary": "El índice dólar ronda los 107 puntos y gana cerca de un 8,8 % en 2026. El yen sigue cerca de niveles que ya llevaron a Japón a intervenir.",
+   "title": "El dólar va camino de su mejor año desde 2015",
+   "url": "https://uk.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5056021",
+   "id": "n20261231-dolar-mejor-ano-2015"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T08:10:27Z",
+   "sentiment": "alcista",
+   "source": "The National",
+   "summary": "Los hutíes pidieron evacuar un rascacielos comercial de la capital saudí. La variación se calcula sobre un cierre inferior a los 87,03 $ publicados el miércoles.",
+   "title": "El Brent sube más de un 3 %, hasta 87,37 $, tras la amenaza hutí contra una torre de Riad",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/",
+   "id": "n20261231-brent-riad-8737"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T08:00:00Z",
+   "sentiment": "bajista",
+   "source": "El Economista",
+   "summary": "Venía de nueve subidas seguidas y de cerrar el miércoles en 19.568,10 puntos. La Bolsa española cierra hoy a las 14:00.",
+   "title": "El Ibex 35 abre su última sesión del año con una caída del 0,4 %",
+   "url": "https://www.eleconomista.es/flash/20261231/",
+   "id": "n20261231-ibex-abre-04"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T04:10:00Z",
+   "sentiment": "neutral",
+   "source": "The Standard",
+   "summary": "Cede un 0,04 % en una jornada de media sesión, con fuertes subidas de las mineras. Las bolsas de Japón y Corea del Sur están cerradas.",
+   "title": "El Hang Seng cierra su última sesión de 2026 casi plano, en 22.713 puntos",
+   "url": "https://www.thestandard.com.hk/finance/article/352763/Hang-Seng-ends-final-2026-session-down-10-points-mining-stocks-surge",
+   "id": "n20261231-hang-seng-cierre-2026"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T03:31:00Z",
+   "sentiment": "mixto",
+   "source": "FXStreet",
+   "summary": "Había bajado hasta cerca de 3.510 $ después de las actas de la Fed. Va camino de su mayor caída anual desde 2013, de alrededor del 18 %.",
+   "title": "El oro rebota en torno a un 1 % y supera los 3.550 $ tras tocar mínimos de un mes",
+   "url": "https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-rebounds-1-on-final-day-of-2026-will-it-last-202612310331",
+   "id": "n20261231-oro-rebota-3550"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T01:30:00Z",
+   "sentiment": "mixto",
+   "source": "WKZO",
+   "summary": "Coincide con lo previsto por Reuters y mejora el 49,4 de noviembre. El PMI no manufacturero sube de 49,7 a 50,0, justo en el nivel que separa contracción y expansión.",
+   "title": "El PMI manufacturero de China sube a 49,5 en diciembre, pero sigue en contracción",
+   "url": "https://wkzo.com/2026/12/30/chinas-factory-sector-extends-contraction-in-december-pmi-shows/",
+   "id": "n20261231-pmi-china-495"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T01:06:00Z",
+   "sentiment": "alcista",
+   "source": "Cointelegraph (vía TradingView)",
+   "summary": "Llegó a subir cerca de un 7 % en 24 horas y luego cedió hasta unos 50.850 $. Aun así, cae en torno a un 41 % en 2026.",
+   "title": "El bitcoin supera los 51.000 $ tras liquidarse unos 350 millones de dólares en apuestas bajistas",
+   "url": "https://www.tradingview.com/news/cointelegraph:dbba66091094b:0-bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated/",
+   "id": "n20261231-bitcoin-51000-cortos"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T23:43:00Z",
+   "sentiment": "bajista",
+   "source": "Bloomberg",
+   "summary": "Aún no hay una decisión y sus asesores están divididos. Una respuesta iraní podría encarecer la energía y añadir presión a la inflación.",
+   "title": "Trump estudia retomar los grandes ataques contra Irán, según The New York Times",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+   "id": "n20261230-trump-ataques-iran"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-30T21:42:25Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Son los datos oficiales del miércoles: el Dow baja un 0,98 %, hasta 49.962,51 puntos, el S&P 500 un 0,84 %, hasta 7.331,44, y el Nasdaq un 0,83 %, hasta 24.729,82.",
+   "title": "El Dow pierde los 50.000 puntos al cierre y Wall Street suma tres caídas seguidas",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+   "id": "n20261230-wall-street-cierre-oficial-7331"
+  },
   {
    "category": "mercados",
    "importance": "alta",
@@ -5131,105 +5304,6 @@
    "title": "El DAX sube un 1,4 % hasta 26.306 puntos y el Euro Stoxx 50 gana un 1,11 %",
    "url": "https://finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036",
    "id": "n20261223-dax-26306-eurostoxx-6241"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T17:10:33Z",
-   "sentiment": "bajista",
-   "source": "Bitcoin Magazine",
-   "summary": "Pasa de unos 47.308 $ antes de la publicación a 46.829 $ y devuelve parte de la subida del martes.",
-   "title": "El bitcoin baja de los 47.000 $ tras el dato de inflación PCE",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-   "id": "n20261223-bitcoin-46800-pce"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T16:35:00Z",
-   "sentiment": "alcista",
-   "source": "elEconomista",
-   "summary": "El selectivo termina en torno a 19.464 puntos, con Grifols entre los valores más alcistas, tras rozar los 19.500 durante la sesión.",
-   "title": "El Ibex 35 cierra con un alza del 0,85 % y encadena su quinta subida seguida",
-   "url": "https://eleconomista.es/flash/20261223",
-   "id": "n20261223-ibex-cierre-quinta-subida"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T15:32:00Z",
-   "sentiment": "alcista",
-   "source": "Invezz",
-   "summary": "La acción ronda los 150,66 $ en la primera hora de sesión. Jefferies la nombra su valor preferido, con precio objetivo de 165 $.",
-   "title": "Anthropic rebota más de un 9 % en bolsa tras dos días de fuertes caídas",
-   "url": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
-   "id": "n20261223-anthropic-rebota-9"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T15:30:00Z",
-   "sentiment": "neutral",
-   "source": "The Washington Post",
-   "summary": "A las 16:30 (hora de Madrid) el Dow Jones sube 69 puntos, un 0,1 %, el Nasdaq avanza un 0,2 % y el S&P 500 apenas varía.",
-   "title": "Wall Street cotiza casi plano tras el PCE en su última sesión completa de la semana",
-   "url": "https://www.washingtonpost.com/business/2026/12/23/stock-markets-ai-earnings-oil-chips/20a25220-fe92-11f1-80de-af242cb53285_story.html",
-   "id": "n20261223-wall-street-plano-pce"
-  },
-  {
-   "category": "macro",
-   "importance": "alerta",
-   "publishedAt": "2026-12-23T15:00:00Z",
-   "sentiment": "bajista",
-   "source": "Reuters (vía Investing.com)",
-   "summary": "Caen un 11,1 % en noviembre, cuando se esperaban unas 650.000 en tasa anual. El dato de octubre se revisa a la baja, de 701.000 a 632.000.",
-   "title": "Las ventas de viviendas nuevas en EE. UU. se hunden a 562.000, mínimo desde septiembre de 2022",
-   "url": "https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
-   "id": "n20261223-ventas-viviendas-562000"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T13:30:00Z",
-   "sentiment": "bajista",
-   "source": "Yahoo Finance",
-   "summary": "El índice general supera el 3,7 % previsto. El PIB del tercer trimestre se confirma en un 4,3 % anualizado, sin cambios.",
-   "title": "La inflación PCE de EE. UU. se queda en el 3,8 % y la subyacente sube al 3,4 %, máximo desde 2023",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "id": "n20261223-pce-noviembre-38"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T13:30:00Z",
-   "sentiment": "mixto",
-   "source": "uCapital",
-   "summary": "Es el primer descenso tras cinco meses de subidas; se esperaba una caída de entre el 0,6 % y el 0,7 %. Las peticiones semanales de paro repiten en 181.000, por debajo de las 190.000 previstas.",
-   "title": "Los pedidos de bienes duraderos caen un 1,6 % en EE. UU., más del doble de lo previsto",
-   "url": "https://ucapital.com/en/news/macro/us-durable-goods-orders-fall-november-gdp-6b2bdd8f422ffeeb5cdc1018",
-   "id": "n20261223-bienes-duraderos-16"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-23T12:11:39Z",
-   "sentiment": "alcista",
-   "source": "Capital / Benzinga España",
-   "summary": "El selectivo marca 19.475,8 puntos y va camino de su quinta subida seguida, impulsado por la banca; Repsol cae con el petróleo.",
-   "title": "El Ibex 35 sube un 0,91 % a media sesión y roza los 19.500 puntos",
-   "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-35-sube-un-0-91-a-media-sesion-y-roza-los-19-500-puntos/244373",
-   "id": "n20261223-ibex-media-sesion-19475"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-23T12:11:39Z",
-   "sentiment": "alcista",
-   "source": "GuruFocus (cita a The New York Times)",
-   "summary": "Lo publica The New York Times: sería cerca de un tercio de las ventas previstas de Nvidia. Las acciones de ambas suben antes de la apertura.",
-   "title": "SpaceX prevé comprar unos 250.000 millones de dólares en chips de Nvidia en 2027",
-   "url": "https://www.gurufocus.com/news/9268863/spacex-spcx-eyes-250b-nvidia-chip-buy-in-2027",
-   "id": "n20261223-spacex-nvidia-250000"
   }
  ]
 }
