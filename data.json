@@ -2,60 +2,60 @@
  "quotes": {
   "items": [
    {
-    "change": "−0,83 %",
+    "change": "−1,51 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "24.729,82"
+    "value": "24.355,75"
    },
    {
-    "change": "−0,84 %",
+    "change": "−1,2 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "7.331,44"
+    "value": "≈ 7.240,60"
    },
    {
-    "change": "−0,98 %",
+    "change": "−1,1 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "49.962,51"
+    "value": "≈ 49.402"
    },
    {
-    "change": "−0,41 %",
+    "change": "−0,24 %",
     "dir": "down",
     "key": "ibex",
     "name": "Ibex 35",
-    "value": "19.488,10"
+    "value": "19.522,10"
    },
    {
-    "change": "−0,39 %",
+    "change": "−0,17 %",
     "dir": "down",
     "key": "eurostoxx",
     "name": "Euro Stoxx 50",
-    "value": "6.286,99"
+    "value": "6.300,81"
    },
    {
-    "change": "+0,81 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.549,95 $"
+    "value": "3.573 $"
    },
    {
-    "change": "+6,05 %",
+    "change": "+5,8 %",
     "dir": "up",
     "key": "brent",
     "name": "Brent",
-    "value": "89,42 $"
+    "value": "89,24 $"
    },
    {
-    "change": "+4,78 %",
-    "dir": "up",
+    "change": "",
+    "dir": "flat",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "51.069 $"
+    "value": "50.823 $"
    },
    {
     "change": "",
@@ -69,17 +69,17 @@
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "≈ 107"
+    "value": "107,11"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "us30y",
     "name": "Bono EE. UU. 30 años",
-    "value": "5,555 %"
+    "value": "≈ 5,58 %"
    }
   ],
-  "updatedAt": "2026-12-31T12:10:23Z"
+  "updatedAt": "2026-12-31T17:10:32Z"
  },
  "rates": {
   "items": [
@@ -89,10 +89,10 @@
     "value": "4,00–4,25 %"
    },
    {
-    "meter": 85,
+    "meter": 88,
     "name": "FedWatch · subida en enero de 2027",
-    "note": "El mercado da un 85 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, sin cambios tras las actas de la Fed (CME FedWatch, el 30 dic.). El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
-    "value": "≈ 85 %"
+    "note": "El mercado da casi un 88 % de probabilidad a otra subida de 25 pb el 27 de enero, hasta el 4,25–4,50 %, frente al 85 % anterior (CME FedWatch, vía FXStreet, el 31 dic.). El PCE de noviembre fue del 3,8 % interanual el general y del 3,4 % el subyacente.",
+    "value": "≈ 88 %"
    },
    {
     "name": "BCE · facilidad de depósito",
@@ -116,42 +116,27 @@
    },
    {
     "name": "Euríbor 12 meses (diario)",
-    "note": "Dato del 30 dic.: segunda bajada seguida, desde el 3,373 % del día 29. La media de diciembre queda en el 3,333 % (provisional hasta que la confirme el Banco de España), máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025.",
-    "value": "3,366 %"
+    "note": "Dato del 31 dic.: tercera bajada seguida, desde el 3,366 % del día 30. La media de diciembre queda en el 3,335 %, máximo desde julio de 2024, frente al 3,314 % de noviembre y al 2,267 % de diciembre de 2025; falta la confirmación oficial del Banco de España.",
+    "value": "3,338 %"
    }
   ],
-  "updatedAt": "2026-12-31T08:10:27Z"
+  "updatedAt": "2026-12-31T17:10:32Z"
  },
  "agenda": {
   "items": [
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Previsión: entre 185.000 y 190.000 según la fuente, frente a las 181.000 anteriores. El mercado de deuda cierra a las 20:00.",
-    "region": "EE. UU.",
-    "time": "14:30",
-    "title": "Peticiones semanales de subsidio por desempleo"
-   },
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Los mercados de BME cierran a las 14:00.",
-    "region": "España",
-    "title": "Nochevieja: media sesión en la Bolsa española"
-   },
-   {
-    "date": "2026-12-31",
-    "importance": "normal",
-    "note": "Terminaron el año el 30 de diciembre y reabren el 4 de enero.",
-    "region": "Asia",
-    "title": "Bolsas de Japón y Corea del Sur cerradas"
-   },
    {
     "date": "2027-01-01",
     "importance": "normal",
     "note": "Cerradas las bolsas de EE. UU. y Europa.",
     "region": "Global",
     "title": "Año Nuevo: mercados cerrados"
+   },
+   {
+    "date": "2027-01-01",
+    "importance": "normal",
+    "note": "Subirá al 30 % el 1 de enero de 2028, según la proclamación firmada por Trump el 30 de diciembre.",
+    "region": "EE. UU.",
+    "title": "Entra en vigor el arancel del 15 % al cobre refinado"
    },
    {
     "date": "2027-01-02",
@@ -311,7 +296,7 @@
    {
     "date": "2027-01-27",
     "importance": "alta",
-    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 85 % de probabilidad a otra subida de 25 pb.",
+    "note": "Primera reunión de 2027, tras la subida de diciembre al 4,00–4,25 %; el mercado da en torno a un 88 % de probabilidad a otra subida de 25 pb.",
     "region": "EE. UU.",
     "time": "20:00",
     "title": "Decisión de tipos de la Fed (reunión del 26-27 de enero)"
@@ -325,7 +310,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-31T08:10:27Z"
+  "updatedAt": "2026-12-31T17:10:32Z"
  },
  "history": {
   "series": {
@@ -715,6 +700,10 @@
      {
       "t": "2026-12-31T12:10:23Z",
       "v": 89.42
+     },
+     {
+      "t": "2026-12-31T14:27:00Z",
+      "v": 89.24
      }
     ],
     "unit": "$"
@@ -1209,6 +1198,10 @@
      {
       "t": "2026-12-31T12:10:23Z",
       "v": 51069.3
+     },
+     {
+      "t": "2026-12-31T13:45:00Z",
+      "v": 50823.2
      }
     ],
     "unit": "$"
@@ -1571,6 +1564,14 @@
      {
       "t": "2026-12-30T21:00:00Z",
       "v": 49962.51
+     },
+     {
+      "t": "2026-12-31T14:56:00Z",
+      "v": 49637.55
+     },
+     {
+      "t": "2026-12-31T17:10:32Z",
+      "v": 49402
      }
     ],
     "unit": ""
@@ -2339,6 +2340,10 @@
      {
       "t": "2026-12-31T11:00:00Z",
       "v": 3549.95
+     },
+     {
+      "t": "2026-12-31T14:55:00Z",
+      "v": 3573
      }
     ],
     "unit": "$"
@@ -2805,6 +2810,10 @@
      {
       "t": "2026-12-31T08:00:00Z",
       "v": 19485.61
+     },
+     {
+      "t": "2026-12-31T13:00:00Z",
+      "v": 19522.1
      }
     ],
     "unit": ""
@@ -3139,6 +3148,10 @@
      {
       "t": "2026-12-30T21:00:00Z",
       "v": 24729.82
+     },
+     {
+      "t": "2026-12-31T16:56:00Z",
+      "v": 24355.75
      }
     ],
     "unit": ""
@@ -3493,6 +3506,10 @@
      {
       "t": "2026-12-30T21:00:00Z",
       "v": 7331.44
+     },
+     {
+      "t": "2026-12-31T17:10:32Z",
+      "v": 7240.6
      }
     ],
     "unit": ""
@@ -3671,14 +3688,106 @@
      {
       "t": "2026-12-31T12:10:23Z",
       "v": 5.555
+     },
+     {
+      "t": "2026-12-31T17:10:32Z",
+      "v": 5.58
      }
     ],
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-31T12:10:23Z"
+  "updatedAt": "2026-12-31T17:10:32Z"
  },
  "news": [
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T17:10:32Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "El petróleo caro reaviva el temor a la inflación. El bono va camino de acabar el año por encima del 5 % por primera vez desde 2001, según CNBC.",
+   "title": "El bono de EE. UU. a 10 años llega al 5,177 %, más de 12 puntos básicos arriba en el día",
+   "url": "https://cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "id": "n20261231-bono-10-anos-5177"
+  },
+  {
+   "category": "mercados",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T17:10:32Z",
+   "sentiment": "mixto",
+   "source": "dpa-AFX (vía Finanzen.net)",
+   "summary": "El Euro Stoxx 50 baja un 0,17 % en el día, hasta 6.300,81 puntos, y gana casi un 9 % en 2026. El FTSE 100 sube un 0,05 %, hasta 10.954,15 puntos.",
+   "title": "Las bolsas europeas cierran su cuarto año seguido de subidas",
+   "url": "https://www.finanzen.net/nachricht/aktien/aktien-europa-schluss-wenig-veraendert-erfreuliches-2026-16139502",
+   "id": "n20261231-europa-cierre-anual"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T17:10:32Z",
+   "sentiment": "bajista",
+   "source": "CNBC",
+   "summary": "El Dow baja un 1,1 %, el S&P 500 un 1,2 % y el Nasdaq un 1,5 %, con la sesión aún abierta. Pesan el petróleo y el alza de las rentabilidades de la deuda; sería la cuarta caída seguida del S&P 500.",
+   "title": "Wall Street amplía las caídas: el Dow pierde unos 560 puntos en la última sesión del año",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "id": "n20261231-wall-street-cae-560"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T17:10:32Z",
+   "sentiment": "mixto",
+   "source": "Quartz",
+   "summary": "Subirá al 30 % en 2028. El cobre se dispara en EE. UU. y suben las mineras: Antofagasta gana más de un 6 % en Londres.",
+   "title": "Trump impone un arancel del 15 % al cobre refinado desde el 1 de enero",
+   "url": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126",
+   "id": "n20261231-arancel-cobre-15"
+  },
+  {
+   "category": "bancos",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T17:10:32Z",
+   "sentiment": "bajista",
+   "source": "Euribordiario",
+   "summary": "El dato diario baja al 3,338 %, su tercer descenso seguido. La media supera el 3,314 % de noviembre y falta la confirmación del Banco de España.",
+   "title": "El euríbor cierra diciembre con una media del 3,335 % y encarece las hipotecas variables",
+   "url": "https://www.euribordiario.es/noticias/euribor-cierre-diciembre-2026-media-definitiva-3335",
+   "id": "n20261231-euribor-diciembre-3335"
+  },
+  {
+   "category": "bancos",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T15:30:00Z",
+   "sentiment": "bajista",
+   "source": "FXStreet",
+   "summary": "Estaba en el 85 %, según la herramienta CME FedWatch. El índice dólar ronda los 107,11 puntos y la libra, los 1,27 $.",
+   "title": "La probabilidad de que la Fed suba tipos en enero alcanza casi el 88 %",
+   "url": "https://www.fxstreet.com/news/british-pound-set-for-2026-loss-as-fed-hike-odds-jump-to-88-202612311530",
+   "id": "n20261231-fedwatch-88"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2026-12-31T13:30:00Z",
+   "sentiment": "mixto",
+   "source": "Reuters (vía Yahoo Finance)",
+   "summary": "Son 6.000 más que la semana anterior; el sondeo de Reuters preveía 190.000. Los ciberataques a los portales de varios estados han frenado la tramitación de solicitudes, así que el dato podría subir después.",
+   "title": "Las peticiones de subsidio por desempleo en EE. UU. suben a 188.000, menos de lo previsto por Reuters",
+   "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+   "id": "n20261231-paro-semanal-188000"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T13:00:00Z",
+   "sentiment": "mixto",
+   "source": "PressDigital",
+   "summary": "Cede un 0,24 % en la última sesión, pero suma cuatro años seguidos al alza. Repsol es el mejor valor del índice en 2026, con una subida del 84,93 %.",
+   "title": "El Ibex 35 cierra 2026 en 19.522,10 puntos y gana un 12,79 % en el año",
+   "url": "https://www.pressdigital.es/articulo/economia/2026-12-31/6150875-ibex-35-cierra-2026-alza-1279-encadena-cuatro-ejercicios-consecutivos-subidas",
+   "id": "n20261231-ibex-cierre-19522"
+  },
   {
    "category": "mercados",
    "importance": "normal",
@@ -5240,94 +5349,6 @@
    "title": "La rentabilidad del bono de EE. UU. a 30 años baja al 5,41 % y la del 10 años, al 5,01 %",
    "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
    "id": "n20261224-bonos-eeuu-30a-541"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T08:10:29Z",
-   "sentiment": "alcista",
-   "source": "Global Banking & Finance",
-   "summary": "El consorcio subió el miércoles su propuesta «final» a 40 libras por acción. El plazo para una oferta en firme pasa al 15 de enero; Imperial controla en torno al 50 % de la española Logista.",
-   "title": "Imperial Brands se inclina por aceptar la oferta de 30.060 millones de libras de Altria y Japan Tobacco",
-   "url": "https://www.globalbankingandfinance.com/imperial-brands-consider-38-billion-takeover-offer-altria/",
-   "id": "n20261224-imperial-altria-japan-tobacco"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:10:29Z",
-   "sentiment": "neutral",
-   "source": "The Sunday Guardian",
-   "summary": "En las últimas 24 horas se ha movido entre unos 45.500 y 49.483 $. El viernes a las 9:00 (hora de Madrid) vencen contratos por unos 9.000-10.000 millones de dólares.",
-   "title": "El bitcoin se mantiene en torno a 47.100 $ en la víspera del gran vencimiento de opciones",
-   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-24-2026-btc-trades-at-47142-4378-lakh-will-bitcoin-surge-higher-or-face-another-price-correction-check-latest-cryptocurrency-market-trends-more-340242/",
-   "id": "n20261224-bitcoin-47142"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T08:10:29Z",
-   "sentiment": "alcista",
-   "source": "NBC News",
-   "summary": "El anuncio, por sorpresa, lo hizo el secretario del Tesoro, Scott Bessent; la tregua vencía el 10 de enero. Sigue pendiente si Trump firma la ley que limita la venta de chips avanzados a China.",
-   "title": "EE. UU. y China prorrogan seis meses su tregua comercial, hasta el 10 de julio de 2027",
-   "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
-   "id": "n20261224-tregua-eeuu-china"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:10:29Z",
-   "sentiment": "alcista",
-   "source": "AP (vía WTOP)",
-   "summary": "Durante la sesión, el Nikkei avanza un 0,5 %, hasta 60.517 puntos, y el Kospi un 0,6 %, hasta 5.252. TSMC sube un 2,7 % y Samsung, un 1,4 %.",
-   "title": "Las bolsas asiáticas suben con la tregua comercial y los chips: Taiwán gana un 1,9 %",
-   "url": "https://wtop.com/world/2026/12/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
-   "id": "n20261224-asia-sube-tregua"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:10:29Z",
-   "sentiment": "bajista",
-   "source": "HDFC Sky",
-   "summary": "El West Texas baja un 0,2 %, hasta 81,1 $. El miércoles el Brent ya había caído un 3,46 %.",
-   "title": "El Brent cede un 0,5 %, hasta 90,2 $, al enfriarse el temor a un ataque a Irán",
-   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease",
-   "id": "n20261224-brent-9020"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:05:00Z",
-   "sentiment": "alcista",
-   "source": "MLQ",
-   "summary": "En los primeros compases marca 658,47 puntos; el FTSE 100 avanza un 0,30 % y el CAC 40 un 0,18 %, con muy poco volumen. Fráncfort no abre.",
-   "title": "Las bolsas europeas suben ligeramente en Nochebuena: el Stoxx 600 gana un 0,21 %",
-   "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/",
-   "id": "n20261224-bolsas-europeas-nochebuena"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T08:00:00Z",
-   "sentiment": "alcista",
-   "source": "Estrategias de Inversión",
-   "summary": "Acciona y Técnicas Reunidas lideran los avances en una sesión que termina a las 14:00 por Nochebuena.",
-   "title": "El Ibex 35 abre con un alza del 0,23 %, en 19.509 puntos, y busca su sexta subida seguida",
-   "url": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/el-ibex-35-se-lanza-a-por-los-19500-puntos-liderado-n-981661",
-   "id": "n20261224-ibex-abre-19509"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T06:54:00Z",
-   "sentiment": "neutral",
-   "source": "FXStreet (vía TMGM)",
-   "summary": "El índice dólar baja un 0,1 %, hasta 106,25 puntos, cerca aún del máximo de 21 meses de la semana pasada (106,65).",
-   "title": "El dólar se debilita en una sesión con poco volumen y el euro ronda 1,0687 $",
-   "url": "https://www.tmgm.com/en-in/analysis/market-news/article/forex-today-us-dollar-softens-in-subdued-pre-christmas-trading-202612240654",
-   "id": "n20261224-dolar-cede-euro-10687"
   }
  ]
 }
