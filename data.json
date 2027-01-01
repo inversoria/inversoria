@@ -51,11 +51,11 @@
     "value": "90,33 $"
    },
    {
-    "change": "−3,98 %",
+    "change": "−2,66 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "49.110 $"
+    "value": "49.540 $"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,58 %"
    }
   ],
-  "updatedAt": "2027-01-01T08:10:24Z"
+  "updatedAt": "2027-01-01T12:10:30Z"
  },
  "rates": {
   "items": [
@@ -1280,6 +1280,10 @@
      {
       "t": "2027-01-01T08:10:24Z",
       "v": 49110
+     },
+     {
+      "t": "2027-01-01T09:51:00Z",
+      "v": 49540
      }
     ],
     "unit": "$"
@@ -3787,9 +3791,53 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2027-01-01T08:10:24Z"
+  "updatedAt": "2027-01-01T12:10:30Z"
  },
  "news": [
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T12:10:30Z",
+   "sentiment": "bajista",
+   "source": "Al Jazeera",
+   "summary": "Es la versión de la Armada iraní, sin verificar de forma independiente. Teherán espera esta semana a ministros de Exteriores de la región, entre ellos los de Arabia Saudí, Turquía y Catar.",
+   "title": "Irán dice que otros dos petroleros se han incendiado en Ormuz tras chocar con minas",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+   "id": "n20270101-ormuz-dos-petroleros"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T12:10:30Z",
+   "sentiment": "bajista",
+   "source": "CBS News",
+   "summary": "CBS News sitúa su entrada en vigor en el 1 de enero, sin la firma de Trump; aún no hemos visto confirmación oficial. Chips menos avanzados, como el H200 de Nvidia, podrían seguir vendiéndose.",
+   "title": "La ley de EE. UU. que veta la venta a China de los chips de IA más avanzados, prevista para hoy",
+   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+   "id": "n20270101-ley-chips-entrada-vigor"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T12:10:30Z",
+   "sentiment": "mixto",
+   "source": "CnEVPost",
+   "summary": "En diciembre vendió 483.860 unidades, un 15,1 % más que un año antes. Las ventas fuera de China suben un 76,5 % en el año y superan por primera vez los 1,8 millones.",
+   "title": "BYD cierra 2026 con ventas casi planas: 4,61 millones de vehículos, un 0,07 % más",
+   "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/",
+   "id": "n20270101-byd-ventas-2026"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T12:10:30Z",
+   "sentiment": "mixto",
+   "source": "CnEVPost",
+   "summary": "Xpeng entregó 60.252 coches. Nio se quedó en 35.581, un 26,1 % menos que un año antes, y Li Auto en 41.553, un 6,1 % menos.",
+   "title": "Xpeng dispara sus entregas un 60,6 % en diciembre, mientras Nio y Li Auto retroceden",
+   "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/",
+   "id": "n20270101-xpeng-nio-li-diciembre"
+  },
   {
    "category": "macro",
    "importance": "alta",
@@ -5395,50 +5443,6 @@
    "title": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
    "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
    "id": "n20261224-trump-firmara-ley-chips"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T17:10:25Z",
-   "sentiment": "alcista",
-   "source": "Devdiscourse",
-   "summary": "Termina en 658,29 puntos, su nivel más alto desde el 16 de noviembre. Imperial Brands sube en torno a un 5 % tras inclinarse su consejo por aceptar la oferta de Altria y Japan Tobacco.",
-   "title": "El Stoxx 600 cierra en máximos de cinco semanas, con un alza del 0,19 %",
-   "url": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally",
-   "id": "n20261224-stoxx600-cierre-65829"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T17:10:25Z",
-   "sentiment": "alcista",
-   "source": "TokenPost",
-   "summary": "El metal al contado llega a 3.660,53 $, apoyado en un dólar más débil, aunque la expectativa de más subidas de tipos de la Fed mantiene la cautela.",
-   "title": "El oro sube más de un 1 % en el día y alcanza 3.660 $ por onza",
-   "url": "https://www.tokenpost.com/news/investing/81717",
-   "id": "n20261224-oro-supera-3660"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T16:04:00Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "El Dow avanza en torno a un 0,8 %, hasta 50.518 puntos, y el S&P 500 y el Nasdaq suben entre un 0,6 % y un 0,8 %, apoyados en las grandes tecnológicas y la tregua con China. Son datos previos al cierre, a las 19:00 (hora de Madrid).",
-   "title": "Wall Street sube en la sesión corta de Nochebuena: el Dow gana más de 400 puntos",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424166.html",
-   "id": "n20261224-wall-street-dow-400"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T14:40:00Z",
-   "sentiment": "mixto",
-   "source": "Reuters (vía Yahoo Finance)",
-   "summary": "El índice dólar baja a 106,13 puntos y acumula cerca de un 8 % en 2026. El euro sube un 0,26 %, hasta 1,0702 $, aunque pierde en torno a un 8,9 % en el año.",
-   "title": "El dólar cede un 0,21 %, pero va camino de su mejor año desde 2022",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-eyes-best-since-2022-144006552.html",
-   "id": "n20261224-dolar-mejor-ano-2022"
   }
  ]
 }
