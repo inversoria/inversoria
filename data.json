@@ -79,7 +79,7 @@
     "value": "5,58 %"
    }
   ],
-  "updatedAt": "2027-01-01T17:10:25Z"
+  "updatedAt": "2027-01-01T21:10:38Z"
  },
  "rates": {
   "items": [
@@ -3799,6 +3799,50 @@
  },
  "news": [
   {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T21:10:38Z",
+   "sentiment": "bajista",
+   "source": "Cointelegraph",
+   "summary": "Un investigador de Ethereum avisa además de que hasta 500 millones en protocolos de privacidad podrían estar en riesgo.",
+   "title": "La plataforma cripto Relay suspende su servicio tras un posible robo de 11 millones de dólares",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+   "id": "n20270101-relay-ataque-11-millones"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T21:10:38Z",
+   "sentiment": "bajista",
+   "source": "The Defense Post",
+   "summary": "Ocurrió el 31 de diciembre a unas nueve millas náuticas al norte de Sohar, según la agencia marítima británica UKMTO. No hay heridos y se desconoce el autor.",
+   "title": "Un proyectil causa una explosión en un petrolero frente a Omán",
+   "url": "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/",
+   "id": "n20270101-petrolero-sohar-proyectil"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T21:10:38Z",
+   "sentiment": "mixto",
+   "source": "JNS",
+   "summary": "Se oyeron de madrugada en Bandar Abbas, la isla de Qeshm y cerca de Isfahán, sin víctimas ni daños según las autoridades. Irán también niega que se atacaran sus instalaciones.",
+   "title": "EE. UU. niega estar detrás de las explosiones de Año Nuevo en Irán",
+   "url": "https://jns.org/news/u-s-news/us-denies-involvement-in-reported-explosions-in-iran",
+   "id": "n20270101-explosiones-iran-desmentido"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T21:10:38Z",
+   "sentiment": "bajista",
+   "source": "NBC News",
+   "summary": "Trump firmó la ley el miércoles. El Ministerio de Comercio chino dice que anunciará las contramedidas «a su debido tiempo», sin concretar ninguna.",
+   "title": "China promete represalias por la ley de EE. UU. que veta sus coches hasta al menos 2042",
+   "url": "https://www.nbcnews.com/world/asia/china-vows-countermeasures-us-law-banning-chinese-cars-rcna617333",
+   "id": "n20270101-china-veto-coches-2042"
+  },
+  {
    "category": "empresas",
    "importance": "alta",
    "publishedAt": "2027-01-01T17:10:25Z",
@@ -5394,17 +5438,6 @@
    "id": "n20261225-ueda-ia-ritmo-tipos"
   },
   {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-25T12:10:39Z",
-   "sentiment": "alcista",
-   "source": "CryptoTicker",
-   "summary": "En 24 horas se ha movido entre poco más de 48.000 y 50.400 dólares en Coinbase. A las 9:00 (hora de Madrid) vencieron en Deribit opciones sobre unos 195.000 bitcoins.",
-   "title": "El bitcoin sube algo más de un 4 % en Navidad y ronda los 50.300 $",
-   "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
-   "id": "n20261225-bitcoin-50300-tras-vencimiento"
-  },
-  {
    "category": "macro",
    "importance": "normal",
    "publishedAt": "2026-12-25T12:10:39Z",
@@ -5414,39 +5447,6 @@
    "title": "Rusia y Ucrania se acusan mutuamente de violar la tregua navideña",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "id": "n20261225-tregua-ucrania-acusaciones"
-  },
-  {
-   "category": "activos",
-   "importance": "alta",
-   "publishedAt": "2026-12-25T08:10:34Z",
-   "sentiment": "alcista",
-   "source": "TokenPost",
-   "summary": "Cotizaba a 50.065 $ a las 8:57 (hora de Madrid). A las 9:00 vencían en Deribit opciones de bitcoin y ether por más de 11.000 millones de dólares.",
-   "title": "El bitcoin toca los 50.000 $ justo antes del gran vencimiento de opciones de Navidad",
-   "url": "https://www.tokenpost.com/news/investing/82218",
-   "id": "n20261225-bitcoin-50000-vencimiento"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-25T08:10:34Z",
-   "sentiment": "bajista",
-   "source": "AP (vía ClickOnDetroit)",
-   "summary": "El índice japonés termina en 60.247,34 puntos y el Shanghai Composite en 3.557,74. Wall Street y las bolsas europeas no abren este viernes.",
-   "title": "El Nikkei cae un 0,6 % y Shanghái un 0,7 % con la mayoría de bolsas cerradas por Navidad",
-   "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
-   "id": "n20261225-nikkei-shanghai-caen"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-25T08:10:34Z",
-   "sentiment": "neutral",
-   "source": "Global Oil Shock",
-   "summary": "El jueves avanzó en torno a un 0,2 %, mientras el West Texas cedió cerca de un 0,4 %, hasta 80,93 $. Un petrolero fue atacado frente a Omán y el mercado no reabre con normalidad hasta el lunes 28.",
-   "title": "El Brent cierra la semana en 90,80 $, con una subida semanal del 0,9 %",
-   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
-   "id": "n20261225-brent-cierre-9080"
   }
  ]
 }
