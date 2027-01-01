@@ -51,11 +51,11 @@
     "value": "90,33 $"
    },
    {
-    "change": "−2,66 %",
+    "change": "−2,80 %",
     "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "49.540 $"
+    "value": "49.535 $"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,58 %"
    }
   ],
-  "updatedAt": "2027-01-01T12:10:30Z"
+  "updatedAt": "2027-01-01T17:10:25Z"
  },
  "rates": {
   "items": [
@@ -132,18 +132,18 @@
     "title": "Año Nuevo: mercados cerrados"
    },
    {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "importance": "normal",
-    "note": "Subirá al 30 % el 1 de enero de 2028, según la proclamación firmada por Trump el 30 de diciembre.",
+    "note": "Fecha probable, sin confirmar por Tesla; podría pasar al día 4. Previsión: unos 481.900 vehículos, frente a los 418.227 de un año antes.",
     "region": "EE. UU.",
-    "title": "Entra en vigor el arancel del 15 % al cobre refinado"
+    "title": "Entregas de Tesla del cuarto trimestre"
    },
    {
-    "date": "2027-01-02",
-    "importance": "alta",
-    "note": "Algunas fuentes sitúan el plazo en el 1 de enero. China ha prometido contramedidas.",
-    "region": "EE. UU.",
-    "title": "Fecha prevista para que la ley de chips de IA sea ley sin la firma de Trump"
+    "date": "2027-01-03",
+    "importance": "normal",
+    "note": "Irán espera a los ministros de Pakistán, Turquía, Egipto, Arabia Saudí y Catar. Puede mover el petróleo.",
+    "region": "Irán",
+    "title": "Reunión regional de ministros de Exteriores en Teherán"
    },
    {
     "date": "2027-01-04",
@@ -380,7 +380,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2027-01-01T08:10:24Z"
+  "updatedAt": "2027-01-01T17:10:25Z"
  },
  "history": {
   "series": {
@@ -1284,6 +1284,10 @@
      {
       "t": "2027-01-01T09:51:00Z",
       "v": 49540
+     },
+     {
+      "t": "2027-01-01T13:55:00Z",
+      "v": 49535
      }
     ],
     "unit": "$"
@@ -3791,9 +3795,64 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2027-01-01T12:10:30Z"
+  "updatedAt": "2027-01-01T17:10:25Z"
  },
  "news": [
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T17:10:25Z",
+   "sentiment": "bajista",
+   "source": "IBTimes",
+   "summary": "Se convierte en ley sin la firma de Trump, según varios medios. Pekín promete contramedidas, aunque no ha concretado ninguna.",
+   "title": "Entra en vigor la ley de EE. UU. que veta a China los chips de IA más avanzados",
+   "url": "https://mx.ibtimes.com/us-china-ai-chip-export-ban-10104",
+   "id": "n20270101-ley-chips-en-vigor"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T17:10:25Z",
+   "sentiment": "bajista",
+   "source": "Cointelegraph",
+   "summary": "Es su primer año con salidas netas; solo en noviembre se retiraron 6.200 millones. El bitcoin ronda los 49.535 $, un 2,8 % menos en 24 horas.",
+   "title": "Los ETF de bitcoin de EE. UU. pierden 7.290 millones de dólares en 2026",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+   "id": "n20270101-etf-bitcoin-salidas-2026"
+  },
+  {
+   "category": "empresas",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T17:10:25Z",
+   "sentiment": "neutral",
+   "source": "The Electric Viking",
+   "summary": "Los analistas prevén 481.871 vehículos en el cuarto trimestre y necesita 483.901 para superar la marca de 2023. El dato se espera el 2 de enero, sin confirmación de la empresa.",
+   "title": "Tesla podría quedarse a unas 2.000 entregas de su récord anual",
+   "url": "https://theelectricviking.com/tesla-forecast-deliver-481871-vehicles-q4-just-short-record-year/",
+   "id": "n20270101-tesla-entregas-prevision"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T17:10:25Z",
+   "sentiment": "bajista",
+   "source": "Al Jazeera",
+   "summary": "La cifra es de las fuerzas iraníes y no está verificada. A Teherán están citados los ministros de Exteriores de Pakistán, Turquía, Egipto, Arabia Saudí y Catar.",
+   "title": "Irán eleva a cuatro los petroleros incendiados en Ormuz y convoca una reunión regional el domingo",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+   "id": "n20270101-ormuz-cuatro-petroleros-teheran"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T17:10:25Z",
+   "sentiment": "neutral",
+   "source": "Diari de Tarragona",
+   "summary": "Se aplica desde el 1 de enero en 14 pagas y supone 65 € más al mes que en 2026.",
+   "title": "El salario mínimo sube un 5,3 % en España, hasta 1.286 € al mes",
+   "url": "https://www.diaridetarragona.com/espana/275935/gobierno-sube-salario-minimo-5-3-2027-1-286-euros-mes_amp.html",
+   "id": "n20270101-smi-espana-1286"
+  },
   {
    "category": "macro",
    "importance": "alta",
@@ -3892,6 +3951,17 @@
    "title": "Las exportaciones de Corea del Sur se duplican en diciembre y marcan un récord de 141.300 millones de dólares",
    "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
    "id": "n20270101-corea-exportaciones-record"
+  },
+  {
+   "category": "empresas",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T00:30:26Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Es menos que el 50 % con el que había amenazado. En los vehículos que cumplen el tratado comercial solo se aplica al contenido no estadounidense; Canadá avisa de que responderá si entra en vigor.",
+   "title": "Trump sube del 25 % al 35 % el arancel a los coches y piezas de Canadá",
+   "url": "https://finance.yahoo.com/news/us-raises-tariff-canadian-autos-003026960.html",
+   "id": "n20270101-arancel-coches-canada-35"
   },
   {
    "category": "mercados",
@@ -5377,72 +5447,6 @@
    "title": "El Brent cierra la semana en 90,80 $, con una subida semanal del 0,9 %",
    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
    "id": "n20261225-brent-cierre-9080"
-  },
-  {
-   "category": "mercados",
-   "importance": "normal",
-   "publishedAt": "2026-12-25T07:00:00Z",
-   "sentiment": "bajista",
-   "source": "21jingji",
-   "summary": "El Shanghai Composite cerró con una baja del 0,72 %, en 3.557,74 puntos, y más de 4.700 valores terminaron en rojo. Los semiconductores estuvieron entre los más castigados; aseguradoras y bancos subieron.",
-   "title": "El ChiNext chino cae un 2,18 % y Shenzhen un 1,6 % por el temor a las restricciones de chips",
-   "url": "https://m.21jingji.com/article/20261225/herald/414bc7b27390795f9c2e1e99e1aa4699.html",
-   "id": "n20261225-china-cierre-chinext"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T23:30:00Z",
-   "sentiment": "mixto",
-   "source": "investingLive",
-   "summary": "Queda una décima por debajo del 3,2 % previsto, frente al 2,9 % de noviembre. Sin alimentos frescos ni energía sube al 2,6 %; el Banco de Japón se reúne el 21 y 22 de enero.",
-   "title": "La inflación subyacente de Tokio sube al 3,1 % en diciembre, máximo de año y medio",
-   "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-   "id": "n20261225-ipc-tokio-31"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T23:14:19Z",
-   "sentiment": "alcista",
-   "source": "Yahoo Finance",
-   "summary": "USA Rare Earth subió en torno a un 6 % fuera de hora el 24 de diciembre, ante el riesgo de que China responda limitando sus exportaciones. Trump tiene hasta el 2 de enero para firmar o vetar la ley.",
-   "title": "Las mineras de tierras raras rebotan en EE. UU. tras prometer Trump que firmará la ley de chips",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-soars-6-231419053.html",
-   "id": "n20261224-usa-rare-earth-ley-chips"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T21:10:34Z",
-   "sentiment": "alcista",
-   "source": "FinanceFeeds",
-   "summary": "Los ETF al contado de EE. UU. sumaron 19,82 millones de dólares netos el miércoles, tras dos días de salidas, aunque en la semana pierden 274,1 millones. El viernes a las 9:00 (hora de Madrid) vence un gran bloque de opciones en Deribit.",
-   "title": "El bitcoin se acerca a 49.000 $ y los ETF vuelven a captar dinero",
-   "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/",
-   "id": "n20261224-bitcoin-49000-etf"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T18:26:00Z",
-   "sentiment": "alcista",
-   "source": "CNBC / AP",
-   "summary": "El Dow termina en 50.539,15 puntos, el S&P 500 en 7.430,93 y el Nasdaq en 25.187,15 (+0,63 %), con la tregua con China como apoyo. En la semana suben un 1,95 %, un 1,78 % y un 1,2 %; la bolsa reabre el lunes 28.",
-   "title": "Wall Street cierra al alza en Nochebuena: el Dow gana un 0,86 % y el S&P 500, un 0,71 %",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "id": "n20261224-wall-street-cierre-nochebuena"
-  },
-  {
-   "category": "empresas",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T17:57:33Z",
-   "sentiment": "bajista",
-   "source": "Yahoo News",
-   "summary": "Descarta el veto aunque avisa de que podría hacer caer con fuerza a las tecnológicas de chips. Pekín amenaza con represalias, y las acciones chinas de tierras raras suben ante ese riesgo.",
-   "title": "Trump dice que firmará la ley que limita la venta de chips de IA a China",
-   "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
-   "id": "n20261224-trump-firmara-ley-chips"
   }
  ]
 }
