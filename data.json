@@ -2,25 +2,25 @@
  "quotes": {
   "items": [
    {
-    "change": "−1 %",
+    "change": "−0,96 %",
     "dir": "down",
     "key": "nasdaq",
     "name": "Nasdaq",
-    "value": "≈ 24.480"
+    "value": "24.493,17"
    },
    {
-    "change": "−0,9 %",
+    "change": "−0,90 %",
     "dir": "down",
     "key": "sp500",
     "name": "S&P 500",
-    "value": "≈ 7.265"
+    "value": "7.265,61"
    },
    {
-    "change": "−0,9 %",
+    "change": "−0,88 %",
     "dir": "down",
     "key": "dow",
     "name": "Dow Jones",
-    "value": "≈ 49.500"
+    "value": "49.520,78"
    },
    {
     "change": "−0,24 %",
@@ -37,11 +37,11 @@
     "value": "6.300,81"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "+1,59 %",
+    "dir": "up",
     "key": "gold",
     "name": "Oro (oz)",
-    "value": "3.573 $"
+    "value": "≈ 3.577 $"
    },
    {
     "change": "+7,13 %",
@@ -51,25 +51,25 @@
     "value": "90,33 $"
    },
    {
-    "change": "",
-    "dir": "flat",
+    "change": "−3,98 %",
+    "dir": "down",
     "key": "btc",
     "name": "Bitcoin",
-    "value": "50.823 $"
+    "value": "49.110 $"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "eurusd",
     "name": "EUR/USD",
-    "value": "≈ 1,0590"
+    "value": "≈ 1,0582"
    },
    {
     "change": "",
     "dir": "flat",
     "key": "dxy",
     "name": "Índice dólar",
-    "value": "107,11"
+    "value": "≈ 107,5"
    },
    {
     "change": "",
@@ -79,7 +79,7 @@
     "value": "5,58 %"
    }
   ],
-  "updatedAt": "2026-12-31T21:10:23Z"
+  "updatedAt": "2027-01-01T08:10:24Z"
  },
  "rates": {
   "items": [
@@ -161,6 +161,13 @@
     "title": "PMI manufacturero privado (diciembre)"
    },
    {
+    "date": "2027-01-04",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "PMI manufacturero de S&P (diciembre) y gasto en construcción"
+   },
+   {
     "date": "2027-01-05",
     "importance": "alta",
     "note": "Algún calendario lo sitúa el día 6; sin consenso disponible.",
@@ -171,7 +178,7 @@
    {
     "date": "2027-01-05",
     "importance": "normal",
-    "note": "Previsión: 55,0, frente al 55,4 de noviembre (Admiral Markets). Algún calendario lo sitúa el día 4.",
+    "note": "Previsión: en torno a 55,0, frente al 55,4 de noviembre (Admiral Markets). Algún calendario lo sitúa el día 4.",
     "region": "EE. UU.",
     "time": "16:00",
     "title": "ISM manufacturero (diciembre)"
@@ -215,6 +222,13 @@
     "title": "PMI de servicios (diciembre)"
    },
    {
+    "date": "2027-01-06",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "PMI de servicios de S&P (diciembre)"
+   },
+   {
     "date": "2027-01-07",
     "importance": "normal",
     "note": "Previsión: 55,3, frente al 55,8 de noviembre (Admiral Markets). Algún calendario lo sitúa el día 5 o el 6.",
@@ -244,9 +258,30 @@
     "title": "Balanza comercial"
    },
    {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Dato anterior: 188.000 solicitudes.",
+    "region": "EE. UU.",
+    "title": "Peticiones semanales de subsidio por desempleo"
+   },
+   {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Sin consenso disponible.",
+    "region": "EE. UU.",
+    "title": "Pedidos de fábrica"
+   },
+   {
+    "date": "2027-01-07",
+    "importance": "normal",
+    "note": "Fecha según El Boletín; sin consenso disponible.",
+    "region": "Eurozona",
+    "title": "Indicador de sentimiento económico"
+   },
+   {
     "date": "2027-01-08",
     "importance": "alta",
-    "note": "Previsión: 95.000 empleos nuevos, frente a la pérdida de 6.000 en noviembre, y paro del 4,1 %, frente al 4,0 % (tabla de TD Economics). Último informe de empleo antes de la reunión de la Fed de enero.",
+    "note": "Previsión: 67.000 empleos nuevos, frente a la pérdida de 6.000 en noviembre, y paro del 4,1 %, frente al 4,0 % (sondeo de LSEG, vía Reuters). Último informe de empleo antes de la reunión de la Fed de enero.",
     "region": "EE. UU.",
     "time": "14:30",
     "title": "Informe de empleo de diciembre"
@@ -266,6 +301,27 @@
     "title": "Confianza del consumidor de la Universidad de Michigan (preliminar, enero)"
    },
    {
+    "date": "2027-01-10",
+    "importance": "normal",
+    "note": "Los analistas ven aquí la represalia más probable de China a la ley de chips de EE. UU.",
+    "region": "China",
+    "title": "Vence la suspensión de los controles a las tierras raras"
+   },
+   {
+    "date": "2027-01-12",
+    "importance": "normal",
+    "note": "Primera subasta de letras de 2027; las de 3 y 9 meses se subastan el 19 de enero.",
+    "region": "España",
+    "title": "Subasta de letras del Tesoro a 6 y 12 meses"
+   },
+   {
+    "date": "2027-01-12",
+    "importance": "normal",
+    "note": "Fecha según Aktiencheck. La de 3 años sería el día 11 y la de 30 años, el 13.",
+    "region": "EE. UU.",
+    "title": "Subasta de deuda a 10 años"
+   },
+   {
     "date": "2027-01-13",
     "importance": "alta",
     "note": "Último dato de IPC antes de la reunión de la Fed del 26-27 de enero; sin consenso disponible.",
@@ -280,11 +336,25 @@
     "title": "IPC definitivo de diciembre"
    },
    {
+    "date": "2027-01-14",
+    "importance": "alta",
+    "note": "Arranca la temporada de resultados de la gran banca.",
+    "region": "EE. UU.",
+    "title": "Resultados de JPMorgan, Citigroup, Wells Fargo y Morgan Stanley"
+   },
+   {
     "date": "2027-01-15",
     "importance": "normal",
     "note": "Altria y Japan Tobacco deben presentar oferta o retirarse; el plazo anterior vencía el 24 de diciembre. Afecta a Logista.",
     "region": "Reino Unido",
     "title": "Plazo para la oferta en firme por Imperial Brands"
+   },
+   {
+    "date": "2027-01-15",
+    "importance": "normal",
+    "note": "Sin previsiones disponibles.",
+    "region": "EE. UU.",
+    "title": "Resultados de Bank of America y UnitedHealth"
    },
    {
     "date": "2027-01-22",
@@ -310,7 +380,7 @@
     "title": "Decisión de tipos del BCE (reunión del 3-4 de febrero)"
    }
   ],
-  "updatedAt": "2026-12-31T17:10:32Z"
+  "updatedAt": "2027-01-01T08:10:24Z"
  },
  "history": {
   "series": {
@@ -1206,6 +1276,10 @@
      {
       "t": "2026-12-31T13:45:00Z",
       "v": 50823.2
+     },
+     {
+      "t": "2027-01-01T08:10:24Z",
+      "v": 49110
      }
     ],
     "unit": "$"
@@ -1576,6 +1650,10 @@
      {
       "t": "2026-12-31T17:10:32Z",
       "v": 49402
+     },
+     {
+      "t": "2026-12-31T21:00:00Z",
+      "v": 49520.78
      }
     ],
     "unit": ""
@@ -3156,6 +3234,10 @@
      {
       "t": "2026-12-31T16:56:00Z",
       "v": 24355.75
+     },
+     {
+      "t": "2026-12-31T21:00:00Z",
+      "v": 24493.17
      }
     ],
     "unit": ""
@@ -3514,6 +3596,10 @@
      {
       "t": "2026-12-31T17:10:32Z",
       "v": 7240.6
+     },
+     {
+      "t": "2026-12-31T21:00:00Z",
+      "v": 7265.61
      }
     ],
     "unit": ""
@@ -3701,9 +3787,75 @@
     "unit": "%"
    }
   },
-  "updatedAt": "2026-12-31T21:10:23Z"
+  "updatedAt": "2027-01-01T08:10:24Z"
  },
  "news": [
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T08:10:24Z",
+   "sentiment": "mixto",
+   "source": "Bloomberg",
+   "summary": "Lo dijo el jueves por la noche en Mar-a-Lago, pero evitó aclarar si retomará los ataques. Irán prepara conversaciones con países de la región, según Reuters.",
+   "title": "Trump dice que no hay «nada inminente» contra Irán",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+   "id": "n20270101-trump-nada-inminente"
+  },
+  {
+   "category": "activos",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T08:10:24Z",
+   "sentiment": "bajista",
+   "source": "Bitbase",
+   "summary": "Ronda los 49.110 $ tras perder un 3,98 % en 24 horas. Pesa la posibilidad de una acción militar de EE. UU. contra Irán.",
+   "title": "El bitcoin empieza 2027 por debajo de 50.000 $, con una caída de casi un 4 %",
+   "url": "https://www.bitbase.com/news/why-bitcoin-price-down-today-january-1",
+   "id": "n20270101-bitcoin-49110"
+  },
+  {
+   "category": "macro",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T08:10:24Z",
+   "sentiment": "neutral",
+   "source": "Reuters (vía Investing.com)",
+   "summary": "El sondeo de LSEG prevé 67.000 empleos nuevos en diciembre y un paro del 4,1 %. En noviembre se perdieron 6.000 puestos; el informe sale el 8 de enero.",
+   "title": "El empleo de EE. UU. será la primera gran prueba de 2027 para Wall Street",
+   "url": "https://investing.com/news/economy-news/jobs-data-could-provide-early-2027-jolt-for-us-stocks-5108602",
+   "id": "n20270101-empleo-eeuu-prevision-67000"
+  },
+  {
+   "category": "activos",
+   "importance": "normal",
+   "publishedAt": "2027-01-01T08:10:24Z",
+   "sentiment": "mixto",
+   "source": "El Fondo",
+   "summary": "El contrato de febrero en COMEX acabó el año en 3.596,70 $ por onza, tras subir un 1,78 % el jueves. El precio al contado quedó algo más abajo, en torno a 3.577 $.",
+   "title": "El oro cierra 2026 con una caída del 17,14 %, la mayor desde 2013",
+   "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714",
+   "id": "n20270101-oro-cierre-2026"
+  },
+  {
+   "category": "macro",
+   "importance": "alta",
+   "publishedAt": "2027-01-01T08:10:24Z",
+   "sentiment": "alcista",
+   "source": "The Korea Times",
+   "summary": "Suben un 103,3 % interanual. Las de chips crecen un 258,5 %, hasta 74.450 millones, y ya son más de la mitad del total.",
+   "title": "Las exportaciones de Corea del Sur se duplican en diciembre y marcan un récord de 141.300 millones de dólares",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+   "id": "n20270101-corea-exportaciones-record"
+  },
+  {
+   "category": "mercados",
+   "importance": "alta",
+   "publishedAt": "2026-12-31T22:06:24Z",
+   "sentiment": "bajista",
+   "source": "Yahoo Finance",
+   "summary": "Son los datos oficiales del jueves: el Dow baja 441,73 puntos, hasta 49.520,78, y el Nasdaq cede 236,65, hasta 24.493,17. Wall Street no abre hoy por Año Nuevo.",
+   "title": "El S&P 500 cierra 2026 en 7.265,61 puntos, un 0,9 % menos en el día",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+   "id": "n20261231-wall-street-cierre-oficial-7265"
+  },
   {
    "category": "macro",
    "importance": "alta",
@@ -5287,72 +5439,6 @@
    "title": "El dólar cede un 0,21 %, pero va camino de su mejor año desde 2022",
    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-eyes-best-since-2022-144006552.html",
    "id": "n20261224-dolar-mejor-ano-2022"
-  },
-  {
-   "category": "mercados",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T13:00:00Z",
-   "sentiment": "alcista",
-   "source": "The Objective",
-   "summary": "Sabadell (+1,61 %), Grifols (+1,24 %) y Santander (+1 %) lideran una sesión que acabó a las 14:00. La Bolsa española no abre el viernes y vuelve el lunes 28.",
-   "title": "El Ibex 35 cierra con un alza del 0,35 %, en 19.532 puntos, y suma seis subidas seguidas",
-   "url": "https://theobjective.com/economia/2026-12-24/bolsa-cierra-nochebuena-19500-puntos/",
-   "id": "n20261224-ibex-cierre-19532"
-  },
-  {
-   "category": "empresas",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T12:30:00Z",
-   "sentiment": "alcista",
-   "source": "PR Newswire",
-   "summary": "La oferta, en efectivo, supone una prima cercana al 100 % sobre el cierre del miércoles (5,51 $). NextEra Energy conservará en torno al 30 % del negocio y el cierre se espera para el segundo trimestre de 2027.",
-   "title": "Ares compra XPLR Infrastructure, participada de NextEra, a 11 $ por título y la acción casi se duplica",
-   "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-   "id": "n20261224-xplr-ares-compra"
-  },
-  {
-   "category": "activos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T12:10:22Z",
-   "sentiment": "neutral",
-   "source": "EnergyNow",
-   "summary": "El contrato de febrero cede solo 4 centavos, hasta 90,61 $, porque persisten los riesgos para el suministro de Oriente Medio.",
-   "title": "El Brent se estabiliza en torno a 90,6 $ tras la fuerte caída del miércoles",
-   "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
-   "id": "n20261224-brent-estable-9061"
-  },
-  {
-   "category": "macro",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T12:10:22Z",
-   "sentiment": "mixto",
-   "source": "Fox News",
-   "summary": "Es una de las tres pausas de 48 horas pactadas con mediación de EE. UU. para Navidad, Año Nuevo y la Navidad ortodoxa. Moscú acusa a Kiev de incumplirla.",
-   "title": "Trump anuncia que ya está en vigor la tregua navideña entre Rusia y Ucrania, hasta el 26 de diciembre",
-   "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
-   "id": "n20261224-tregua-navidad-ucrania"
-  },
-  {
-   "category": "macro",
-   "importance": "alta",
-   "publishedAt": "2026-12-24T12:10:22Z",
-   "sentiment": "alcista",
-   "source": "ABC News",
-   "summary": "El Ministerio de Comercio chino ratifica el anuncio hecho la víspera por Washington. La tregua pactada en Busan vencía el 10 de enero.",
-   "title": "China confirma la prórroga de seis meses de la tregua comercial con EE. UU.",
-   "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
-   "id": "n20261224-china-confirma-tregua"
-  },
-  {
-   "category": "bancos",
-   "importance": "normal",
-   "publishedAt": "2026-12-24T12:10:22Z",
-   "sentiment": "neutral",
-   "source": "Euribor.com.es",
-   "summary": "Sube una milésima en tasa diaria. La media provisional de diciembre es del 3,328 %, por encima del 3,314 % de noviembre.",
-   "title": "El euríbor apenas se mueve y queda en el 3,369 %",
-   "url": "https://www.euribor.com.es/2026/12/24/euribor-casi-mueve/",
-   "id": "n20261224-euribor-3369"
   }
  ]
 }
